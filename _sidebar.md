@@ -39,7 +39,7 @@
   - [Hähnchen-Shawarma, libanesisch — mit Toum, Tabbouleh und Batata harra (4 Portionen)](/gerichte/shawarma-libanesisch.md)
   - [Tafelspitz, sommerlich — mit Frittatensuppe und kalten Saucen (4 Portionen + Reste)](/gerichte/tafelspitz.md)
   - [✅ Thịt kho trứng — vietnamesisches Karamell-Schweinefleisch mit Eiern (4 Portionen)](/gerichte/thit-kho-trung.md)
-  - [Zhēng Dàn — chinesischer gedämpfter Eier-Custard mit knusprigem Schweinehack (3 Portionen)](/gerichte/zheng-dan.md)
+  - [✅ Zhēng Dàn — chinesischer gedämpfter Eier-Custard mit knusprigem Schweinehack (3 Portionen)](/gerichte/zheng-dan.md)
 - **menues**
   - [✅ Degustationsmenü — Hochzeitstag (4 Personen)](/menues/menue-hochzeitstag.md)
 - **schwangerschaft**

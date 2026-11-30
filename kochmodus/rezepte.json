@@ -235,7 +235,7 @@
   "title": "Zhēng Dàn — chinesischer gedämpfter Eier-Custard mit knusprigem Schweinehack (3 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": false
+  "cooked": true
  },
  {
   "path": "../mealprep/burrito-baukasten.json",

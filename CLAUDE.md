@@ -20,6 +20,8 @@ Anpassen bestehender bitte folgenden Kontext berücksichtigen.
     (`schwangerschaft/dal-baukasten.md`)
   - Mag weniger: Sehr intensive Pilznoten (kein großer Pilz-Fan)
   - Enoki-Pilze: Textur nicht beliebt → Shimeji/Champignons bevorzugen
+  - Herzhafter gedämpfter Eier-Custard (Zhēng Dàn 11/2026): seidig-tofuartige
+    Textur und Geschmack nicht unseres → Chawanmushi & Co. nicht vorschlagen
   - Risotto kommt bei Frau und Kind nicht gut an (Erfahrung: Ossobuco alla
     Milanese + Safranrisotto, vor Repo-Start gekocht — Ossobuco selbst sehr gut)
     → als Beilage lieber Pasta vorschlagen
@@ -403,6 +405,9 @@ Hand editieren, Learnings gehören in die Rezeptdatei.
   jetzt fest 200 g passierte Tomaten statt 50 ml Wasser, schmalere und kürzere Paprikastreifen,
   grob stampfen. Bis die Eier ganz durch waren, dauerte es länger als geplant → 15–18 Min.
   statt 10–12, Eier zimmerwarm. Sauce-Menge, Konsistenz und Garzeit beim nächsten Mal prüfen.
+
+- ✅ **Zhēng Dàn — chinesischer gedämpfter Eier-Custard mit knusprigem Schweinehack (3 Portionen)** (siehe `gerichte/zheng-dan.md`)
+  **Gekocht 11/2026 (mit gemischtem Hack).** Technisch gelungen — der Custard war silky smooth, in der Textur ähnlich wie Seidentofu —, aber genau das hat uns weder geschmacklich noch vom Mundgefühl überzeugt: kein Wiederholungskandidat, und kein Fehler, den eine Rezeptkorrektur beheben würde. Was bleibt, sind die beiden Beilagen: Die Würzung des Hacks (Ingwer, Knoblauch, Soja-Austernsauce mit Stärke gebunden) war recht lecker und wird wiederverwendet; den Brokkoli machen wir ohnehin ähnlich, übernommen wird der Schuss geröstetes Sesamöl am Ende.
 
 <!-- learnings:end -->
 

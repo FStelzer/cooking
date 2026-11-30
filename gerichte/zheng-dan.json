@@ -824,6 +824,13 @@
       ]
     },
     {
+      "type": "learnings",
+      "title": "Learnings",
+      "cooked": "11/2026",
+      "summary": "**Gekocht 11/2026 (mit gemischtem Hack).** Technisch gelungen — der Custard war silky smooth, in der Textur ähnlich wie Seidentofu —, aber genau das hat uns weder geschmacklich noch vom Mundgefühl überzeugt: kein Wiederholungskandidat, und kein Fehler, den eine Rezeptkorrektur beheben würde. Was bleibt, sind die beiden Beilagen: Die Würzung des Hacks (Ingwer, Knoblauch, Soja-Austernsauce mit Stärke gebunden) war recht lecker und wird wiederverwendet; den Brokkoli machen wir ohnehin ähnlich, übernommen wird der Schuss geröstetes Sesamöl am Ende.",
+      "details": "### Details\n- **Custard ist Geschmackssache, nicht Technikfrage:** Verhältnis 1 : 1,5, Sieben und sanfter Dampf haben das angestrebte Ergebnis geliefert. Die Stellschrauben aus den Notizen (1 : 2, Einzel-Schälchen) machen ihn nur noch seidiger, also eher schlechter für uns — nicht weiterverfolgen.\n- **Hack-Würzung als Baustein:** 300 g Hack knusprig braten, Frühlingszwiebel-Weiß, 2 Zehen Knoblauch und 15 g Ingwer 1 Min. mitbraten, mit 50 ml Hühnerbrühe + 2 EL Sojasauce + 1 EL Austernsauce + 1 TL Speisestärke binden (Schritte 2 und 7). Funktioniert unabhängig vom Custard, z. B. über Reis oder Nudeln mit dem Brokkoli daneben.\n- **Brokkoli:** 1 TL geröstetes Sesamöl nach dem Dämpfen unterschwenken (Schritt 6)."
+    },
+    {
       "type": "markdown",
       "title": "Notizen",
       "level": 2,
@@ -843,8 +850,8 @@
     }
   ],
   "derived": {
-    "generatedAt": "2026-11-26T14:43:24Z",
-    "sourceHash": "9e3cc839d57fbcdc",
+    "generatedAt": "2026-11-30T13:08:09Z",
+    "sourceHash": "9302b5e8c85ffacd",
     "quantities": [
       {
         "ingredient": "eier",

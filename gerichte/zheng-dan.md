@@ -111,6 +111,15 @@ Geprüft gegen den [Leitfaden](/schwangerschaft/leitfaden.md) — **ohne Sonderb
 - **Keine weiteren Treffer:** Schweinehack vollständig durchgebraten (≥ 72 °C), **Hühnerbrühe statt Kombu-Dashi** (kein Jod-Risiko), **kein Shaoxing-Reiswein** (alkoholfrei), Austernsauce und Sojasauce werden mitgekocht.
 - **GDM — fast kohlenhydratfrei:** Pro Erwachsenem (2 Eier, \~110 g Hack, 180 g Brokkoli, ⅓ Sauce) liefert der Teller **\~8–10 g KH** (aus Brokkoli, ⅓ TL Stärke und Austernsauce) bei **\~38–42 g Protein** und gesundem Fett. Da der Leitfaden kein striktes Low-Carb will, passt dazu eine **kleine Portion KH** nach Bedarf: z. B. 40 g trockener Naturreis (\~30 g KH) oder ½ [Vollkornbrötchen](/backen/vollkornbroetchen.md) — oder abends bewusst leicht essen, wenn der Tag schon genug KH hatte.
 
+## Learnings
+
+**Gekocht 11/2026 (mit gemischtem Hack).** Technisch gelungen — der Custard war silky smooth, in der Textur ähnlich wie Seidentofu —, aber genau das hat uns weder geschmacklich noch vom Mundgefühl überzeugt: kein Wiederholungskandidat, und kein Fehler, den eine Rezeptkorrektur beheben würde. Was bleibt, sind die beiden Beilagen: Die Würzung des Hacks (Ingwer, Knoblauch, Soja-Austernsauce mit Stärke gebunden) war recht lecker und wird wiederverwendet; den Brokkoli machen wir ohnehin ähnlich, übernommen wird der Schuss geröstetes Sesamöl am Ende.
+
+### Details
+- **Custard ist Geschmackssache, nicht Technikfrage:** Verhältnis 1 : 1,5, Sieben und sanfter Dampf haben das angestrebte Ergebnis geliefert. Die Stellschrauben aus den Notizen (1 : 2, Einzel-Schälchen) machen ihn nur noch seidiger, also eher schlechter für uns — nicht weiterverfolgen.
+- **Hack-Würzung als Baustein:** 300 g Hack knusprig braten, Frühlingszwiebel-Weiß, 2 Zehen Knoblauch und 15 g Ingwer 1 Min. mitbraten, mit 50 ml Hühnerbrühe + 2 EL Sojasauce + 1 EL Austernsauce + 1 TL Speisestärke binden (Schritte 2 und 7). Funktioniert unabhängig vom Custard, z. B. über Reis oder Nudeln mit dem Brokkoli daneben.
+- **Brokkoli:** 1 TL geröstetes Sesamöl nach dem Dämpfen unterschwenken (Schritt 6).
+
 ## Notizen
 
 - **Seidiger beim zweiten Mal:** Wenn 1 : 1,5 gut trägt, das Verhältnis der Quellen testen — 1 : 2 (300 g Ei → 600 ml Brühe, Füllhöhe \~2,6 cm, Dämpfzeit eher 18–20 Min.). Der Gar-Check (≥ 75 °C) gilt unverändert.
