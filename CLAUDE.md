@@ -21,7 +21,7 @@ Anpassen bestehender bitte folgenden Kontext berücksichtigen.
   - Mag weniger: Sehr intensive Pilznoten (kein großer Pilz-Fan)
   - Enoki-Pilze: Textur nicht beliebt → Shimeji/Champignons bevorzugen
   - Herzhafter gedämpfter Eier-Custard (Zhēng Dàn 11/2026): seidig-tofuartige
-    Textur und Geschmack nicht unseres → Chawanmushi & Co. nicht vorschlagen
+    Textur und Geschmack nicht unseres, auch das Kind mochte ihn gar nicht → Chawanmushi & Co. nicht vorschlagen
   - Risotto kommt bei Frau und Kind nicht gut an (Erfahrung: Ossobuco alla
     Milanese + Safranrisotto, vor Repo-Start gekocht — Ossobuco selbst sehr gut)
     → als Beilage lieber Pasta vorschlagen
@@ -407,7 +407,7 @@ Hand editieren, Learnings gehören in die Rezeptdatei.
   statt 10–12, Eier zimmerwarm. Sauce-Menge, Konsistenz und Garzeit beim nächsten Mal prüfen.
 
 - ✅ **Zhēng Dàn — chinesischer gedämpfter Eier-Custard mit knusprigem Schweinehack (3 Portionen)** (siehe `gerichte/zheng-dan.md`)
-  **Gekocht 11/2026 (mit gemischtem Hack).** Technisch gelungen — der Custard war silky smooth, in der Textur ähnlich wie Seidentofu —, aber genau das hat uns weder geschmacklich noch vom Mundgefühl überzeugt: kein Wiederholungskandidat, und kein Fehler, den eine Rezeptkorrektur beheben würde. Was bleibt, sind die beiden Beilagen: Die Würzung des Hacks (Ingwer, Knoblauch, Soja-Austernsauce mit Stärke gebunden) war recht lecker und wird wiederverwendet; den Brokkoli machen wir ohnehin ähnlich, übernommen wird der Schuss geröstetes Sesamöl am Ende.
+  **Gekocht 11/2026 (mit gemischtem Hack).** Technisch gelungen — der Custard war silky smooth, in der Textur ähnlich wie Seidentofu —, aber genau das hat uns weder geschmacklich noch vom Mundgefühl überzeugt, und auch das Kind mochte den Custard gar nicht (Hack und Brokkoli waren für ihn okay): kein Wiederholungskandidat, und kein Fehler, den eine Rezeptkorrektur beheben würde. Was bleibt, sind die beiden Beilagen: Die Würzung des Hacks (Ingwer, Knoblauch, Soja-Austernsauce mit Stärke gebunden) war recht lecker und wird wiederverwendet; den Brokkoli machen wir ohnehin ähnlich, übernommen wird der Schuss geröstetes Sesamöl am Ende.
 
 <!-- learnings:end -->
 

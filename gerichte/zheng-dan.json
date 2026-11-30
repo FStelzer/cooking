@@ -10,7 +10,7 @@
     "value": 3.0,
     "unit": "Portionen"
   },
-  "intro": "*Aktive Zeit \\~32 Min., gesamt \\~40 Min. Equipment: 14-L-Topf mit Deckel + Metall-Untersetzer (oder umgedrehte kleine Schüssel), flache hitzefeste Schale oder Auflaufform (Ø 20–22 cm, mind. 4 cm hoch), Alufolie für die Hebeschlinge, großer Teller oder Alufolie zum Abdecken, feines Sieb, große Pfanne (Edelstahl), Küchenwaage, Fleischthermometer, optional Bunsenbrenner.*\n\nKantonesische Alltagsküche in Reinform: Eier werden mit handwarmer Hühnerbrühe gestreckt, durchs feine Sieb gestrichen und sanft gedämpft, bis ein spiegelglatter, porenfreier Herzhaft-Custard entsteht — Textur wie zarte Panna Cotta. Obendrauf kommt knusprig gebratenes Schweinehack mit Ingwer, Knoblauch und glänzender Soja-Austernsauce; daneben kurz gebratener Brokkoli für Crunch und Farbe. Rund 40 Minuten gesamt, 100 % REWE/Aldi, praktisch stärkefrei, komplett schwangerschaftstauglich — und für ein Kind, das Eier und Sojasauce liebt, ein sicherer Treffer.",
+  "intro": "*Aktive Zeit \\~32 Min., gesamt \\~40 Min. Equipment: 14-L-Topf mit Deckel + Metall-Untersetzer (oder umgedrehte kleine Schüssel), flache hitzefeste Schale oder Auflaufform (Ø 20–22 cm, mind. 4 cm hoch), Alufolie für die Hebeschlinge, großer Teller oder Alufolie zum Abdecken, feines Sieb, große Pfanne (Edelstahl), Küchenwaage, Fleischthermometer, optional Bunsenbrenner.*\n\nKantonesische Alltagsküche in Reinform: Eier werden mit handwarmer Hühnerbrühe gestreckt, durchs feine Sieb gestrichen und sanft gedämpft, bis ein spiegelglatter, porenfreier Herzhaft-Custard entsteht — Textur wie zarte Panna Cotta. Obendrauf kommt knusprig gebratenes Schweinehack mit Ingwer, Knoblauch und glänzender Soja-Austernsauce; daneben kurz gebratener Brokkoli für Crunch und Farbe. Rund 40 Minuten gesamt, 100 % REWE/Aldi, praktisch stärkefrei, komplett schwangerschaftstauglich.",
   "times": {
     "text": "Aktive Zeit ~32 Min., gesamt ~40 Min.",
     "active": {
@@ -809,7 +809,7 @@
       "type": "markdown",
       "title": "Kinder-Anpassung",
       "level": 2,
-      "markdown": "- **Eines der kindertauglichsten Gerichte im Repo:** null Schärfe, weiche Eier-Textur, Sojasauce-Umami — trifft exakt die bekannten Vorlieben.\n- **Temperatur beachten:** Der Custard hält in der dicken Schale sehr lange Hitze → Kinderportion zuerst auf einen flachen Teller löffeln und kurz abkühlen lassen. Brokkoliröschen daneben.",
+      "markdown": "- **Custard kam beim Kind nicht an (11/2026):** Trotz null Schärfe, Ei und Sojasauce-Umami hat er den Custard gar nicht gemocht — die Annahme „sicherer Treffer“ war falsch. Hack und Brokkoli waren für ihn okay.\n- **Temperatur beachten:** Der Custard hält in der dicken Schale sehr lange Hitze → Kinderportion zuerst auf einen flachen Teller löffeln und kurz abkühlen lassen. Brokkoliröschen daneben.",
       "tags": [
         "kind"
       ]
@@ -827,7 +827,7 @@
       "type": "learnings",
       "title": "Learnings",
       "cooked": "11/2026",
-      "summary": "**Gekocht 11/2026 (mit gemischtem Hack).** Technisch gelungen — der Custard war silky smooth, in der Textur ähnlich wie Seidentofu —, aber genau das hat uns weder geschmacklich noch vom Mundgefühl überzeugt: kein Wiederholungskandidat, und kein Fehler, den eine Rezeptkorrektur beheben würde. Was bleibt, sind die beiden Beilagen: Die Würzung des Hacks (Ingwer, Knoblauch, Soja-Austernsauce mit Stärke gebunden) war recht lecker und wird wiederverwendet; den Brokkoli machen wir ohnehin ähnlich, übernommen wird der Schuss geröstetes Sesamöl am Ende.",
+      "summary": "**Gekocht 11/2026 (mit gemischtem Hack).** Technisch gelungen — der Custard war silky smooth, in der Textur ähnlich wie Seidentofu —, aber genau das hat uns weder geschmacklich noch vom Mundgefühl überzeugt, und auch das Kind mochte den Custard gar nicht (Hack und Brokkoli waren für ihn okay): kein Wiederholungskandidat, und kein Fehler, den eine Rezeptkorrektur beheben würde. Was bleibt, sind die beiden Beilagen: Die Würzung des Hacks (Ingwer, Knoblauch, Soja-Austernsauce mit Stärke gebunden) war recht lecker und wird wiederverwendet; den Brokkoli machen wir ohnehin ähnlich, übernommen wird der Schuss geröstetes Sesamöl am Ende.",
       "details": "### Details\n- **Custard ist Geschmackssache, nicht Technikfrage:** Verhältnis 1 : 1,5, Sieben und sanfter Dampf haben das angestrebte Ergebnis geliefert. Die Stellschrauben aus den Notizen (1 : 2, Einzel-Schälchen) machen ihn nur noch seidiger, also eher schlechter für uns — nicht weiterverfolgen.\n- **Hack-Würzung als Baustein:** 300 g Hack knusprig braten, Frühlingszwiebel-Weiß, 2 Zehen Knoblauch und 15 g Ingwer 1 Min. mitbraten, mit 50 ml Hühnerbrühe + 2 EL Sojasauce + 1 EL Austernsauce + 1 TL Speisestärke binden (Schritte 2 und 7). Funktioniert unabhängig vom Custard, z. B. über Reis oder Nudeln mit dem Brokkoli daneben.\n- **Brokkoli:** 1 TL geröstetes Sesamöl nach dem Dämpfen unterschwenken (Schritt 6)."
     },
     {
@@ -850,8 +850,8 @@
     }
   ],
   "derived": {
-    "generatedAt": "2026-11-30T13:08:09Z",
-    "sourceHash": "9302b5e8c85ffacd",
+    "generatedAt": "2026-11-30T13:14:27Z",
+    "sourceHash": "f5f9be980f63a170",
     "quantities": [
       {
         "ingredient": "eier",

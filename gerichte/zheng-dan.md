@@ -2,7 +2,7 @@
 
 *Aktive Zeit \~32 Min., gesamt \~40 Min. Equipment: 14-L-Topf mit Deckel + Metall-Untersetzer (oder umgedrehte kleine Schüssel), flache hitzefeste Schale oder Auflaufform (Ø 20–22 cm, mind. 4 cm hoch), Alufolie für die Hebeschlinge, großer Teller oder Alufolie zum Abdecken, feines Sieb, große Pfanne (Edelstahl), Küchenwaage, Fleischthermometer, optional Bunsenbrenner.*
 
-Kantonesische Alltagsküche in Reinform: Eier werden mit handwarmer Hühnerbrühe gestreckt, durchs feine Sieb gestrichen und sanft gedämpft, bis ein spiegelglatter, porenfreier Herzhaft-Custard entsteht — Textur wie zarte Panna Cotta. Obendrauf kommt knusprig gebratenes Schweinehack mit Ingwer, Knoblauch und glänzender Soja-Austernsauce; daneben kurz gebratener Brokkoli für Crunch und Farbe. Rund 40 Minuten gesamt, 100 % REWE/Aldi, praktisch stärkefrei, komplett schwangerschaftstauglich — und für ein Kind, das Eier und Sojasauce liebt, ein sicherer Treffer.
+Kantonesische Alltagsküche in Reinform: Eier werden mit handwarmer Hühnerbrühe gestreckt, durchs feine Sieb gestrichen und sanft gedämpft, bis ein spiegelglatter, porenfreier Herzhaft-Custard entsteht — Textur wie zarte Panna Cotta. Obendrauf kommt knusprig gebratenes Schweinehack mit Ingwer, Knoblauch und glänzender Soja-Austernsauce; daneben kurz gebratener Brokkoli für Crunch und Farbe. Rund 40 Minuten gesamt, 100 % REWE/Aldi, praktisch stärkefrei, komplett schwangerschaftstauglich.
 
 ## Stil-Entscheidung
 
@@ -100,7 +100,7 @@ Die Custardschale an der Folienschlinge aus dem Topf heben und auf einen Unterse
 
 ## Kinder-Anpassung
 
-- **Eines der kindertauglichsten Gerichte im Repo:** null Schärfe, weiche Eier-Textur, Sojasauce-Umami — trifft exakt die bekannten Vorlieben.
+- **Custard kam beim Kind nicht an (11/2026):** Trotz null Schärfe, Ei und Sojasauce-Umami hat er den Custard gar nicht gemocht — die Annahme „sicherer Treffer“ war falsch. Hack und Brokkoli waren für ihn okay.
 - **Temperatur beachten:** Der Custard hält in der dicken Schale sehr lange Hitze → Kinderportion zuerst auf einen flachen Teller löffeln und kurz abkühlen lassen. Brokkoliröschen daneben.
 
 ## Schwangerschaft & GDM
@@ -113,7 +113,7 @@ Geprüft gegen den [Leitfaden](/schwangerschaft/leitfaden.md) — **ohne Sonderb
 
 ## Learnings
 
-**Gekocht 11/2026 (mit gemischtem Hack).** Technisch gelungen — der Custard war silky smooth, in der Textur ähnlich wie Seidentofu —, aber genau das hat uns weder geschmacklich noch vom Mundgefühl überzeugt: kein Wiederholungskandidat, und kein Fehler, den eine Rezeptkorrektur beheben würde. Was bleibt, sind die beiden Beilagen: Die Würzung des Hacks (Ingwer, Knoblauch, Soja-Austernsauce mit Stärke gebunden) war recht lecker und wird wiederverwendet; den Brokkoli machen wir ohnehin ähnlich, übernommen wird der Schuss geröstetes Sesamöl am Ende.
+**Gekocht 11/2026 (mit gemischtem Hack).** Technisch gelungen — der Custard war silky smooth, in der Textur ähnlich wie Seidentofu —, aber genau das hat uns weder geschmacklich noch vom Mundgefühl überzeugt, und auch das Kind mochte den Custard gar nicht (Hack und Brokkoli waren für ihn okay): kein Wiederholungskandidat, und kein Fehler, den eine Rezeptkorrektur beheben würde. Was bleibt, sind die beiden Beilagen: Die Würzung des Hacks (Ingwer, Knoblauch, Soja-Austernsauce mit Stärke gebunden) war recht lecker und wird wiederverwendet; den Brokkoli machen wir ohnehin ähnlich, übernommen wird der Schuss geröstetes Sesamöl am Ende.
 
 ### Details
 - **Custard ist Geschmackssache, nicht Technikfrage:** Verhältnis 1 : 1,5, Sieben und sanfter Dampf haben das angestrebte Ergebnis geliefert. Die Stellschrauben aus den Notizen (1 : 2, Einzel-Schälchen) machen ihn nur noch seidiger, also eher schlechter für uns — nicht weiterverfolgen.
