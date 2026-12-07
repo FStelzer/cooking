@@ -101,8 +101,8 @@
   "path": "../gerichte/chicken-adobo.json",
   "title": "Filipino Chicken Adobo — Hähnchenoberkeulen in Soja-Essig-Knoblauch-Sauce (4 Portionen)",
   "group": "gerichte",
-  "wip": true,
-  "cooked": false
+  "wip": false,
+  "cooked": true
  },
  {
   "path": "../gerichte/cochinita-pibil.json",

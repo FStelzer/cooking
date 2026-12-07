@@ -4,19 +4,18 @@
   "id": "gerichte/chicken-adobo",
   "kind": "dish",
   "title": "Filipino Chicken Adobo — Hähnchenoberkeulen in Soja-Essig-Knoblauch-Sauce (4 Portionen)",
-  "status": "wip",
+  "status": "done",
   "yields": {
     "text": "4 Portionen",
     "value": 4.0,
     "unit": "Portionen"
   },
-  "statusNote": "> [!NOTE]\n> **Status: In Arbeit** — ausgearbeitet 11/2026, noch nicht gekocht. Zu prüfen: Essig-Soja-Balance mit dem tatsächlich gekauften Essig, Salzigkeit nach dem Reduzieren (70 ml Sojasauce, Fleisch ungesalzen), Grillzeit der Haut.",
-  "intro": "*Aktive Zeit \\~30 Min., gesamt \\~1 Std. 10 Min. Equipment: Bräter/Schmortopf mit Deckel, kleiner Topf mit Deckel für den Reis, zweiter Topf für Pak Choi, Backblech, Fleischthermometer.*\n\nDas philippinische Nationalgericht und eines der besten Aufwand-Reward-Verhältnisse überhaupt: Hähnchen wird in Essig, Sojasauce, sehr viel Knoblauch, Lorbeer und ganzen Pfefferkörnern geschmort, bis die Sauce zu einer glänzenden, säuerlich-salzigen Glasur eingekocht ist. Ein Topf, kein Vorbereiten, null Schärfe. Dazu Reis, der die Sauce aufnimmt, ein kalter Tomaten-Gurken-Salat als Gegenpol und kurz gegarter Pak Choi.",
+  "intro": "*Aktive Zeit \\~40 Min., gesamt \\~1 Std. 10 Min. Equipment: Bräter/Schmortopf mit Deckel, kleiner Topf mit Deckel für den Reis, zweiter Topf für Pak Choi, Backblech, Fleischthermometer.*\n\nDas philippinische Nationalgericht und eines der besten Aufwand-Reward-Verhältnisse überhaupt: Hähnchen wird in Essig, Sojasauce, sehr viel Knoblauch, Lorbeer und ganzen Pfefferkörnern geschmort, bis die Sauce zu einer glänzenden, säuerlich-salzigen Glasur eingekocht ist. Ein Topf, kein Vorbereiten, null Schärfe. Dazu Reis, der die Sauce aufnimmt, ein kalter Tomaten-Gurken-Salat mit Limetten-Fischsaucen-Dressing als Gegenpol und kurz gegarter Pak Choi.",
   "times": {
-    "text": "Aktive Zeit ~30 Min., gesamt ~1 Std.",
+    "text": "Aktive Zeit ~40 Min., gesamt ~1 Std.",
     "active": {
-      "typical": "PT30M",
-      "source": "30 Min."
+      "typical": "PT40M",
+      "source": "40 Min."
     },
     "total": {
       "typical": "PT1H10M",
@@ -80,6 +79,45 @@
       "note": "2–3 Stück"
     },
     {
+      "id": "limette",
+      "name": "Limette",
+      "store": "REWE Center",
+      "group": "Obst & Gemüse",
+      "buy": {
+        "text": "1"
+      },
+      "note": "saftig; 2 EL Saft"
+    },
+    {
+      "id": "ingwer",
+      "name": "Ingwer",
+      "store": "REWE Center",
+      "group": "Obst & Gemüse",
+      "buy": {
+        "text": "10 g"
+      },
+      "note": "kleines Stück"
+    },
+    {
+      "id": "fruehlingszwiebeln",
+      "name": "Frühlingszwiebeln",
+      "store": "REWE Center",
+      "group": "Obst & Gemüse",
+      "buy": {
+        "text": "1 Bund"
+      },
+      "note": "2 Stangen"
+    },
+    {
+      "id": "koriander",
+      "name": "Koriander",
+      "store": "REWE Center",
+      "group": "Obst & Gemüse",
+      "buy": {
+        "text": "½ Bund"
+      }
+    },
+    {
       "id": "haehnchenoberkeulen",
       "name": "Hähnchenoberkeulen mit Haut und Knochen",
       "store": "REWE Center",
@@ -103,7 +141,7 @@
       "name": "Reisessig",
       "store": "Vorrat",
       "buy": {
-        "text": "150 ml"
+        "text": "135 ml"
       },
       "pantry": true,
       "note": "ungewürzt; oder Apfelessig"
@@ -140,9 +178,19 @@
       "name": "neutrales Öl",
       "store": "Vorrat",
       "buy": {
-        "text": "1 EL"
+        "text": "2 EL"
       },
       "pantry": true
+    },
+    {
+      "id": "fischsauce",
+      "name": "Fischsauce",
+      "store": "Vorrat",
+      "buy": {
+        "text": "1 EL"
+      },
+      "pantry": true,
+      "note": "Salat-Dressing"
     },
     {
       "id": "sesamoel",
@@ -244,14 +292,16 @@
                 "typical": "PT10M",
                 "source": "10 Min."
               },
-              "text": "1 EL Öl im Bräter bei mittelhoher Hitze erhitzen und die Oberkeulen in zwei Chargen **mit der Haut nach unten** 4–5 Min. braten, bis die Haut goldbraun ist und sich von selbst löst; nicht wenden, herausnehmen. Fett bis auf \\~1 EL abgießen.",
+              "text": "1 EL Öl im Bräter bei mittelhoher Hitze erhitzen und die Oberkeulen in zwei Chargen **mit der Haut nach unten** 4–5 Min. braten, bis die Haut goldbraun ist und sich von selbst löst; nicht wenden, herausnehmen. Fett bis auf \\~1 EL abgießen. Zwischen den Chargen 200 g Basmatireis in einem Sieb waschen, bis das Wasser klar bleibt, und 120 ml Reisessig, 70 ml Sojasauce und 150 ml Wasser abmessen. *Die Bratzeit ist die einzige Leerlaufzeit vor dem Schmoren — was hier erledigt ist, entzerrt die Beilagen-Phase.*",
               "action": "1 EL Öl im Bräter bei mittelhoher Hitze erhitzen und die Oberkeulen in zwei Chargen **mit der Haut nach unten** 4–5 Min. braten, bis die Haut goldbraun ist und sich von selbst löst; nicht wenden, herausnehmen.",
               "limits": [
                 "mit der Haut nach unten"
               ],
+              "why": "Die Bratzeit ist die einzige Leerlaufzeit vor dem Schmoren — was hier erledigt ist, entzerrt die Beilagen-Phase.",
               "cues": [
                 "bis die Haut goldbraun ist und sich von selbst löst",
-                "bis auf \\~1 EL abgießen"
+                "bis auf \\~1 EL abgießen",
+                "bis das Wasser klar bleibt"
               ],
               "timers": [
                 {
@@ -271,6 +321,38 @@
                     "value": 1.0,
                     "unit": "EL"
                   }
+                },
+                {
+                  "ref": "basmatireis",
+                  "amount": {
+                    "text": "200 g Basmatireis",
+                    "value": 200.0,
+                    "unit": "g"
+                  }
+                },
+                {
+                  "ref": "reisessig",
+                  "amount": {
+                    "text": "120 ml Reisessig",
+                    "value": 120.0,
+                    "unit": "ml"
+                  }
+                },
+                {
+                  "ref": "sojasauce",
+                  "amount": {
+                    "text": "70 ml Sojasauce",
+                    "value": 70.0,
+                    "unit": "ml"
+                  }
+                },
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "150 ml Wasser",
+                    "value": 150.0,
+                    "unit": "ml"
+                  }
                 }
               ],
               "meta": "*nach Hähnchen vorbereiten · Herd*",
@@ -280,7 +362,7 @@
                   "units": 1
                 }
               ],
-              "attention": "active",
+              "attention": "attended",
               "after": [
                 "step:haehnchen-vorbereiten"
               ]
@@ -437,10 +519,11 @@
                 "source": "5 Min. + 20 Min."
               },
               "attention": "passive",
-              "text": "200 g Basmatireis in einem Sieb waschen, bis das Wasser klar bleibt, mit 300 ml Wasser und 1 Prise Salz aufkochen. Deckel auf, kleinste Hitze, 12 Min. garen, dann vom Herd nehmen und 10 Min. zugedeckt ruhen lassen.",
-              "action": "200 g Basmatireis in einem Sieb waschen, bis das Wasser klar bleibt, mit 300 ml Wasser und 1 Prise Salz aufkochen.",
+              "text": "Sobald der Deckel auf dem Bräter ist: die 200 g gewaschenen Basmatireis mit 300 ml Wasser und 1 Prise Salz aufkochen. Deckel auf, kleinste Hitze, 12 Min. garen, dann vom Herd nehmen und zugedeckt mindestens 10 Min. ruhen lassen. *Der Reis ist die längste Beilage und zuerst dran; zugedeckt bleibt er bis zum Anrichten heiß.*",
+              "action": "Sobald der Deckel auf dem Bräter ist: die 200 g gewaschenen Basmatireis mit 300 ml Wasser und 1 Prise Salz aufkochen.",
+              "why": "Der Reis ist die längste Beilage und zuerst dran; zugedeckt bleibt er bis zum Anrichten heiß.",
               "cues": [
-                "bis das Wasser klar bleibt"
+                "bis zum Anrichten heiß"
               ],
               "timers": [
                 {
@@ -449,23 +532,17 @@
                     "typical": "PT12M"
                   },
                   "text": "12 Min."
-                },
-                {
-                  "label": "Reis kochen",
-                  "duration": {
-                    "typical": "PT10M"
-                  },
-                  "text": "10 Min."
                 }
               ],
               "ingredients": [
                 {
                   "ref": "basmatireis",
                   "amount": {
-                    "text": "200 g Basmatireis",
+                    "text": "200 g gewaschenen Basmatireis",
                     "value": 200.0,
                     "unit": "g"
-                  }
+                  },
+                  "reuse": true
                 },
                 {
                   "ref": "wasser",
@@ -496,17 +573,49 @@
             {
               "id": "salat",
               "label": "6",
-              "heading": "**6. Salat (10 Min., parallel)**",
+              "heading": "**6. Salat (12 Min., parallel)**",
               "title": "Salat",
               "duration": {
-                "typical": "PT10M",
-                "source": "10 Min."
+                "typical": "PT12M",
+                "source": "12 Min."
               },
               "parallel": true,
-              "text": "400 g Tomaten in Spalten, 1 Salatgurke in halbe Scheiben und 1 kleine rote Zwiebel in feine Ringe schneiden, mit 1 EL Reisessig und ½ TL Salz mischen. Kalt stellen. *Kalt, sauer, knackig — der Gegenpol zur dunklen, salzigen Sauce.*",
-              "action": "400 g Tomaten in Spalten, 1 Salatgurke in halbe Scheiben und 1 kleine rote Zwiebel in feine Ringe schneiden, mit 1 EL Reisessig und ½ TL Salz mischen.",
-              "why": "Kalt, sauer, knackig — der Gegenpol zur dunklen, salzigen Sauce.",
+              "text": "Für das Dressing 2 EL Limettensaft, 1 EL Fischsauce, 1 EL neutrales Öl und 1 TL fein geriebenen Ingwer in einer kleinen Schüssel verrühren. 400 g Tomaten in Spalten, 1 Salatgurke in halbe Scheiben, 1 kleine rote Zwiebel in feine Ringe und 2 Frühlingszwiebeln in feine Ringe schneiden, ½ Bund Koriander grob hacken. Gemüse und Dressing **getrennt** kalt stellen — angemacht wird erst beim Anrichten, sonst ziehen die Tomaten Wasser. *Limette statt Essig: eine andere, frischere Säure als die der Adobo-Sauce; Fischsauce und Ingwer geben Tiefe, ohne den Salat schwer zu machen. Kalt, sauer, knackig bleibt der Gegenpol zur dunklen, salzigen Sauce.*",
+              "action": "Für das Dressing 2 EL Limettensaft, 1 EL Fischsauce, 1 EL neutrales Öl und 1 TL fein geriebenen Ingwer in einer kleinen Schüssel verrühren.",
+              "why": "Limette statt Essig: eine andere, frischere Säure als die der Adobo-Sauce; Fischsauce und Ingwer geben Tiefe, ohne den Salat schwer zu machen. Kalt, sauer, knackig bleibt der Gegenpol zur dunklen, salzigen Sauce.",
               "ingredients": [
+                {
+                  "ref": "limette",
+                  "amount": {
+                    "text": "2 EL Limettensaft",
+                    "value": 2.0,
+                    "unit": "EL"
+                  }
+                },
+                {
+                  "ref": "fischsauce",
+                  "amount": {
+                    "text": "1 EL Fischsauce",
+                    "value": 1.0,
+                    "unit": "EL"
+                  }
+                },
+                {
+                  "ref": "oel",
+                  "amount": {
+                    "text": "1 EL neutrales Öl",
+                    "value": 1.0,
+                    "unit": "EL"
+                  }
+                },
+                {
+                  "ref": "ingwer",
+                  "amount": {
+                    "text": "1 TL fein geriebenen Ingwer",
+                    "value": 1.0,
+                    "unit": "TL"
+                  }
+                },
                 {
                   "ref": "tomaten",
                   "amount": {
@@ -532,19 +641,19 @@
                   }
                 },
                 {
-                  "ref": "reisessig",
+                  "ref": "fruehlingszwiebeln",
                   "amount": {
-                    "text": "1 EL Reisessig",
-                    "value": 1.0,
-                    "unit": "EL"
+                    "text": "2 Frühlingszwiebeln",
+                    "value": 2.0,
+                    "unit": "Stück"
                   }
                 },
                 {
-                  "ref": "salz",
+                  "ref": "koriander",
                   "amount": {
-                    "text": "½ TL Salz",
+                    "text": "½ Bund Koriander",
                     "value": 0.5,
-                    "unit": "TL"
+                    "unit": "Bund"
                   }
                 }
               ],
@@ -554,9 +663,9 @@
                 {
                   "label": "Salat",
                   "duration": {
-                    "typical": "PT10M"
+                    "typical": "PT12M"
                   },
-                  "text": "10 Min."
+                  "text": "12 Min."
                 }
               ],
               "after": []
@@ -769,7 +878,7 @@
                 "source": "ca. 3 Min.",
                 "estimated": true
               },
-              "text": "Reis auf die Teller geben, Sauce und weichen Knoblauch über den Reis löffeln und die Oberkeulen **mit der krossen Haut nach oben** daraufsetzen — nicht mehr in der Sauce wenden, sonst weicht die Haut sofort wieder auf. Pak Choi und Salat daneben. Lorbeerblätter liegen lassen oder herausnehmen.",
+              "text": "Reis auf die Teller geben, Sauce und weichen Knoblauch über den Reis löffeln und die Oberkeulen **mit der krossen Haut nach oben** daraufsetzen — nicht mehr in der Sauce wenden, sonst weicht die Haut sofort wieder auf. Das Salatgemüse mit dem Dressing und dem gehackten Koriander mischen, abschmecken (flach → ein paar Tropfen Fischsauce, stumpf → Limette). Pak Choi und Salat daneben. Lorbeerblätter liegen lassen oder herausnehmen.",
               "action": "Reis auf die Teller geben, Sauce und weichen Knoblauch über den Reis löffeln und die Oberkeulen **mit der krossen Haut nach oben** daraufsetzen — nicht mehr in der Sauce wenden, sonst weicht die Haut sofort wieder auf.",
               "limits": [
                 "mit der krossen Haut nach oben"
@@ -830,15 +939,37 @@
           },
           {
             "phase": "kochtag",
-            "text": "Reis kochen, Salat, Pak Choi vorbereiten",
+            "text": "Reis kochen",
             "at": {
               "ref": "anchor",
-              "offset": "-PT40M"
+              "offset": "-PT50M"
             },
-            "source": "T−0:40",
+            "source": "T−0:50",
             "steps": [
-              "reis-kochen",
-              "salat",
+              "reis-kochen"
+            ]
+          },
+          {
+            "phase": "kochtag",
+            "text": "Salat",
+            "at": {
+              "ref": "anchor",
+              "offset": "-PT42M"
+            },
+            "source": "T−0:42",
+            "steps": [
+              "salat"
+            ]
+          },
+          {
+            "phase": "kochtag",
+            "text": "Pak Choi vorbereiten",
+            "at": {
+              "ref": "anchor",
+              "offset": "-PT28M"
+            },
+            "source": "T−0:28",
+            "steps": [
               "pak-choi-vorbereiten"
             ]
           },
@@ -897,7 +1028,7 @@
       "type": "markdown",
       "title": "Kinder-Anpassung",
       "level": 2,
-      "markdown": "- **Mild by design** — keine Schärfe, viel Sojasauce: trifft die Vorlieben. Die reduzierte Sauce ist aber salzig und säuerlich; fürs Kind nur 1 EL über den Reis und das Fleisch vom Knochen lösen.\n- **Pfefferkörner** vor dem Servieren von der Kinderportion absammeln — ein zerbissenes Korn ist für einen Dreijährigen scharf.\n- Der weich geschmorte Knoblauch ist mild und süßlich; anbieten.",
+      "markdown": "- **Mild by design** — keine Schärfe, viel Sojasauce: trifft die Vorlieben. Die reduzierte Sauce ist aber salzig und säuerlich; fürs Kind nur 1 EL über den Reis und das Fleisch vom Knochen lösen.\n- **Pfefferkörner** vor dem Servieren von der Kinderportion absammeln — ein zerbissenes Korn ist für einen Dreijährigen scharf.\n- Der weich geschmorte Knoblauch ist mild und süßlich; anbieten.\n- **Salat:** Tomaten und Gurke fürs Kind vor dem Anmachen abnehmen — die Fischsaucen-Limetten-Richtung kam schon beim Bún chả nicht an. Dressing zum Probieren anbieten.",
       "tags": [
         "kind"
       ]
@@ -912,6 +1043,12 @@
       ]
     },
     {
+      "type": "learnings",
+      "title": "Learnings",
+      "cooked": "12/2026",
+      "summary": "**Gekocht 12/2026.** Wirklich lecker, kommt wieder. Zeitlich mit 1 Std. 10 Min. etwas knapp, weil sich Reis, Salat und Pak Choi in der Schmorzeit drängten — die Abfolge ist jetzt entzerrt: Reis waschen und Flüssigkeiten abmessen während des Anbratens, Reis direkt nach dem Zudeckeln aufsetzen, dann Salat, dann Pak Choi. Der Salat (nur Reisessig und Salz) war ziemlich simpel → neues Dressing aus Limette, Fischsauce, Ingwer und etwas Öl mit Frühlingszwiebel und Koriander, erst beim Anrichten angemacht; er soll der Frische-Gegenpol zur Sauce bleiben. Neue Abfolge und Dressing sind beim nächsten Mal zu prüfen."
+    },
+    {
       "type": "markdown",
       "title": "Notizen",
       "level": 2,
@@ -924,15 +1061,15 @@
       "type": "markdown",
       "title": "Quellen & Entscheidungen",
       "level": 2,
-      "markdown": "Recherche 11/2026 über Websuche; die Rezepte wurden nicht im Volltext nachgekocht oder gegengelesen, die Zahlen stammen aus den Suchauszügen.\n\n- [Hot Thai Kitchen — Chicken Adobo](https://hot-thai-kitchen.com/?p=3900): 6 Oberkeulen mit Haut und Knochen, ¼ Tasse Sojasauce, ⅓ Tasse Zuckerrohressig (\\~1,3 : 1); Zuckerrohressig sei milder als Branntweinessig.\n- [Cooking Classy — Chicken Adobo](https://www.cookingclassy.com/?p=47181): je ½ Tasse Zuckerrohr- oder Reisessig und Sojasauce auf 6 Oberkeulen (1 : 1) — Beleg für Reisessig als Ersatz.\n- [Rasa Malaysia — Classic Chicken Adobo](https://rasamalaysia.com/classic-chicken-adobo-recipe/): 1 : 1; für „trockenes“ Adobo die Sauce fast vollständig einkochen.\n- [Christie at Home — Chicken Adobo](https://christieathome.com/blog/chicken-adobo/): 2 : 1 Essig zu Sojasauce; Essig zugeben und zunächst nicht rühren.\n- [RecipeTin Eats — Filipino Chicken Adobo](https://www.recipetineats.com/filipino-chicken-adobo/): weit verbreitete Version mit braunem Zucker und stark reduzierter Glasur — hier bewusst ohne Zucker.\n- **Eigene Entscheidungen:** Verhältnis 1,7 : 1 mit 70 ml Sojasauce und ungesalzenem Fleisch (nach Review 11/2026 von 80 ml + ½ TL Salz gesenkt), kein Zucker, Grill-Finish für die Haut, Basmati statt Jasminreis, Pak Choi als zweite Beilage. Wasser- und Reduktionsmengen sind Schätzungen und beim ersten Kochen zu prüfen.",
+      "markdown": "Recherche 11/2026 über Websuche; die Rezepte wurden nicht im Volltext nachgekocht oder gegengelesen, die Zahlen stammen aus den Suchauszügen.\n\n- [Hot Thai Kitchen — Chicken Adobo](https://hot-thai-kitchen.com/?p=3900): 6 Oberkeulen mit Haut und Knochen, ¼ Tasse Sojasauce, ⅓ Tasse Zuckerrohressig (\\~1,3 : 1); Zuckerrohressig sei milder als Branntweinessig.\n- [Cooking Classy — Chicken Adobo](https://www.cookingclassy.com/?p=47181): je ½ Tasse Zuckerrohr- oder Reisessig und Sojasauce auf 6 Oberkeulen (1 : 1) — Beleg für Reisessig als Ersatz.\n- [Rasa Malaysia — Classic Chicken Adobo](https://rasamalaysia.com/classic-chicken-adobo-recipe/): 1 : 1; für „trockenes“ Adobo die Sauce fast vollständig einkochen.\n- [Christie at Home — Chicken Adobo](https://christieathome.com/blog/chicken-adobo/): 2 : 1 Essig zu Sojasauce; Essig zugeben und zunächst nicht rühren.\n- [RecipeTin Eats — Filipino Chicken Adobo](https://www.recipetineats.com/filipino-chicken-adobo/): weit verbreitete Version mit braunem Zucker und stark reduzierter Glasur — hier bewusst ohne Zucker.\n- **Eigene Entscheidungen:** Verhältnis 1,7 : 1 mit 70 ml Sojasauce und ungesalzenem Fleisch (nach Review 11/2026 von 80 ml + ½ TL Salz gesenkt), kein Zucker, Grill-Finish für die Haut, Basmati statt Jasminreis, Pak Choi als zweite Beilage. Salat-Dressing (seit 12/2026) angelehnt an philippinische Tomatensalate mit Patis und Kalamansi (*ensaladang kamatis*), Limette als Kalamansi-Ersatz — ohne Einzelquelle, ungetestet.",
       "tags": [
         "quellen"
       ]
     }
   ],
   "derived": {
-    "generatedAt": "2026-11-26T15:04:29Z",
-    "sourceHash": "0d3cba1b25c88a10",
+    "generatedAt": "2026-12-07T08:22:59Z",
+    "sourceHash": "32e03743e1727890",
     "quantities": [
       {
         "ingredient": "knoblauch",
@@ -1000,6 +1137,58 @@
         }
       },
       {
+        "ingredient": "limette",
+        "total": {
+          "text": "2 EL",
+          "value": 2.0,
+          "max": 2.0,
+          "unit": "EL",
+          "approx": false
+        },
+        "perTask": {
+          "main": "2 EL Limettensaft"
+        }
+      },
+      {
+        "ingredient": "ingwer",
+        "total": {
+          "text": "1 TL",
+          "value": 1.0,
+          "max": 1.0,
+          "unit": "TL",
+          "approx": false
+        },
+        "perTask": {
+          "main": "1 TL fein geriebenen Ingwer"
+        }
+      },
+      {
+        "ingredient": "fruehlingszwiebeln",
+        "total": {
+          "text": "2",
+          "value": 2.0,
+          "max": 2.0,
+          "unit": "Stück",
+          "approx": false
+        },
+        "perTask": {
+          "main": "2 Frühlingszwiebeln"
+        }
+      },
+      {
+        "ingredient": "koriander",
+        "total": {
+          "text": "½ Bund",
+          "value": 0.5,
+          "max": 0.5,
+          "unit": "Bund",
+          "approx": false
+        },
+        "perTask": {
+          "main": "½ Bund Koriander"
+        }
+      },
+      {
         "ingredient": "haehnchenoberkeulen",
         "total": {
           "text": "8",
@@ -1028,27 +1217,27 @@
       {
         "ingredient": "reisessig",
         "total": {
-          "text": "150 ml",
-          "value": 150.0,
-          "max": 150.0,
+          "text": "255 ml",
+          "value": 255.0,
+          "max": 255.0,
           "unit": "ml",
           "approx": false
         },
         "perTask": {
-          "main": "120 ml Reisessig + 1 EL Reisessig + 1 EL Reisessig"
+          "main": "120 ml Reisessig + 120 ml Reisessig + 1 EL Reisessig"
         }
       },
       {
         "ingredient": "sojasauce",
         "total": {
-          "text": "70 ml",
-          "value": 70.0,
-          "max": 70.0,
+          "text": "140 ml",
+          "value": 140.0,
+          "max": 140.0,
           "unit": "ml",
           "approx": false
         },
         "perTask": {
-          "main": "70 ml Sojasauce"
+          "main": "70 ml Sojasauce + 70 ml Sojasauce"
         }
       },
       {
@@ -1080,6 +1269,19 @@
       {
         "ingredient": "oel",
         "total": {
+          "text": "2 EL",
+          "value": 2.0,
+          "max": 2.0,
+          "unit": "EL",
+          "approx": false
+        },
+        "perTask": {
+          "main": "1 EL Öl + 1 EL neutrales Öl"
+        }
+      },
+      {
+        "ingredient": "fischsauce",
+        "total": {
           "text": "1 EL",
           "value": 1.0,
           "max": 1.0,
@@ -1087,7 +1289,7 @@
           "approx": false
         },
         "perTask": {
-          "main": "1 EL Öl"
+          "main": "1 EL Fischsauce"
         }
       },
       {
@@ -1106,37 +1308,27 @@
       {
         "ingredient": "salz",
         "total": {
-          "text": "½ TL + 1 Prise",
-          "value": 0.5,
-          "max": 0.5,
-          "unit": "TL",
-          "approx": false,
-          "plus": [
-            {
-              "text": "1 Prise",
-              "value": 1.0,
-              "max": 1.0,
-              "unit": "Prise",
-              "approx": false
-            }
-          ]
+          "text": "1 Prise",
+          "value": 1.0,
+          "max": 1.0,
+          "unit": "Prise",
+          "approx": false
         },
         "perTask": {
-          "main": "1 Prise Salz + ½ TL Salz"
-        },
-        "unitMixed": true
+          "main": "1 Prise Salz"
+        }
       },
       {
         "ingredient": "wasser",
         "total": {
-          "text": "480–495 ml",
-          "value": 480.0,
-          "max": 495.0,
+          "text": "630–645 ml",
+          "value": 630.0,
+          "max": 645.0,
           "unit": "ml",
           "approx": false
         },
         "perTask": {
-          "main": "150 ml Wasser + 300 ml Wasser + 2–3 EL Wasser"
+          "main": "150 ml Wasser + 150 ml Wasser + 300 ml Wasser + 2–3 EL Wasser"
         }
       }
     ],
@@ -1227,6 +1419,73 @@
               "text": "400 g"
             },
             "note": "2–3 Stück"
+          },
+          {
+            "ingredient": "limette",
+            "name": "Limette",
+            "need": {
+              "text": "2 EL",
+              "value": 2.0,
+              "max": 2.0,
+              "unit": "EL",
+              "approx": false
+            },
+            "display": "2 EL",
+            "inStock": false,
+            "buy": {
+              "text": "1"
+            },
+            "note": "saftig; 2 EL Saft"
+          },
+          {
+            "ingredient": "ingwer",
+            "name": "Ingwer",
+            "need": {
+              "text": "1 TL",
+              "value": 1.0,
+              "max": 1.0,
+              "unit": "TL",
+              "approx": false
+            },
+            "display": "1 TL",
+            "inStock": false,
+            "buy": {
+              "text": "10 g"
+            },
+            "note": "kleines Stück"
+          },
+          {
+            "ingredient": "fruehlingszwiebeln",
+            "name": "Frühlingszwiebeln",
+            "need": {
+              "text": "2",
+              "value": 2.0,
+              "max": 2.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "display": "2",
+            "inStock": false,
+            "buy": {
+              "text": "1 Bund"
+            },
+            "note": "2 Stangen"
+          },
+          {
+            "ingredient": "koriander",
+            "name": "Koriander",
+            "need": {
+              "text": "½ Bund",
+              "value": 0.5,
+              "max": 0.5,
+              "unit": "Bund",
+              "approx": false
+            },
+            "display": "½ Bund",
+            "inStock": false,
+            "buy": {
+              "text": "½ Bund"
+            }
           }
         ]
       },
@@ -1283,16 +1542,16 @@
             "ingredient": "reisessig",
             "name": "Reisessig",
             "need": {
-              "text": "150 ml",
-              "value": 150.0,
-              "max": 150.0,
+              "text": "255 ml",
+              "value": 255.0,
+              "max": 255.0,
               "unit": "ml",
               "approx": false
             },
-            "display": "150 ml",
+            "display": "255 ml",
             "inStock": false,
             "buy": {
-              "text": "150 ml"
+              "text": "135 ml"
             },
             "pantry": true,
             "note": "ungewürzt; oder Apfelessig"
@@ -1301,13 +1560,13 @@
             "ingredient": "sojasauce",
             "name": "Sojasauce",
             "need": {
-              "text": "70 ml",
-              "value": 70.0,
-              "max": 70.0,
+              "text": "140 ml",
+              "value": 140.0,
+              "max": 140.0,
               "unit": "ml",
               "approx": false
             },
-            "display": "70 ml",
+            "display": "140 ml",
             "inStock": false,
             "buy": {
               "text": "70 ml"
@@ -1352,6 +1611,23 @@
             "ingredient": "oel",
             "name": "neutrales Öl",
             "need": {
+              "text": "2 EL",
+              "value": 2.0,
+              "max": 2.0,
+              "unit": "EL",
+              "approx": false
+            },
+            "display": "2 EL",
+            "inStock": false,
+            "buy": {
+              "text": "2 EL"
+            },
+            "pantry": true
+          },
+          {
+            "ingredient": "fischsauce",
+            "name": "Fischsauce",
+            "need": {
               "text": "1 EL",
               "value": 1.0,
               "max": 1.0,
@@ -1363,7 +1639,8 @@
             "buy": {
               "text": "1 EL"
             },
-            "pantry": true
+            "pantry": true,
+            "note": "Salat-Dressing"
           },
           {
             "ingredient": "sesamoel",
@@ -1387,22 +1664,13 @@
             "ingredient": "salz",
             "name": "Salz",
             "need": {
-              "text": "½ TL + 1 Prise",
-              "value": 0.5,
-              "max": 0.5,
-              "unit": "TL",
-              "approx": false,
-              "plus": [
-                {
-                  "text": "1 Prise",
-                  "value": 1.0,
-                  "max": 1.0,
-                  "unit": "Prise",
-                  "approx": false
-                }
-              ]
+              "text": "1 Prise",
+              "value": 1.0,
+              "max": 1.0,
+              "unit": "Prise",
+              "approx": false
             },
-            "display": "½ TL + 1 Prise",
+            "display": "1 Prise",
             "inStock": false,
             "pantry": true
           },
@@ -1410,13 +1678,13 @@
             "ingredient": "wasser",
             "name": "Wasser",
             "need": {
-              "text": "480–495 ml",
-              "value": 480.0,
-              "max": 495.0,
+              "text": "630–645 ml",
+              "value": 630.0,
+              "max": 645.0,
               "unit": "ml",
               "approx": false
             },
-            "display": "480–495 ml",
+            "display": "630–645 ml",
             "inStock": false,
             "pantry": true
           }

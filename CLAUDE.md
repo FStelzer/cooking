@@ -409,6 +409,9 @@ Hand editieren, Learnings gehören in die Rezeptdatei.
 - ✅ **Zhēng Dàn — chinesischer gedämpfter Eier-Custard mit knusprigem Schweinehack (3 Portionen)** (siehe `gerichte/zheng-dan.md`)
   **Gekocht 11/2026 (mit gemischtem Hack).** Technisch gelungen — der Custard war silky smooth, in der Textur ähnlich wie Seidentofu —, aber genau das hat uns weder geschmacklich noch vom Mundgefühl überzeugt, und auch das Kind mochte den Custard gar nicht (Hack und Brokkoli waren für ihn okay): kein Wiederholungskandidat, und kein Fehler, den eine Rezeptkorrektur beheben würde. Was bleibt, sind die beiden Beilagen: Die Würzung des Hacks (Ingwer, Knoblauch, Soja-Austernsauce mit Stärke gebunden) war recht lecker und wird wiederverwendet; den Brokkoli machen wir ohnehin ähnlich, übernommen wird der Schuss geröstetes Sesamöl am Ende.
 
+- ✅ **Filipino Chicken Adobo — Hähnchenoberkeulen in Soja-Essig-Knoblauch-Sauce (4 Portionen)** (siehe `gerichte/chicken-adobo.md`)
+  **Gekocht 12/2026.** Wirklich lecker, kommt wieder. Zeitlich mit 1 Std. 10 Min. etwas knapp, weil sich Reis, Salat und Pak Choi in der Schmorzeit drängten — die Abfolge ist jetzt entzerrt: Reis waschen und Flüssigkeiten abmessen während des Anbratens, Reis direkt nach dem Zudeckeln aufsetzen, dann Salat, dann Pak Choi. Der Salat (nur Reisessig und Salz) war ziemlich simpel → neues Dressing aus Limette, Fischsauce, Ingwer und etwas Öl mit Frühlingszwiebel und Koriander, erst beim Anrichten angemacht; er soll der Frische-Gegenpol zur Sauce bleiben. Neue Abfolge und Dressing sind beim nächsten Mal zu prüfen.
+
 <!-- learnings:end -->
 
 ## Ideen für nächste Projekte

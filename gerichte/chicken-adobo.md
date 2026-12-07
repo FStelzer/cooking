@@ -1,11 +1,8 @@
-# 🚧 Filipino Chicken Adobo — Hähnchenoberkeulen in Soja-Essig-Knoblauch-Sauce (4 Portionen)
+# Filipino Chicken Adobo — Hähnchenoberkeulen in Soja-Essig-Knoblauch-Sauce (4 Portionen)
 
-> [!NOTE]
-> **Status: In Arbeit** — ausgearbeitet 11/2026, noch nicht gekocht. Zu prüfen: Essig-Soja-Balance mit dem tatsächlich gekauften Essig, Salzigkeit nach dem Reduzieren (70 ml Sojasauce, Fleisch ungesalzen), Grillzeit der Haut.
+*Aktive Zeit \~40 Min., gesamt \~1 Std. 10 Min. Equipment: Bräter/Schmortopf mit Deckel, kleiner Topf mit Deckel für den Reis, zweiter Topf für Pak Choi, Backblech, Fleischthermometer.*
 
-*Aktive Zeit \~30 Min., gesamt \~1 Std. 10 Min. Equipment: Bräter/Schmortopf mit Deckel, kleiner Topf mit Deckel für den Reis, zweiter Topf für Pak Choi, Backblech, Fleischthermometer.*
-
-Das philippinische Nationalgericht und eines der besten Aufwand-Reward-Verhältnisse überhaupt: Hähnchen wird in Essig, Sojasauce, sehr viel Knoblauch, Lorbeer und ganzen Pfefferkörnern geschmort, bis die Sauce zu einer glänzenden, säuerlich-salzigen Glasur eingekocht ist. Ein Topf, kein Vorbereiten, null Schärfe. Dazu Reis, der die Sauce aufnimmt, ein kalter Tomaten-Gurken-Salat als Gegenpol und kurz gegarter Pak Choi.
+Das philippinische Nationalgericht und eines der besten Aufwand-Reward-Verhältnisse überhaupt: Hähnchen wird in Essig, Sojasauce, sehr viel Knoblauch, Lorbeer und ganzen Pfefferkörnern geschmort, bis die Sauce zu einer glänzenden, säuerlich-salzigen Glasur eingekocht ist. Ein Topf, kein Vorbereiten, null Schärfe. Dazu Reis, der die Sauce aufnimmt, ein kalter Tomaten-Gurken-Salat mit Limetten-Fischsaucen-Dressing als Gegenpol und kurz gegarter Pak Choi.
 
 ## Stil-Entscheidung
 
@@ -31,6 +28,10 @@ Das philippinische Nationalgericht und eines der besten Aufwand-Reward-Verhältn
 - [ ] 1 Salatgurke
 - [ ] 1 kleine rote Zwiebel
 - [ ] 400 g Pak Choi *(2–3 Stück)*
+- [ ] 1 Limette *(saftig; 2 EL Saft)*
+- [ ] 10 g Ingwer *(kleines Stück)*
+- [ ] 1 Bund Frühlingszwiebeln *(2 Stangen)*
+- [ ] ½ Bund Koriander
 
 **Fleisch & Fisch:**
 - [ ] 1,3 kg Hähnchenoberkeulen mit Haut und Knochen *(8 Stück)*
@@ -39,11 +40,12 @@ Das philippinische Nationalgericht und eines der besten Aufwand-Reward-Verhältn
 - [ ] 200 g Basmatireis
 
 ### Vorrat prüfen
-- [ ] 150 ml Reisessig *(ungewürzt; oder Apfelessig)*
+- [ ] 135 ml Reisessig *(ungewürzt; oder Apfelessig)*
 - [ ] 70 ml Sojasauce
 - [ ] 4 Lorbeerblätter
 - [ ] 1 TL schwarze Pfefferkörner
-- [ ] 1 EL neutrales Öl
+- [ ] 2 EL neutrales Öl
+- [ ] 1 EL Fischsauce *(Salat-Dressing)*
 - [ ] 1 TL Sesamöl *(Pak Choi, optional)*
 - [ ] Salz
 
@@ -55,7 +57,7 @@ Das philippinische Nationalgericht und eines der besten Aufwand-Reward-Verhältn
 
 **2. Anbraten (10 Min.)**
 *nach Hähnchen vorbereiten · Herd*
-1 EL Öl im Bräter bei mittelhoher Hitze erhitzen und die Oberkeulen in zwei Chargen **mit der Haut nach unten** 4–5 Min. braten, bis die Haut goldbraun ist und sich von selbst löst; nicht wenden, herausnehmen. Fett bis auf \~1 EL abgießen.
+1 EL Öl im Bräter bei mittelhoher Hitze erhitzen und die Oberkeulen in zwei Chargen **mit der Haut nach unten** 4–5 Min. braten, bis die Haut goldbraun ist und sich von selbst löst; nicht wenden, herausnehmen. Fett bis auf \~1 EL abgießen. Zwischen den Chargen 200 g Basmatireis in einem Sieb waschen, bis das Wasser klar bleibt, und 120 ml Reisessig, 70 ml Sojasauce und 150 ml Wasser abmessen. *Die Bratzeit ist die einzige Leerlaufzeit vor dem Schmoren — was hier erledigt ist, entzerrt die Beilagen-Phase.*
 
 **3. Sauce ansetzen (5 Min.)**
 *nach Anbraten · Herd*
@@ -69,11 +71,11 @@ Oberkeulen mit der Haut nach unten einlegen, Deckel auf, bei kleiner Hitze 15 Mi
 
 **5. Reis kochen (5 Min. + 20 Min. passiv)**
 *jederzeit · Herd*
-200 g Basmatireis in einem Sieb waschen, bis das Wasser klar bleibt, mit 300 ml Wasser und 1 Prise Salz aufkochen. Deckel auf, kleinste Hitze, 12 Min. garen, dann vom Herd nehmen und 10 Min. zugedeckt ruhen lassen.
+Sobald der Deckel auf dem Bräter ist: die 200 g gewaschenen Basmatireis mit 300 ml Wasser und 1 Prise Salz aufkochen. Deckel auf, kleinste Hitze, 12 Min. garen, dann vom Herd nehmen und zugedeckt mindestens 10 Min. ruhen lassen. *Der Reis ist die längste Beilage und zuerst dran; zugedeckt bleibt er bis zum Anrichten heiß.*
 
-**6. Salat (10 Min., parallel)**
+**6. Salat (12 Min., parallel)**
 *jederzeit*
-400 g Tomaten in Spalten, 1 Salatgurke in halbe Scheiben und 1 kleine rote Zwiebel in feine Ringe schneiden, mit 1 EL Reisessig und ½ TL Salz mischen. Kalt stellen. *Kalt, sauer, knackig — der Gegenpol zur dunklen, salzigen Sauce.*
+Für das Dressing 2 EL Limettensaft, 1 EL Fischsauce, 1 EL neutrales Öl und 1 TL fein geriebenen Ingwer in einer kleinen Schüssel verrühren. 400 g Tomaten in Spalten, 1 Salatgurke in halbe Scheiben, 1 kleine rote Zwiebel in feine Ringe und 2 Frühlingszwiebeln in feine Ringe schneiden, ½ Bund Koriander grob hacken. Gemüse und Dressing **getrennt** kalt stellen — angemacht wird erst beim Anrichten, sonst ziehen die Tomaten Wasser. *Limette statt Essig: eine andere, frischere Säure als die der Adobo-Sauce; Fischsauce und Ingwer geben Tiefe, ohne den Salat schwer zu machen. Kalt, sauer, knackig bleibt der Gegenpol zur dunklen, salzigen Sauce.*
 
 **7. Pak Choi vorbereiten (5 Min., parallel)**
 *jederzeit · Herd*
@@ -95,7 +97,7 @@ Blech auf die zweite Schiene von oben schieben und die Haut 3–4 Min. grillen, 
 
 **11. Anrichten (ca. 3 Min.)**
 *nach Haut grillen, Reis kochen, Salat*
-Reis auf die Teller geben, Sauce und weichen Knoblauch über den Reis löffeln und die Oberkeulen **mit der krossen Haut nach oben** daraufsetzen — nicht mehr in der Sauce wenden, sonst weicht die Haut sofort wieder auf. Pak Choi und Salat daneben. Lorbeerblätter liegen lassen oder herausnehmen.
+Reis auf die Teller geben, Sauce und weichen Knoblauch über den Reis löffeln und die Oberkeulen **mit der krossen Haut nach oben** daraufsetzen — nicht mehr in der Sauce wenden, sonst weicht die Haut sofort wieder auf. Das Salatgemüse mit dem Dressing und dem gehackten Koriander mischen, abschmecken (flach → ein paar Tropfen Fischsauce, stumpf → Limette). Pak Choi und Salat daneben. Lorbeerblätter liegen lassen oder herausnehmen.
 
 ## Zeitplan
 
@@ -103,7 +105,9 @@ Reis auf die Teller geben, Sauce und weichen Knoblauch über den Reis löffeln u
 |---|---|
 | T−1:10 | Hähnchen vorbereiten, Anbraten |
 | T−0:55 | Sauce ansetzen, dann Schmoren |
-| T−0:40 | Reis kochen, Salat, Pak Choi vorbereiten |
+| T−0:50 | Reis kochen |
+| T−0:42 | Salat |
+| T−0:28 | Pak Choi vorbereiten |
 | T−0:20 | Hähnchen aufs Blech, Grill vorheizen, Reduzieren |
 | T−0:13 | Pak Choi garen |
 | T−0:08 | Sauce vom Herd, Haut grillen |
@@ -114,12 +118,17 @@ Reis auf die Teller geben, Sauce und weichen Knoblauch über den Reis löffeln u
 - **Mild by design** — keine Schärfe, viel Sojasauce: trifft die Vorlieben. Die reduzierte Sauce ist aber salzig und säuerlich; fürs Kind nur 1 EL über den Reis und das Fleisch vom Knochen lösen.
 - **Pfefferkörner** vor dem Servieren von der Kinderportion absammeln — ein zerbissenes Korn ist für einen Dreijährigen scharf.
 - Der weich geschmorte Knoblauch ist mild und süßlich; anbieten.
+- **Salat:** Tomaten und Gurke fürs Kind vor dem Anmachen abnehmen — die Fischsaucen-Limetten-Richtung kam schon beim Bún chả nicht an. Dressing zum Probieren anbieten.
 
 ## Schwangerschaft & GDM
 
 - **Schwangerschaft: ✅ direkt.** Kein Alkohol, kein rohes Ei, Hähnchen bei 85–90 °C weit über der 75-°C-Grenze. Tomaten, Gurke und Zwiebel für den Salat gründlich waschen.
 - **GDM:** Die Sauce ist zuckerfrei. KH-Träger ist nur der Reis: 50 g roh ≈ 38 g KH pro Portion. GDM-Teller: **40 g Reis roh (\~110 g gekocht)**, dafür doppelt Pak Choi und Salat; mit zwei Oberkeulen steht reichlich Protein und Fett daneben. Wer es genauer nehmen will, kocht eine kleine Portion Basmati-Naturreis separat. Messen — die Reaktion auf Reis ist individuell.
 - **Salz:** Sojasauce reduziert sich stark ein; für sie die Sauce sparsam dosieren.
+
+## Learnings
+
+**Gekocht 12/2026.** Wirklich lecker, kommt wieder. Zeitlich mit 1 Std. 10 Min. etwas knapp, weil sich Reis, Salat und Pak Choi in der Schmorzeit drängten — die Abfolge ist jetzt entzerrt: Reis waschen und Flüssigkeiten abmessen während des Anbratens, Reis direkt nach dem Zudeckeln aufsetzen, dann Salat, dann Pak Choi. Der Salat (nur Reisessig und Salz) war ziemlich simpel → neues Dressing aus Limette, Fischsauce, Ingwer und etwas Öl mit Frühlingszwiebel und Koriander, erst beim Anrichten angemacht; er soll der Frische-Gegenpol zur Sauce bleiben. Neue Abfolge und Dressing sind beim nächsten Mal zu prüfen.
 
 ## Notizen
 
@@ -137,7 +146,7 @@ Recherche 11/2026 über Websuche; die Rezepte wurden nicht im Volltext nachgekoc
 - [Rasa Malaysia — Classic Chicken Adobo](https://rasamalaysia.com/classic-chicken-adobo-recipe/): 1 : 1; für „trockenes“ Adobo die Sauce fast vollständig einkochen.
 - [Christie at Home — Chicken Adobo](https://christieathome.com/blog/chicken-adobo/): 2 : 1 Essig zu Sojasauce; Essig zugeben und zunächst nicht rühren.
 - [RecipeTin Eats — Filipino Chicken Adobo](https://www.recipetineats.com/filipino-chicken-adobo/): weit verbreitete Version mit braunem Zucker und stark reduzierter Glasur — hier bewusst ohne Zucker.
-- **Eigene Entscheidungen:** Verhältnis 1,7 : 1 mit 70 ml Sojasauce und ungesalzenem Fleisch (nach Review 11/2026 von 80 ml + ½ TL Salz gesenkt), kein Zucker, Grill-Finish für die Haut, Basmati statt Jasminreis, Pak Choi als zweite Beilage. Wasser- und Reduktionsmengen sind Schätzungen und beim ersten Kochen zu prüfen.
+- **Eigene Entscheidungen:** Verhältnis 1,7 : 1 mit 70 ml Sojasauce und ungesalzenem Fleisch (nach Review 11/2026 von 80 ml + ½ TL Salz gesenkt), kein Zucker, Grill-Finish für die Haut, Basmati statt Jasminreis, Pak Choi als zweite Beilage. Salat-Dressing (seit 12/2026) angelehnt an philippinische Tomatensalate mit Patis und Kalamansi (*ensaladang kamatis*), Limette als Kalamansi-Ersatz — ohne Einzelquelle, ungetestet.
 
 ## Mengen-Check
 
@@ -146,9 +155,11 @@ Recherche 11/2026 über Websuche; die Rezepte wurden nicht im Volltext nachgekoc
 
 | Zutat | Adobo | Beilagen | **Gesamt** |
 |---|---|---|---|
-| **Reisessig** | 120 ml (+ bis 1 EL zum Abschmecken) | 1 EL (Salat) | **\~150 ml** |
+| **Reisessig** | 120 ml (+ bis 1 EL zum Abschmecken) | — | **\~135 ml** |
+| **Neutrales Öl** | 1 EL (Anbraten) | 1 EL (Dressing) | **2 EL** |
+| **Fischsauce** | — | 1 EL (Dressing) | **1 EL** |
 | **Sojasauce** | 70 ml | — | **70 ml** |
-| **Salz** | — | 1 Prise (Reis) + ½ TL (Salat) + Kochwasser | **\~½ TL + Kochwasser** |
+| **Salz** | — | 1 Prise (Reis) + Kochwasser | **1 Prise + Kochwasser** |
 | **Wasser** | 150 ml | 300 ml (Reis) | — |
 
 </details>
