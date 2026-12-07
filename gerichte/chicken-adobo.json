@@ -722,9 +722,10 @@
                 "max": "PT12M",
                 "source": "10–12 Min."
               },
-              "text": "Oberkeulen mit der Haut nach oben auf das Backblech setzen, Ofengrill auf höchste Stufe vorheizen. Die Sauce im offenen Bräter bei starker Hitze auf etwa die Hälfte einkochen, bis sie leicht sirupartig ist und glänzt, dann **vom Herd ziehen**. Abschmecken: zu salzig → 2–3 EL Wasser; zu flach oder nur salzig → 1 TL bis 1 EL Reisessig.\n\n> **Fett:** Schwimmt viel Fett auf der Sauce, vor dem Reduzieren mit einem Löffel abnehmen. Ein dünner Film gehört dazu.",
-              "action": "Oberkeulen mit der Haut nach oben auf das Backblech setzen, Ofengrill auf höchste Stufe vorheizen.",
+              "text": "Oberkeulen mit der Haut nach oben auf das Backblech setzen und die Haut mit Küchenpapier **trocken tupfen**, Ofengrill auf höchste Stufe vorheizen. Die Sauce im offenen Bräter bei starker Hitze auf etwa die Hälfte einkochen, bis sie leicht sirupartig ist und glänzt, dann **vom Herd ziehen**. 3 EL Wasser einrühren, dann abschmecken: immer noch zu salzig → 1–2 EL Wasser mehr; zu flach oder nur salzig → 1 TL bis 1 EL Reisessig. *Die Sauce soll intensiv sein — sie wird löffelweise über den Reis gegeben. 12/2026 waren 3 EL Wasser nötig und richtig.*\n\n> **Fett:** Schwimmt viel Fett auf der Sauce, vor dem Reduzieren mit einem Löffel abnehmen. Ein dünner Film gehört dazu.",
+              "action": "Oberkeulen mit der Haut nach oben auf das Backblech setzen und die Haut mit Küchenpapier **trocken tupfen**, Ofengrill auf höchste Stufe vorheizen.",
               "limits": [
+                "trocken tupfen",
                 "vom Herd ziehen"
               ],
               "cues": [
@@ -734,10 +735,19 @@
                 {
                   "ref": "wasser",
                   "amount": {
-                    "text": "2–3 EL Wasser",
-                    "value": 2.0,
+                    "text": "3 EL Wasser",
+                    "value": 3.0,
+                    "unit": "EL"
+                  },
+                  "occurrence": 1
+                },
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "1–2 EL Wasser",
+                    "value": 1.0,
                     "unit": "EL",
-                    "max": 3.0
+                    "max": 2.0
                   }
                 },
                 {
@@ -829,29 +839,30 @@
             {
               "id": "haut-grillen",
               "label": "10",
-              "heading": "**10. Haut grillen (ca. 4 Min.)**",
+              "heading": "**10. Haut grillen (ca. 6 Min.)**",
               "title": "Haut grillen",
               "duration": {
-                "typical": "PT4M",
-                "source": "ca. 4 Min.",
+                "typical": "PT6M",
+                "source": "ca. 6 Min.",
                 "estimated": true
               },
-              "text": "Blech auf die zweite Schiene von oben schieben und die Haut 3–4 Min. grillen, bis sie Blasen wirft und dunkel goldbraun ist. **Danebenstehen und nichts anderes tun** — Sauce und Pak Choi sind fertig, zwischen perfekt und verbrannt liegt unter dem Grill eine Minute.",
-              "action": "Blech auf die zweite Schiene von oben schieben und die Haut 3–4 Min. grillen, bis sie Blasen wirft und dunkel goldbraun ist.",
+              "text": "Blech auf die zweite Schiene von oben schieben und die Haut 5–6 Min. grillen, bis sie **Blasen wirft und beim Antippen mit dem Löffelrücken hart klingt**. **Danebenstehen und nichts anderes tun** — Sauce und Pak Choi sind fertig, zwischen perfekt und verbrannt liegt unter dem Grill eine Minute.\n\n> **Nicht nach Farbe gehen:** Die Haut ist schon vom Anbraten und von der Sojasauce braun und sieht nach 3 Min. fertig aus, ist dann aber noch weich (12/2026). Knusprig wird sie erst, wenn die Oberfläche trocken ist und Blasen schlägt; dunkle Stellen an den Rändern sind in Ordnung.",
+              "action": "Blech auf die zweite Schiene von oben schieben und die Haut 5–6 Min. grillen, bis sie **Blasen wirft und beim Antippen mit dem Löffelrücken hart klingt**.",
               "limits": [
+                "Blasen wirft und beim Antippen mit dem Löffelrücken hart klingt",
                 "Danebenstehen und nichts anderes tun"
               ],
               "cues": [
-                "bis sie Blasen wirft und dunkel goldbraun ist"
+                "bis sie"
               ],
               "timers": [
                 {
                   "label": "Haut grillen",
                   "duration": {
-                    "min": "PT3M",
-                    "max": "PT4M"
+                    "min": "PT5M",
+                    "max": "PT6M"
                   },
-                  "text": "3–4 Min."
+                  "text": "5–6 Min."
                 }
               ],
               "ingredients": [],
@@ -1002,9 +1013,9 @@
             "text": "Sauce vom Herd, Haut grillen",
             "at": {
               "ref": "anchor",
-              "offset": "-PT8M"
+              "offset": "-PT9M"
             },
-            "source": "T−0:08",
+            "source": "T−0:09",
             "steps": [
               "haut-grillen"
             ]
@@ -1046,7 +1057,7 @@
       "type": "learnings",
       "title": "Learnings",
       "cooked": "12/2026",
-      "summary": "**Gekocht 12/2026.** Wirklich lecker, kommt wieder. Zeitlich mit 1 Std. 10 Min. etwas knapp, weil sich Reis, Salat und Pak Choi in der Schmorzeit drängten — die Abfolge ist jetzt entzerrt: Reis waschen und Flüssigkeiten abmessen während des Anbratens, Reis direkt nach dem Zudeckeln aufsetzen, dann Salat, dann Pak Choi. Der Salat (nur Reisessig und Salz) war ziemlich simpel → neues Dressing aus Limette, Fischsauce, Ingwer und etwas Öl mit Frühlingszwiebel und Koriander, erst beim Anrichten angemacht; er soll der Frische-Gegenpol zur Sauce bleiben. Neue Abfolge und Dressing sind beim nächsten Mal zu prüfen."
+      "summary": "**Gekocht 12/2026.** Wirklich lecker, kommt wieder. Zeitlich mit 1 Std. 10 Min. etwas knapp, weil sich Reis, Salat und Pak Choi in der Schmorzeit drängten — die Abfolge ist jetzt entzerrt: Reis waschen und Flüssigkeiten abmessen während des Anbratens, Reis direkt nach dem Zudeckeln aufsetzen, dann Salat, dann Pak Choi. Der Salat (nur Reisessig und Salz) war ziemlich simpel → neues Dressing aus Limette, Fischsauce, Ingwer und etwas Öl mit Frühlingszwiebel und Koriander, erst beim Anrichten angemacht; er soll der Frische-Gegenpol zur Sauce bleiben. Essig-Soja-Balance war gut; nach dem Reduzieren kamen 3 EL Wasser dazu, die Sauce blieb recht intensiv, aber gut — die 3 EL sind jetzt Standard. Die Haut war schön braun (schon vom Anbraten), aber nicht knusprig, vermutlich zu früh aus dem Ofen geholt → vor dem Grillen trocken tupfen, 5–6 statt 3–4 Min. und nach Blasen und Klang statt nach Farbe beurteilen. Neue Abfolge, Dressing und Grillzeit sind beim nächsten Mal zu prüfen."
     },
     {
       "type": "markdown",
@@ -1068,8 +1079,8 @@
     }
   ],
   "derived": {
-    "generatedAt": "2026-12-07T08:22:59Z",
-    "sourceHash": "32e03743e1727890",
+    "generatedAt": "2026-12-07T08:38:06Z",
+    "sourceHash": "55e2d1954936cf3e",
     "quantities": [
       {
         "ingredient": "knoblauch",
@@ -1321,14 +1332,14 @@
       {
         "ingredient": "wasser",
         "total": {
-          "text": "630–645 ml",
-          "value": 630.0,
-          "max": 645.0,
+          "text": "660–675 ml",
+          "value": 660.0,
+          "max": 675.0,
           "unit": "ml",
           "approx": false
         },
         "perTask": {
-          "main": "150 ml Wasser + 150 ml Wasser + 300 ml Wasser + 2–3 EL Wasser"
+          "main": "150 ml Wasser + 150 ml Wasser + 300 ml Wasser + 3 EL Wasser + 1–2 EL Wasser"
         }
       }
     ],
@@ -1678,13 +1689,13 @@
             "ingredient": "wasser",
             "name": "Wasser",
             "need": {
-              "text": "630–645 ml",
-              "value": 630.0,
-              "max": 645.0,
+              "text": "660–675 ml",
+              "value": 660.0,
+              "max": 675.0,
               "unit": "ml",
               "approx": false
             },
-            "display": "630–645 ml",
+            "display": "660–675 ml",
             "inStock": false,
             "pantry": true
           }

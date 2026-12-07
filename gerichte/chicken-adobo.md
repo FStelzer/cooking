@@ -83,7 +83,7 @@ Für das Dressing 2 EL Limettensaft, 1 EL Fischsauce, 1 EL neutrales Öl und 1 T
 
 **8. Reduzieren (10–12 Min.)**
 *nach Schmoren · Herd*
-Oberkeulen mit der Haut nach oben auf das Backblech setzen, Ofengrill auf höchste Stufe vorheizen. Die Sauce im offenen Bräter bei starker Hitze auf etwa die Hälfte einkochen, bis sie leicht sirupartig ist und glänzt, dann **vom Herd ziehen**. Abschmecken: zu salzig → 2–3 EL Wasser; zu flach oder nur salzig → 1 TL bis 1 EL Reisessig.
+Oberkeulen mit der Haut nach oben auf das Backblech setzen und die Haut mit Küchenpapier **trocken tupfen**, Ofengrill auf höchste Stufe vorheizen. Die Sauce im offenen Bräter bei starker Hitze auf etwa die Hälfte einkochen, bis sie leicht sirupartig ist und glänzt, dann **vom Herd ziehen**. 3 EL Wasser einrühren, dann abschmecken: immer noch zu salzig → 1–2 EL Wasser mehr; zu flach oder nur salzig → 1 TL bis 1 EL Reisessig. *Die Sauce soll intensiv sein — sie wird löffelweise über den Reis gegeben. 12/2026 waren 3 EL Wasser nötig und richtig.*
 
 > **Fett:** Schwimmt viel Fett auf der Sauce, vor dem Reduzieren mit einem Löffel abnehmen. Ein dünner Film gehört dazu.
 
@@ -91,9 +91,11 @@ Oberkeulen mit der Haut nach oben auf das Backblech setzen, Ofengrill auf höchs
 *letzte 5 Min. von Reduzieren · nach Pak Choi vorbereiten · Herd*
 Den Pak Choi ins sprudelnd kochende Salzwasser geben und 2–3 Min. garen, bis die Stiele gerade weich sind. Abgießen, mit 1 TL Sesamöl beträufeln und zugedeckt warm halten.
 
-**10. Haut grillen (ca. 4 Min.)**
+**10. Haut grillen (ca. 6 Min.)**
 *nach Reduzieren, Pak Choi garen · Ofen 250 °C*
-Blech auf die zweite Schiene von oben schieben und die Haut 3–4 Min. grillen, bis sie Blasen wirft und dunkel goldbraun ist. **Danebenstehen und nichts anderes tun** — Sauce und Pak Choi sind fertig, zwischen perfekt und verbrannt liegt unter dem Grill eine Minute.
+Blech auf die zweite Schiene von oben schieben und die Haut 5–6 Min. grillen, bis sie **Blasen wirft und beim Antippen mit dem Löffelrücken hart klingt**. **Danebenstehen und nichts anderes tun** — Sauce und Pak Choi sind fertig, zwischen perfekt und verbrannt liegt unter dem Grill eine Minute.
+
+> **Nicht nach Farbe gehen:** Die Haut ist schon vom Anbraten und von der Sojasauce braun und sieht nach 3 Min. fertig aus, ist dann aber noch weich (12/2026). Knusprig wird sie erst, wenn die Oberfläche trocken ist und Blasen schlägt; dunkle Stellen an den Rändern sind in Ordnung.
 
 **11. Anrichten (ca. 3 Min.)**
 *nach Haut grillen, Reis kochen, Salat*
@@ -110,7 +112,7 @@ Reis auf die Teller geben, Sauce und weichen Knoblauch über den Reis löffeln u
 | T−0:28 | Pak Choi vorbereiten |
 | T−0:20 | Hähnchen aufs Blech, Grill vorheizen, Reduzieren |
 | T−0:13 | Pak Choi garen |
-| T−0:08 | Sauce vom Herd, Haut grillen |
+| T−0:09 | Sauce vom Herd, Haut grillen |
 | T−0:03 | Anrichten |
 
 ## Kinder-Anpassung
@@ -128,7 +130,7 @@ Reis auf die Teller geben, Sauce und weichen Knoblauch über den Reis löffeln u
 
 ## Learnings
 
-**Gekocht 12/2026.** Wirklich lecker, kommt wieder. Zeitlich mit 1 Std. 10 Min. etwas knapp, weil sich Reis, Salat und Pak Choi in der Schmorzeit drängten — die Abfolge ist jetzt entzerrt: Reis waschen und Flüssigkeiten abmessen während des Anbratens, Reis direkt nach dem Zudeckeln aufsetzen, dann Salat, dann Pak Choi. Der Salat (nur Reisessig und Salz) war ziemlich simpel → neues Dressing aus Limette, Fischsauce, Ingwer und etwas Öl mit Frühlingszwiebel und Koriander, erst beim Anrichten angemacht; er soll der Frische-Gegenpol zur Sauce bleiben. Neue Abfolge und Dressing sind beim nächsten Mal zu prüfen.
+**Gekocht 12/2026.** Wirklich lecker, kommt wieder. Zeitlich mit 1 Std. 10 Min. etwas knapp, weil sich Reis, Salat und Pak Choi in der Schmorzeit drängten — die Abfolge ist jetzt entzerrt: Reis waschen und Flüssigkeiten abmessen während des Anbratens, Reis direkt nach dem Zudeckeln aufsetzen, dann Salat, dann Pak Choi. Der Salat (nur Reisessig und Salz) war ziemlich simpel → neues Dressing aus Limette, Fischsauce, Ingwer und etwas Öl mit Frühlingszwiebel und Koriander, erst beim Anrichten angemacht; er soll der Frische-Gegenpol zur Sauce bleiben. Essig-Soja-Balance war gut; nach dem Reduzieren kamen 3 EL Wasser dazu, die Sauce blieb recht intensiv, aber gut — die 3 EL sind jetzt Standard. Die Haut war schön braun (schon vom Anbraten), aber nicht knusprig, vermutlich zu früh aus dem Ofen geholt → vor dem Grillen trocken tupfen, 5–6 statt 3–4 Min. und nach Blasen und Klang statt nach Farbe beurteilen. Neue Abfolge, Dressing und Grillzeit sind beim nächsten Mal zu prüfen.
 
 ## Notizen
 
