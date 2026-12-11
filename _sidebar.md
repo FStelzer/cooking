@@ -3,7 +3,7 @@
   - [Blanquette de Veau — Kalbsragout in heller Samtsauce mit Perlzwiebeln und Champignons (4 Portionen + Reste)](/gerichte/blanquette-de-veau.md)
   - [Lachs-Confit — in Olivenöl pochierter Lachs mit warmem Linsensalat (4 Portionen)](/gerichte/lachs-confit-linsensalat.md)
   - [Vitello tonnato — rosa Kalbsnuss mit Thunfisch-Kapern-Sauce (4 Portionen als Hauptgang, 6–8 als Vorspeise)](/gerichte/vitello-tonnato.md)
-  - [Wiener Saftgulasch — Rinderwade im Zwiebel-Paprika-Saft mit Spätzle, Rotkohl ohne Zucker und Blattsalat (10 Personen + Vorrat)](/gerichte/wiener-saftgulasch.md)
+  - [Wiener Saftgulasch — Rinderwade im Zwiebel-Paprika-Saft mit Spätzle, Rotkohl ohne Zucker und Blattsalat (10 Personen)](/gerichte/wiener-saftgulasch.md)
   - [Burrito-Baukasten — drei Füllungen, als Burrito oder Bowl (3 Portionen)](/mealprep/burrito-baukasten.md)
   - [Menü November — Tomatenwasser / Kaisergranat / Ochsenbacke / Espresso-Parfait](/menues/menue-november.md)
 - **backen**

@@ -1,10 +1,10 @@
-# 🚧 Wiener Saftgulasch — Rinderwade im Zwiebel-Paprika-Saft mit Spätzle, Rotkohl ohne Zucker und Blattsalat (10 Personen + Vorrat)
+# 🚧 Wiener Saftgulasch — Rinderwade im Zwiebel-Paprika-Saft mit Spätzle, Rotkohl ohne Zucker und Blattsalat (10 Personen)
 
 > [!NOTE]
 > **Status: In Arbeit** — ungetestet. Testlauf mit 4 Portionen (Variante *Testlauf*) steht
 > an, danach Weihnachtsessen für 10.
 
-*Aktive Zeit ca. 6 Std. über drei Tage (Testlauf: ca. 2,5 Std.), gesamt 2 Tage Vorlauf (Testlauf: ca. 5,5 Std.). Equipment: 14-L-Topf, Bräter, 6-L-Topf, Küchenmaschine mit Durchlaufschnitzler, Stabmixer, Spätzlereibe, Schaumkelle, Thermometer, Passiertuch, Salatschleuder, Küchenwaage, 2–3 flache Formen zum Abkühlen.*
+*Aktive Zeit ca. 5,5 Std. über drei Tage (Testlauf: ca. 2,5 Std.), gesamt 2 Tage Vorlauf (Testlauf: ca. 5,5 Std.). Equipment: 14-L-Topf, Bräter, 6-L-Topf, Küchenmaschine mit Durchlaufschnitzler, Stabmixer, Spätzlereibe, Schaumkelle, Thermometer, Passiertuch, Salatschleuder, Küchenwaage, 2–3 flache Formen zum Abkühlen.*
 
 *Varianten: Anlass = Fest | Testlauf*
 
@@ -18,7 +18,7 @@ ist und der Festtag dann nur noch aus Aufwärmen, Spätzle und Salat besteht.
 mittelmäßigen Gulasch trennt:
 
 1. **Zwiebeln:** gleichmäßig goldbraun, nicht blond und nicht fleckig-dunkel. Das dauert
-   bei dieser Menge rund eine Stunde und lässt sich nicht abkürzen.
+   eine Dreiviertelstunde bis Stunde und lässt sich nicht abkürzen.
 2. **Paprikapulver:** frisch, von guter Herkunft, reichlich — und nur Sekunden im heißen
    Fett, dann sofort ablöschen. Altes Pulver schmeckt staubig, verbranntes bitter.
 3. **Wade statt „Gulaschfleisch“:** Nur ein sehnenreiches Stück gibt genug Gelatine für
@@ -26,15 +26,15 @@ mittelmäßigen Gulasch trennt:
 4. **Wenig Wasser, in Schüben:** Das Fleisch schmort im Zwiebelsaft, es kocht nicht in
    Suppe. Am Ende wird der Saft eingestellt, nicht gestreckt.
 
-**Die Varianten:** *Fest* ist das Weihnachtsessen für 10 mit Vorrat (4,5 kg Wade), Spätzle,
-Rotkohl und Salat; das Gulasch entsteht am Vortag. *Testlauf* ist ein Drittel der Menge
+**Die Varianten:** *Fest* ist das Weihnachtsessen für 10 mit Puffer (3 kg Wade), Spätzle,
+Rotkohl und Salat; das Gulasch entsteht am Vortag. *Testlauf* ist die halbe Menge
 (1,5 kg Wade), an einem Nachmittag gekocht und am selben Abend gegessen, nur mit
 Blattsalat und Vollkornnudeln.
 
 **Wie weit es reicht:** 1,5 kg Wade ergeben ca. 26 Würfel — 4 kräftige Portionen à
 4–5 Würfel plus 1–2 Portionen Rest (die Quelle rechnet sogar 6–8 Portionen). Beim Fest
-sind es ca. 80 Würfel: 10 Esser mit Nachschlag brauchen gut die Hälfte, **ca. 40 % sind
-Vorrat** und werden gar nicht erst mit aufgewärmt.
+sind es mit 3 kg ca. 54 Würfel, also 12 volle Teller: 10 Esser (darunter ein Dreijähriger)
+plus Nachschlag — Puffer, aber kein Vorrat.
 
 ## Beschaffung
 
@@ -48,7 +48,7 @@ Vorrat** und werden gar nicht erst mit aufgewärmt.
   Wade, ausgelöste Beinscheibe, Schulter.
 - **Paprikapulver edelsüß — der wichtigste Einzelposten.** Ungarische Ware (Szeged
   oder Kalocsa) oder österreichische Markenware aus aktueller Ernte, online bestellt;
-  100 g gehen komplett ins Festtags-Gulasch, also 250 g kaufen. Rechtzeitig vor
+  70 g gehen ins Festtags-Gulasch, also 150 g kaufen. Rechtzeitig vor
   Weihnachten bestellen. Supermarkt-Dosen sind der Fallback und für den Testlauf in
   Ordnung: frisch gekaufte, ungeöffnete Packung, nicht die angebrochene aus dem
   Gewürzregal. Der Testlauf zeigt damit Technik und Mengen, nicht das volle Aroma.
@@ -70,18 +70,18 @@ Vorrat** und werden gar nicht erst mit aufgewärmt.
 
 ### Online
 
-- [ ] 250 g Paprikapulver edelsüß *(ungarisch oder österreichisch, aktuelle Ernte; Bedarf 100 g; Testlauf: frische Supermarkt-Packung, Bedarf 35 g)*
+- [ ] 150 g Paprikapulver edelsüß *(ungarisch oder österreichisch, aktuelle Ernte; Bedarf 70 g; Testlauf: frische Supermarkt-Packung, Bedarf 35 g)*
 
 ### Selgros
 
 **Fleisch & Fisch:**
-- [ ] 4,5 kg Rinderwade ohne Knochen, am Stück *(Testlauf: 1,5 kg, Theke REWE Center; Fallback siehe Beschaffung)*
+- [ ] 3 kg Rinderwade ohne Knochen, am Stück *(Testlauf: 1,5 kg, Theke REWE Center; Fallback siehe Beschaffung)*
 
 ### REWE Center
 
 **Obst & Gemüse:**
-- [ ] 5 kg Zwiebeln *(geputzt 3,6 kg Gulasch + 300 g Rotkohl; Testlauf: 1,5 kg, geputzt 1,2 kg)*
-- [ ] 1 Knolle Knoblauch *(8 Zehen; Testlauf: 3 Zehen)*
+- [ ] 3,5 kg Zwiebeln *(geputzt 2,4 kg Gulasch + 300 g Rotkohl; Testlauf: 1,5 kg, geputzt 1,2 kg)*
+- [ ] 1 Knolle Knoblauch *(6 Zehen; Testlauf: 3 Zehen)*
 - [ ] 1 Zitrone, unbehandelt *(nur Schale)*
 - [ ] 2 Rotkohl, klein — nur Fest *(zusammen ca. 2,4 kg, geputzt 2 kg)*
 - [ ] 600 g Äpfel, säuerlich — nur Fest *(Boskoop, 3 Stück)*
@@ -89,24 +89,24 @@ Vorrat** und werden gar nicht erst mit aufgewärmt.
 - [ ] 2 Kopfsalat *(Testlauf: 1; erst am Vortag kaufen)*
 
 **Milchprodukte & Eier:**
-- [ ] 2 Becher Schweineschmalz à 250 g *(Bedarf 360 g; Testlauf: 1 Becher, Bedarf 100 g)*
+- [ ] 2 Becher Schweineschmalz à 250 g *(Bedarf 260 g; Testlauf: 1 Becher, Bedarf 100 g)*
 - [ ] 10 Eier, Größe M — nur Fest *(Bedarf 8)*
 - [ ] 250 g Butter — nur Fest *(Bedarf 80 g)*
 
 **Trockenwaren:**
 - [ ] 1 kg Mehl — nur Fest *(Spätzlemehl oder Dunst, ersatzweise Type 405; Bedarf 800 g)*
 - [ ] 500 g Vollkornnudeln *(kurze Form, z. B. Spirelli oder Penne; Bedarf 50 g, Testlauf: 250 g)*
-- [ ] 1 Tube Tomatenmark *(Bedarf 90 g; Testlauf: 30 g)*
+- [ ] 1 Tube Tomatenmark *(Bedarf 60 g; Testlauf: 30 g)*
 
 **Würzmittel & Gewürze:**
-- [ ] 500 ml Apfelessig *(Bedarf ca. 230 ml; Testlauf: ca. 60 ml)*
+- [ ] 500 ml Apfelessig *(Bedarf ca. 200 ml; Testlauf: ca. 60 ml)*
 
 ### Vorrat prüfen
 
 - [ ] Kümmel, ganz
 - [ ] Majoran, getrocknet
 - [ ] Lorbeerblätter
-- [ ] Salz *(Bedarf ca. 150 g einschließlich Kochwasser; Testlauf: ca. 40 g)*
+- [ ] Salz *(Bedarf ca. 130 g einschließlich Kochwasser; Testlauf: ca. 40 g)*
 - [ ] Pfeffer
 - [ ] Senf, mittelscharf
 - [ ] Rapsöl
@@ -122,24 +122,25 @@ Vorrat** und werden gar nicht erst mit aufgewärmt.
 **Gulasch (Vortag, hält gekühlt 3 Tage):**
 
 Fest: Die Zwiebeln rösten in zwei Gefäßen parallel (14-L-Topf auf dem großen Mittelfeld,
-Bräter auf der gekoppelten Bräterzone), geschmort wird im 14-L-Topf. Testlauf: alles im
-6-L-Topf auf dem großen Mittelfeld. Füllstand im 14-L-Topf nach dem Einlegen des
-Fleischs ca. 8 l, im 6-L-Topf ca. 2,7 l — Platz ist kein Thema. Die Dauern in den
-Schritt-Titeln gelten für das Fest; im Testlauf gehen Schneiden und Rösten schneller.
+Bräter auf der gekoppelten Bräterzone, je 1,2 kg — dieselbe Ladung wie im Testlauf),
+geschmort wird im 14-L-Topf. Testlauf: alles im 6-L-Topf auf dem großen Mittelfeld.
+Füllstand im 14-L-Topf nach dem Einlegen des Fleischs ca. 5,5 l, im 6-L-Topf ca. 2,7 l —
+Platz ist kein Thema. Die Dauern in den Schritt-Titeln gelten für das Fest; im Testlauf
+geht das Schneiden schneller.
 
-**1. Fleisch schneiden (ca. 40 Min.)**
+**1. Fleisch schneiden (ca. 30 Min.)**
 *jederzeit*
-4,5 kg Rinderwade (Testlauf: 1,5 kg) von dicker Silberhaut außen und losen Fettlappen befreien und in Würfel von 4–5 cm schneiden (je 50–60 g); **die Sehnen im Fleisch bleiben drin**. Die Würfel mit 45 g Salz (Testlauf: 15 g) mischen und stehen lassen, bis die Zwiebeln fertig sind (Fest: abgedeckt im Kühlschrank, 30 Min. vor dem Einlegen herausnehmen; Testlauf: bei Raumtemperatur, das Schneiden dauert ca. 15 Min.). *Die Sehnen schmelzen in 3 Std. zu Gelatine — sie sind die Bindung des Safts. Große Würfel bleiben saftig; kleine sind nach der langen Schmorzeit trocken.*
+3 kg Rinderwade (Testlauf: 1,5 kg) von dicker Silberhaut außen und losen Fettlappen befreien und in Würfel von 4–5 cm schneiden (je 50–60 g); **die Sehnen im Fleisch bleiben drin**. Die Würfel mit 30 g Salz (Testlauf: 15 g) mischen und stehen lassen, bis die Zwiebeln fertig sind (Fest: abgedeckt im Kühlschrank, 30 Min. vor dem Einlegen herausnehmen; Testlauf: bei Raumtemperatur, das Schneiden dauert ca. 15 Min.). *Die Sehnen schmelzen in 3 Std. zu Gelatine — sie sind die Bindung des Safts. Große Würfel bleiben saftig; kleine sind nach der langen Schmorzeit trocken.*
 > **Beinscheibe als Ersatz:** Fleisch vom Knochen lösen und so groß wie möglich lassen. Die Markknochen mitschmoren und vor „Saft einstellen“ herausnehmen — sie geben zusätzlich Gelatine.
 
-**2. Zwiebeln schneiden (ca. 35 Min.)**
+**2. Zwiebeln schneiden (ca. 25 Min.)**
 *jederzeit*
-3,6 kg Zwiebeln (Testlauf: 1,2 kg) schälen — das Gewicht gilt geputzt —, halbieren und mit der Schneidscheibe des Durchlaufschnitzlers in dünne Scheiben schneiden. *Gleich dicke Scheiben bräunen gleichmäßig; von Hand geschnitten sind bei dieser Menge immer dicke Stücke dabei, die noch blond sind, wenn die dünnen schon verbrennen.*
+2,4 kg Zwiebeln (Testlauf: 1,2 kg) schälen — das Gewicht gilt geputzt —, halbieren und mit der Schneidscheibe des Durchlaufschnitzlers in dünne Scheiben schneiden. *Gleich dicke Scheiben bräunen gleichmäßig; von Hand geschnitten sind bei dieser Menge immer dicke Stücke dabei, die noch blond sind, wenn die dünnen schon verbrennen.*
 > **Testlauf:** 1,2 kg gehen von Hand in 10–15 Min.; der Schnitzler lohnt trotzdem als Probe für das Fest.
 
-**3. Zwiebeln rösten (60–75 Min.)**
+**3. Zwiebeln rösten (45–60 Min.)**
 *nach Zwiebeln schneiden · Herd*
-300 g Schweineschmalz (Testlauf: 100 g) zerlassen (Fest: je die Hälfte im 14-L-Topf und im Bräter; Testlauf: im 6-L-Topf) und die 3,6 kg Zwiebeln (Testlauf: 1,2 kg) darin bei mittlerer bis mittelhoher Hitze 60–75 Min. (Testlauf: 45–60 Min.) rösten, bis sie gleichmäßig **goldbraun** sind und auf ein Drittel zusammengefallen. Die ersten 20 Min. geben sie Wasser ab und dünsten: alle 5 Min. rühren. Sobald das Wasser verkocht ist und es zu brutzeln beginnt, Hitze auf mittel zurücknehmen und alle 2–3 Min. vom Boden weg rühren. Braune Stellen am Boden mit 2 EL Wasser lösen und einrühren. *Hier entsteht der Geschmack des Gulaschs. Blonde Zwiebeln geben einen süßlich-flachen Saft, dunkle Ränder machen den ganzen Topf bitter — und Bitterkeit ist das Einzige, was sich später nicht mehr korrigieren lässt.*
+200 g Schweineschmalz (Testlauf: 100 g) zerlassen (Fest: je die Hälfte im 14-L-Topf und im Bräter; Testlauf: im 6-L-Topf) und die 2,4 kg Zwiebeln (Testlauf: 1,2 kg) darin bei mittlerer bis mittelhoher Hitze 45–60 Min. rösten, bis sie gleichmäßig **goldbraun** sind und auf ein Drittel zusammengefallen. Die ersten 20 Min. geben sie Wasser ab und dünsten: alle 5 Min. rühren. Sobald das Wasser verkocht ist und es zu brutzeln beginnt, Hitze auf mittel zurücknehmen und alle 2–3 Min. vom Boden weg rühren. Braune Stellen am Boden mit 2 EL Wasser lösen und einrühren. *Hier entsteht der Geschmack des Gulaschs. Blonde Zwiebeln geben einen süßlich-flachen Saft, dunkle Ränder machen den ganzen Topf bitter — und Bitterkeit ist das Einzige, was sich später nicht mehr korrigieren lässt.*
 > **Zielfarbe:** Haselnuss bis heller Bernstein, durch die ganze Masse hindurch, ohne dunkle Ränder. Die tiefe Farbe des fertigen Gulaschs kommt vom Paprika, nicht von den Zwiebeln — im Zweifel eine Stufe früher aufhören.
 > **Induktion:** Nicht auf höchster Stufe — die Bodenmitte brennt zuerst. Bräter auf der Bräterzone gelegentlich um 180° drehen, er hat zwei heiße Stellen.
 > **Schneller:** Die ersten 15 Min. mit Deckel anschwitzen (zieht schneller Wasser), dann offen rösten.
@@ -147,7 +148,7 @@ Schritt-Titeln gelten für das Fest; im Testlauf gehen Schneiden und Rösten sch
 
 **4. Gulaschwürze (10 Min.)**
 *jederzeit*
-8 Knoblauchzehen (Testlauf: 3 Knoblauchzehen) schälen und mit 1 EL Kümmel (Testlauf: 1 TL), 1½ EL Majoran (Testlauf: 1½ TL) und der dünn abgeschälten Schale von ¾ Zitrone (Testlauf: ¼ Zitrone) auf dem Brett zu einer feinen Paste hacken. *Gehackter Kümmel gibt sein Aroma ab, ohne dass man auf Körner beißt; die Zitronenschale ist die Frische, die man im fertigen Gulasch nicht benennen kann, aber vermisst.*
+6 Knoblauchzehen (Testlauf: 3 Knoblauchzehen) schälen und mit 2 TL Kümmel (Testlauf: 1 TL), 3 TL Majoran (Testlauf: 1½ TL) und der dünn abgeschälten Schale von ½ Zitrone (Testlauf: ¼ Zitrone) auf dem Brett zu einer feinen Paste hacken. *Gehackter Kümmel gibt sein Aroma ab, ohne dass man auf Körner beißt; die Zitronenschale ist die Frische, die man im fertigen Gulasch nicht benennen kann, aber vermisst.*
 
 **5. Zwiebeln vereinen (5 Min.)**
 *nur Fest · nach Zwiebeln rösten · Herd*
@@ -155,11 +156,11 @@ Die Zwiebeln aus dem Bräter in den 14-L-Topf umfüllen, den Bräter mit 200 ml 
 
 **6. Paprizieren (ca. 5 Min.)**
 *nach Zwiebeln rösten, Zwiebeln vereinen, Gulaschwürze · Herd*
-Hitze auf mittel. 90 g Tomatenmark (Testlauf: 30 g) in die Zwiebeln rühren und 2 Min. mitrösten, die Gulaschwürze dazugeben und 30 Sek. rühren. **Topf vom Kochfeld ziehen**, 100 g Paprikapulver (Testlauf: 35 g) einrühren und nach höchstens 30 Sek. mit 60 ml Apfelessig (Testlauf: 20 ml) und 1,5 l Wasser (Testlauf: 500 ml) ablöschen. Zurück aufs Feld und aufkochen. *Paprika löst sein Aroma im heißen Fett, verbrennt aber ab ca. 130 °C in Sekunden und wird dann bitter — darum vom Feld ziehen und Essig und Wasser abgemessen daneben stehen haben.*
+Hitze auf mittel. 60 g Tomatenmark (Testlauf: 30 g) in die Zwiebeln rühren und 2 Min. mitrösten, die Gulaschwürze dazugeben und 30 Sek. rühren. **Topf vom Kochfeld ziehen**, 70 g Paprikapulver (Testlauf: 35 g) einrühren und nach höchstens 30 Sek. mit 40 ml Apfelessig (Testlauf: 20 ml) und 1 l Wasser (Testlauf: 500 ml) ablöschen. Zurück aufs Feld und aufkochen. *Paprika löst sein Aroma im heißen Fett, verbrennt aber ab ca. 130 °C in Sekunden und wird dann bitter — darum vom Feld ziehen und Essig und Wasser abgemessen daneben stehen haben.*
 
 **7. Schmoren (3–3,5 Std., passiv)**
 *nach Paprizieren, Fleisch schneiden · Herd · fertig wenn sich ein Würfel mit dem Löffel teilen lässt*
-Die gesalzene Rinderwade roh, **ohne Anbraten**, mit 3 Lorbeerblättern (Testlauf: 1 Lorbeerblatt) in den Topf geben, umrühren und einmal aufkochen. Dann auf kleinste Stufe: Es soll nur an einzelnen Stellen leise blubbern. Deckel mit einem Spalt auflegen. Alle 20–30 Min. vom Boden weg rühren. Das Fleisch soll zu etwa drei Vierteln im Saft liegen; ragt es weiter heraus oder setzt der Saft am Boden an, 250 ml heißes Wasser (Testlauf: 100 ml) nachgießen — im Lauf der Zeit 2–4 Schübe. Ab 2,5 Std. alle 15 Min. prüfen: Fertig ist es, wenn sich ein Würfel mit dem Löffelrand ohne Druck teilen lässt, aber noch nicht zerfällt. *Roh eingelegtes Fleisch bleibt zarter und der Saft schmeckt sauber nach Zwiebel und Paprika; Röstaroma bringen die Zwiebeln genug. Jeder Schub Wasser, der wieder einkocht, konzentriert den Saft — einmal viel Wasser gibt Suppe.*
+Die gesalzene Rinderwade roh, **ohne Anbraten**, mit 2 Lorbeerblättern (Testlauf: 1 Lorbeerblatt) in den Topf geben, umrühren und einmal aufkochen. Dann auf kleinste Stufe: Es soll nur an einzelnen Stellen leise blubbern. Deckel mit einem Spalt auflegen. Alle 20–30 Min. vom Boden weg rühren. Das Fleisch soll zu etwa drei Vierteln im Saft liegen; ragt es weiter heraus oder setzt der Saft am Boden an, 200 ml heißes Wasser (Testlauf: 100 ml) nachgießen — im Lauf der Zeit 2–4 Schübe. Ab 2,5 Std. alle 15 Min. prüfen: Fertig ist es, wenn sich ein Würfel mit dem Löffelrand ohne Druck teilen lässt, aber noch nicht zerfällt. *Roh eingelegtes Fleisch bleibt zarter und der Saft schmeckt sauber nach Zwiebel und Paprika; Röstaroma bringen die Zwiebeln genug. Jeder Schub Wasser, der wieder einkocht, konzentriert den Saft — einmal viel Wasser gibt Suppe.*
 > **Ansetzen:** Der Zwiebelsaft ist dick und setzt auf Induktion leichter an als eine Brühe. Beim Rühren mit dem Holzspatel den ganzen Boden abfahren; spürt man Belag, sofort 100 ml Wasser dazu und lösen.
 > **Kleinere Würfel** (ausgelöste Beinscheibe): schon ab 2 Std. prüfen.
 > **Ofen statt Herd:** Passt der Topf mit Deckel in den Ofen (keine Kunststoffgriffe), schmort das Gulasch bei 150 °C Ober-/Unterhitze gleichmäßiger und setzt nicht an. Zeiten und Wasser-Schübe bleiben gleich.
@@ -167,7 +168,7 @@ Die gesalzene Rinderwade roh, **ohne Anbraten**, mit 3 Lorbeerblättern (Testlau
 **8. Saft einstellen (ca. 30 Min.)**
 *nach Schmoren · Herd*
 Das Fleisch mit der Schaumkelle in eine Schüssel heben, die Lorbeerblätter entfernen und den Saft 5 Min. ruhig stehen lassen. Das rot schimmernde Fett obenauf **vor dem Mixen** fast vollständig in eine Tasse abschöpfen. Dann den Saft 15–20 Sek. mit dem Stabmixer anmixen, bis er sämig ist, aber noch Zwiebelstruktur zeigt, und bei mittlerer Hitze offen einkochen, bis er einen Löffelrücken dick überzieht und eine mit dem Finger gezogene Spur stehen bleibt; ist er schon zu dick, mit Wasser schluckweise verdünnen (Fest: eine Spur dünner lassen, er dickt über Nacht deutlich nach). Abschmecken in dieser Reihenfolge: erst Salz (in Schritten von ½ TL), dann Apfelessig (in Schritten von 1 TL, meist 1–3 TL), zuletzt Pfeffer. Fleisch zurück in den Saft legen und etwa die Hälfte des abgeschöpften Fetts als „Spiegel“ wieder obenauf geben. *Der Saft soll das Fleisch überziehen wie eine Sauce, nicht umspülen wie eine Suppe. Erst entfetten, dann mixen: Der Stabmixer würde das Fett sonst in den gelatinereichen Saft emulgieren — er würde hell-orange und cremig, und abschöpfen ließe sich nichts mehr.*
-> **Salzmenge:** Das Vorsalzen deckt nur etwa zwei Drittel. Erwartbar sind beim Fest noch 15–25 g (3–4 TL), im Testlauf 5–8 g (1–1½ TL). Schmeckt es flach, fehlt fast immer Salz, nicht Säure.
+> **Salzmenge:** Das Vorsalzen deckt nur etwa zwei Drittel. Erwartbar sind beim Fest noch 10–15 g (2–3 TL), im Testlauf 5–8 g (1–1½ TL). Schmeckt es flach, fehlt fast immer Salz, nicht Säure.
 > **Essig:** Er soll den Saft heller und klarer machen; man soll ihn nicht als sauer wahrnehmen.
 > **Fett:** Das abgeschöpfte Fett abwiegen und notieren — daran lässt sich nach dem Testlauf entscheiden, ob die Schmalzmenge stimmt.
 
@@ -177,12 +178,11 @@ Topf zugedeckt neben dem Herd 20 Min. ruhen lassen; in dieser Zeit kochen die Nu
 
 **10. Kühlen (40 Min. + über Nacht, passiv)**
 *nur Fest · nach Saft einstellen*
-Den 14-L-Topf in die mit kaltem Wasser gefüllte Spüle stellen und das Gulasch 20–30 Min. unter gelegentlichem Rühren auf ca. 35 °C herunterkühlen, das Wasser dabei 1–2× wechseln. Dann auf den Bräter und 2–3 flache Formen verteilen (höchstens 6–7 cm hoch) und abgedeckt kalt stellen: bei Außentemperatur unter 7 °C auf Balkon oder Terrasse, sonst in den Kühlschrank. **Spätestens 2 Std. nach Kochende soll es unter 10 °C sein.** *7–8 l heiß in den Kühlschrank gestellt heizen ihn über Stunden auf — und dort liegen Rotkohl, Salat und Rohware. Erst das Wasserbad, dann flach verteilt, geht es in einer guten Stunde.*
-> **Vorrat:** Am nächsten Morgen ca. 40 % des kalten Gulaschs (Fleisch mit Saft) in Dosen abfüllen und einfrieren. Nur der Rest wird am Festtag erwärmt — so wird nichts zweimal aufgewärmt und wieder gekühlt.
+Den 14-L-Topf in die mit kaltem Wasser gefüllte Spüle stellen und das Gulasch 20–30 Min. unter gelegentlichem Rühren auf ca. 35 °C herunterkühlen, das Wasser dabei 1–2× wechseln. Dann auf den Bräter und 1–2 flache Formen verteilen (höchstens 6–7 cm hoch) und abgedeckt kalt stellen: bei Außentemperatur unter 7 °C auf Balkon oder Terrasse, sonst in den Kühlschrank. **Spätestens 2 Std. nach Kochende soll es unter 10 °C sein.** *5 l heiß in den Kühlschrank gestellt heizen ihn über Stunden auf — und dort liegen Rotkohl, Salat und Rohware. Erst das Wasserbad, dann flach verteilt, geht es in einer guten Stunde.*
 
 **11. Erwärmen (45–60 Min.)**
 *nur Fest · nach Kühlen · Herd · fertig bei ≥ 75 °C*
-Das kalte Gulasch für den Festtag (ca. 60 % der Menge) mit 200 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst. Konsistenz mit Wasser schluckweise einstellen und noch einmal abschmecken: Salz in Schritten von ½ TL, dann 1–2 TL Apfelessig. Danach auf kleinster Stufe zugedeckt warm halten. Den leeren Bräter spülen, er wird für die Spätzle gebraucht. *Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das. Vorsichtig rühren, das Fleisch ist jetzt weich.*
+Das kalte Gulasch mit 150 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst. Konsistenz mit Wasser schluckweise einstellen und noch einmal abschmecken: Salz in Schritten von ½ TL, dann 1–2 TL Apfelessig. Danach auf kleinster Stufe zugedeckt warm halten. Den leeren Bräter spülen, er wird für die Spätzle gebraucht. *Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das. Vorsichtig rühren, das Fleisch ist jetzt weich.*
 
 **Rotkohl ohne Zucker (2 Tage vorher marinieren, am Vortag schmoren, hält gekühlt 4 Tage):**
 
@@ -285,7 +285,7 @@ Nach [Leitfaden](/schwangerschaft/leitfaden.md) direkt geeignet:
 - Vortag: Rotkohl schmoren (vormittags, läuft nebenher) · Fleisch schneiden · Zwiebeln schneiden · Zwiebeln rösten · Gulaschwürze · Zwiebeln vereinen · Paprizieren · Schmoren · Saft einstellen · Kühlen
 - 11:00 Uhr: Spätzleteig · Spätzle hobeln
 - 12:15 Uhr: Salat waschen · Salatmarinade
-- 16:30 Uhr: Erwärmen
+- 16:40 Uhr: Erwärmen
 - 17:15 Uhr: Rotkohl erwärmen
 - 17:25 Uhr: Vollkornnudeln kochen
 - 17:30 Uhr: Spätzle schwenken
@@ -321,23 +321,23 @@ Feldern links — alle fünf Felder sind belegt.
   probieren — das ist der Zustand, in dem es an Weihnachten auf den Tisch kommt.
 - **Puffer im Testlauf:** Der Plan hat ca. 20 Min. Luft. Braucht die Wade länger,
   verschiebt sich nur das Essen; das fertige Gulasch hält zugedeckt problemlos 30–40 Min.
-- **Vortag im Detail (Fest):** ca. 6,5 Std. vom ersten Schnitt bis zum Kühlen, davon
+- **Vortag im Detail (Fest):** ca. 6 Std. vom ersten Schnitt bis zum Kühlen, davon
   gut 3 Std. ohne Arbeit — 9:30 Rotkohl aufsetzen · 10:00 Fleisch und Zwiebeln
-  schneiden · 11:15 Zwiebeln rösten · 12:30 Paprizieren, Fleisch einlegen · 15:45 Saft
-  einstellen · 16:15 Wasserbad, verteilen, kühlen. Das Zwiebelrösten ist über eine
+  schneiden · 11:00 Zwiebeln rösten · 12:00 Paprizieren, Fleisch einlegen · 15:15 Saft
+  einstellen · 15:45 Wasserbad, verteilen, kühlen. Das Zwiebelrösten ist eine knappe
   Stunde Daueraufsicht an zwei Gefäßen — nichts anderes parallel einplanen.
-- **Was nicht linear skaliert:** Die Zwiebeln brauchen bei dreifacher Menge nicht
-  dreimal so lang, weil sie auf zwei Gefäße verteilt sind. Die Schmorzeit hängt an der
+- **Was nicht linear skaliert:** Die Zwiebeln brauchen beim Fest nicht länger als im
+  Testlauf, weil sie auf zwei Gefäße verteilt sind. Die Schmorzeit hängt an der
   Würfelgröße, nicht an der Menge. Im großen Topf verdampft relativ weniger — beim Fest
   eher weniger Wasser nachgießen als beim Testlauf hochgerechnet.
 - **Paprikamenge:** 35 g auf 1,5 kg Fleisch entsprechen der Quelle. Mit mildem
   Supermarkt-Pulver sind bis 45 g möglich; für das Fest nach dem Testlauf entscheiden,
-  ob es bei 100 g bleibt oder auf 120 g geht.
-- **Vorrat:** Gulasch friert sehr gut ein (Fleisch im Saft, portionsweise, 3 Monate).
-  Langsam im Kühlschrank auftauen, mit einem Schluck Wasser erwärmen. Spätzle lassen
+  ob es bei 70 g bleibt oder auf 85 g geht.
+- **Reste:** Was übrig bleibt, noch am Abend flach kalt stellen und am nächsten Tag
+  einmal dampfend heiß erwärmen oder portionsweise einfrieren (Fleisch im Saft,
+  3 Monate). Langsam im Kühlschrank auftauen, mit einem Schluck Wasser erwärmen. Spätzle lassen
   sich ebenfalls einfrieren, Rotkohl ohnehin.
-- **Schnellkochtopf:** bewusst nicht. Er fasst die Menge nicht, und unter Druck
-  reduziert nichts — der Saft bliebe dünn und müsste danach lange einkochen.
+- **Schnellkochtopf:** bewusst nicht. Unter Druck reduziert nichts — der Saft bliebe dünn und müsste danach lange einkochen.
 - **Klassische Wiener Beilagen** wären Semmel, Salzerdäpfel oder Nockerl; Spätzle sind
   die schwäbische Schwester der Nockerl und passen genauso. Rotkohl ist zu Gulasch
   eine deutsche, keine Wiener Gewohnheit — hier als weihnachtliche Säure-Beilage.
@@ -352,7 +352,7 @@ Feldern links — alle fünf Felder sind belegt.
   2 Knoblauchzehen, etwas Zitronenschale und Apfelessig, je eine Prise Majoran und
   Kümmel, 2 l Wasser; Faustregel dort: Zwiebeln mindestens drei Viertel des
   Fleischgewichts. Übernommen sind Fleisch, Zwiebelverhältnis (80 %), Paprika und
-  Tomatenmark — mal drei für das Fest, mal eins für den Testlauf.
+  Tomatenmark — mal zwei für das Fest, mal eins für den Testlauf.
 - **Fleisch roh einlegen:** Das Sacher-Rezept gibt die Fleischwürfel ohne Anbraten in
   den abgelöschten Zwiebelansatz und lässt sie ca. 2½ Std. weich dünsten. Wir planen
   3–3,5 Std., weil die Würfel etwas größer sind, und prüfen nach Gefühl statt nach Uhr.
@@ -368,7 +368,7 @@ Feldern links — alle fünf Felder sind belegt.
   die Zwiebeln sind süß genug. (3) **Weniger Wasser** (ca. 1 l statt 2 l pro 1,5 kg
   Fleisch), weil nichts mit Mehl gebunden wird. (4) **Schmalz** etwas reduziert (100
   statt 150 g pro 1,5 kg), Fett vor dem Mixen abgeschöpft und zur Hälfte als Spiegel
-  zurückgegeben. (5) **Mehr Würze:** 3 statt 2 Knoblauchzehen und Kümmel/Majoran
+  zurückgegeben. (5) **Mehr Würze:** 3 statt 2 Knoblauchzehen pro 1,5 kg und Kümmel/Majoran
   teelöffelweise statt prisenweise, fein gehackt. (6) **Wacholder** weggelassen
   (bewusst, er würde beim Anmixen zerkleinert). (7) Fleisch vorab gesalzen statt Salz
   in den Ansatz.
@@ -399,21 +399,21 @@ Feldern links — alle fünf Felder sind belegt.
 <details>
 <summary>Gesamtverbrauch pro Zutat — aufklappen</summary>
 
-**Fest (10 Personen + Vorrat)**
+**Fest (10 Personen)**
 
 | Zutat | Gulasch | Rotkohl | Spätzle | Salat & Nudeln | **Gesamt** |
 |---|---|---|---|---|---|
-| Rinderwade | 4,5 kg | — | — | — | **4,5 kg** |
-| Zwiebeln (geputzt) | 3,6 kg | 300 g | — | — | **3,9 kg** → 5 kg kaufen |
-| Schweineschmalz | 300 g | 60 g | — | — | **360 g** → 2 Becher à 250 g |
-| Paprikapulver | 100 g | — | — | — | **100 g** |
-| Tomatenmark | 90 g | — | — | — | **90 g** |
-| Knoblauch | 8 Zehen | — | — | — | **8 Zehen** |
-| Zitrone (Schale) | ¾ | — | — | — | **1 Stück** |
-| Kümmel / Majoran | 1 EL / 1½ EL | — | — | — | **1 EL / 1½ EL** |
-| Apfelessig | 60 ml + ca. 15 ml (Abschmecken, 2×) | 60 ml + 20 ml + ca. 10 ml | — | 60 ml | **ca. 225 ml** → 500 ml |
-| Salz | 45 g + ca. 20 g (Abschmecken) | 20 g + Abschmecken | 12 g + 30 g Kochwasser + ½ TL | 1 TL + 1 TL Kochwasser | **ca. 150 g** |
-| Lorbeerblätter | 3 | 2 | — | — | **5** |
+| Rinderwade | 3 kg | — | — | — | **3 kg** |
+| Zwiebeln (geputzt) | 2,4 kg | 300 g | — | — | **2,7 kg** → 3,5 kg kaufen |
+| Schweineschmalz | 200 g | 60 g | — | — | **260 g** → 2 Becher à 250 g |
+| Paprikapulver | 70 g | — | — | — | **70 g** |
+| Tomatenmark | 60 g | — | — | — | **60 g** |
+| Knoblauch | 6 Zehen | — | — | — | **6 Zehen** |
+| Zitrone (Schale) | ½ | — | — | — | **1 Stück** |
+| Kümmel / Majoran | 2 TL / 3 TL | — | — | — | **2 TL / 3 TL** |
+| Apfelessig | 40 ml + ca. 15 ml (Abschmecken, 2×) | 60 ml + 20 ml + ca. 10 ml | — | 60 ml | **ca. 205 ml** → 500 ml |
+| Salz | 30 g + ca. 12 g (Abschmecken) | 20 g + Abschmecken | 12 g + 30 g Kochwasser + ½ TL | 1 TL + 1 TL Kochwasser | **ca. 130 g** |
+| Lorbeerblätter | 2 | 2 | — | — | **4** |
 | Rotkohl (geputzt) | — | 2 kg | — | — | **2 kg** → 2 kleine Köpfe |
 | Äpfel | — | 600 g | — | — | **600 g** |
 | Nelken / Wacholder / Piment / Zimt | — | 4 / 6 / 4 / 1 Stange | — | — | **4 / 6 / 4 / 1** |
@@ -424,7 +424,7 @@ Feldern links — alle fünf Felder sind belegt.
 | Senf | — | — | — | 2 TL | **2 TL** |
 | Feldsalat / Kopfsalat | — | — | — | 300 g / 2 Köpfe | **300 g / 2 Köpfe** |
 | Vollkornnudeln | — | — | — | 50 g | **50 g** |
-| Wasser | 1,5 l + 0,2 l + 2–4 × 250 ml + 0,2 l (Erwärmen) | 300 ml | 280 ml | 60 ml | — |
+| Wasser | 1 l + 0,2 l + 2–4 × 200 ml + 0,15 l (Erwärmen) | 300 ml | 280 ml | 60 ml | — |
 
 **Testlauf (4 Portionen + Rest)**
 
