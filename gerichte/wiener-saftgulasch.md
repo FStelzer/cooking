@@ -91,7 +91,7 @@ Nachschlag — Puffer, aber kein Vorrat.
 
 **Milchprodukte & Eier:**
 - [ ] 2 Becher Schweineschmalz à 250 g *(Bedarf 290 g; Testlauf: 1 Becher, Bedarf 100 g)*
-- [ ] 10 Eier, Größe M — nur Fest *(Bedarf 8)*
+- [ ] 10 Eier — nur Fest *(Größe M; Bedarf 8)*
 - [ ] 250 g Butter — nur Fest *(Bedarf 80 g)*
 
 **Trockenwaren:**
@@ -107,7 +107,7 @@ Nachschlag — Puffer, aber kein Vorrat.
 - [ ] Kümmel, ganz
 - [ ] Majoran, getrocknet
 - [ ] Lorbeerblätter
-- [ ] Salz *(Bedarf ca. 140 g einschließlich Kochwasser; Testlauf: ca. 40 g)*
+- [ ] Salz *(Bedarf ca. 130 g einschließlich Kochwasser; Testlauf: ca. 40 g)*
 - [ ] Pfeffer
 - [ ] Senf, mittelscharf
 - [ ] Rapsöl
@@ -141,7 +141,7 @@ geht das Schneiden schneller.
 
 **3. Zwiebeln rösten (50–65 Min.)**
 *nach Zwiebeln schneiden · Herd*
-230 g Schweineschmalz (Testlauf: 100 g) zerlassen (Fest: je die Hälfte im 14-L-Topf und im Bräter; Testlauf: im 6-L-Topf) und die 2,8 kg Zwiebeln (Testlauf: 1,2 kg) darin bei mittlerer bis mittelhoher Hitze 50–65 Min. (Testlauf: 45–60 Min.) rösten, bis sie gleichmäßig **goldbraun** sind und auf ein Drittel zusammengefallen. Die ersten 20 Min. geben sie Wasser ab und dünsten: alle 5 Min. rühren. Sobald das Wasser verkocht ist und es zu brutzeln beginnt, Hitze auf mittel zurücknehmen und alle 2–3 Min. vom Boden weg rühren. Braune Stellen am Boden mit 2 EL Wasser lösen und einrühren. *Hier entsteht der Geschmack des Gulaschs. Blonde Zwiebeln geben einen süßlich-flachen Saft, dunkle Ränder machen den ganzen Topf bitter — und Bitterkeit ist das Einzige, was sich später nicht mehr korrigieren lässt.*
+230 g Schweineschmalz (Testlauf: 100 g) zerlassen (Fest: je die Hälfte im 14-L-Topf und im Bräter; Testlauf: im 6-L-Topf) und alle geschnittenen Zwiebeln darin (Fest: auf beide Gefäße verteilt) bei mittlerer bis mittelhoher Hitze 50–65 Min. (Testlauf: 45–60 Min.) rösten, bis sie gleichmäßig **goldbraun** sind und auf ein Drittel zusammengefallen. Die ersten 20 Min. geben sie Wasser ab und dünsten: alle 5 Min. rühren. Sobald das Wasser verkocht ist und es zu brutzeln beginnt, Hitze auf mittel zurücknehmen und alle 2–3 Min. vom Boden weg rühren. Braune Stellen am Boden mit 2 EL Wasser lösen und einrühren. *Hier entsteht der Geschmack des Gulaschs. Blonde Zwiebeln geben einen süßlich-flachen Saft, dunkle Ränder machen den ganzen Topf bitter — und Bitterkeit ist das Einzige, was sich später nicht mehr korrigieren lässt.*
 > **Zielfarbe:** Haselnuss bis heller Bernstein, durch die ganze Masse hindurch, ohne dunkle Ränder. Die tiefe Farbe des fertigen Gulaschs kommt vom Paprika, nicht von den Zwiebeln — im Zweifel eine Stufe früher aufhören.
 > **Induktion:** Nicht auf höchster Stufe — die Bodenmitte brennt zuerst. Bräter auf der Bräterzone gelegentlich um 180° drehen, er hat zwei heiße Stellen.
 > **Schneller:** Die ersten 15 Min. mit Deckel anschwitzen (zieht schneller Wasser), dann offen rösten.
@@ -199,7 +199,7 @@ Das kalte Gulasch mit 150 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze
 
 **14. Rotkohl erwärmen (ca. 15 Min.)**
 *nur Fest · nach Rotkohl schmoren · Herd*
-Den Rotkohl mit 3 EL Wasser in einem mittleren Topf zugedeckt bei mittlerer Hitze erwärmen, bis er durchgehend dampft, dabei zweimal umrühren. Noch einmal abschmecken: Salz in Schritten von ¼ TL, Apfelessig in Schritten von 1 TL.
+Den Rotkohl mit 3 EL Wasser in einem mittleren Topf zugedeckt bei mittlerer Hitze erwärmen, bis er durchgehend dampft, dabei zweimal umrühren. Noch einmal abschmecken, erst Salz, dann Apfelessig, jeweils in kleinen Schritten.
 
 **Spätzle (am Festtag vormittags, bis zum Schwenken abgedeckt im Kühlschrank):**
 
@@ -216,7 +216,7 @@ Im 6-L-Topf 4 l Wasser mit 2 EL Salz zum Kochen bringen. Den Teig in 5 Portionen
 
 **17. Spätzle schwenken (ca. 15 Min.)**
 *nur Fest · nach Spätzle hobeln, Erwärmen · Herd · Ofen 80 °C · ≤ 20 Min. vor dem Anrichten*
-Die Spätzle 1 Std. vorher aus dem Kühlschrank nehmen. In zwei Chargen arbeiten: je 40 g Butter im Bräter auf der Bräterzone aufschäumen lassen, die Hälfte der Spätzle dazugeben und bei mittelhoher Hitze 5–6 Min. schwenken, bis sie durch und durch heiß sind und stellenweise leicht Farbe nehmen. Die erste Charge in einer Schüssel im Ofen bei 80 °C warm halten. Am Ende alles mischen und mit ½ TL Salz und 2 Prisen Muskatnuss würzen. *Knapp 2 kg kalte Spätzle auf einmal liegen im Bräter zentimeterhoch und dämpfen nur.*
+Die Spätzle 1 Std. vorher aus dem Kühlschrank nehmen. In zwei Chargen arbeiten, dafür 2 × 40 g Butter bereitstellen: pro Charge eine Portion im Bräter auf der Bräterzone aufschäumen lassen, die Hälfte der Spätzle dazugeben und bei mittelhoher Hitze 5–6 Min. schwenken, bis sie durch und durch heiß sind und stellenweise leicht Farbe nehmen. Die erste Charge in einer Schüssel im Ofen bei 80 °C warm halten. Am Ende alles mischen und mit ½ TL Salz und 2 Prisen Muskatnuss würzen. *Knapp 2 kg kalte Spätzle auf einmal liegen im Bräter zentimeterhoch und dämpfen nur.*
 
 **Beilagen (Salat und Marinade jederzeit vorab, Nudeln kurz vor dem Essen):**
 
@@ -413,7 +413,7 @@ Feldern links — alle fünf Felder sind belegt.
 | Zitrone (Schale) | ½ | — | — | — | **1 Stück** |
 | Kümmel / Majoran | 2½ TL / 3½ TL | — | — | — | **2½ TL / 3½ TL** |
 | Apfelessig | 45 ml + ca. 15 ml (Abschmecken, 2×) | 60 ml + 20 ml + ca. 10 ml | — | 60 ml | **ca. 210 ml** → 500 ml |
-| Salz | 35 g + ca. 15 g (Abschmecken) | 20 g + Abschmecken | 12 g + 30 g Kochwasser + ½ TL | 1 TL + 1 TL Kochwasser | **ca. 140 g** |
+| Salz | 35 g + ca. 15 g (Abschmecken) | 20 g + Abschmecken | 12 g + 30 g Kochwasser + ½ TL | 1 TL + 1 TL Kochwasser | **ca. 130 g** |
 | Lorbeerblätter | 2 | 2 | — | — | **4** |
 | Rotkohl (geputzt) | — | 2 kg | — | — | **2 kg** → 2 kleine Köpfe |
 | Äpfel | — | 600 g | — | — | **600 g** |

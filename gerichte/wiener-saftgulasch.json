@@ -162,8 +162,8 @@
       "note": "Bedarf 290 g; Testlauf: 1 Becher, Bedarf 100 g"
     },
     {
-      "id": "m",
-      "name": "Eier, Größe M",
+      "id": "eier",
+      "name": "Eier",
       "store": "REWE Center",
       "group": "Milchprodukte & Eier",
       "buy": {
@@ -172,7 +172,7 @@
       "only": [
         "anlass=fest"
       ],
-      "note": "Bedarf 8"
+      "note": "Größe M; Bedarf 8"
     },
     {
       "id": "butter",
@@ -253,7 +253,7 @@
       "name": "Salz",
       "store": "Vorrat",
       "pantry": true,
-      "note": "Bedarf ca. 140 g einschließlich Kochwasser; Testlauf: ca. 40 g"
+      "note": "Bedarf ca. 130 g einschließlich Kochwasser; Testlauf: ca. 40 g"
     },
     {
       "id": "pfeffer",
@@ -516,8 +516,8 @@
                 "max": "PT1H5M",
                 "source": "50–65 Min."
               },
-              "text": "230 g Schweineschmalz (Testlauf: 100 g) zerlassen (Fest: je die Hälfte im 14-L-Topf und im Bräter; Testlauf: im 6-L-Topf) und die 2,8 kg Zwiebeln (Testlauf: 1,2 kg) darin bei mittlerer bis mittelhoher Hitze 50–65 Min. (Testlauf: 45–60 Min.) rösten, bis sie gleichmäßig **goldbraun** sind und auf ein Drittel zusammengefallen. Die ersten 20 Min. geben sie Wasser ab und dünsten: alle 5 Min. rühren. Sobald das Wasser verkocht ist und es zu brutzeln beginnt, Hitze auf mittel zurücknehmen und alle 2–3 Min. vom Boden weg rühren. Braune Stellen am Boden mit 2 EL Wasser lösen und einrühren. *Hier entsteht der Geschmack des Gulaschs. Blonde Zwiebeln geben einen süßlich-flachen Saft, dunkle Ränder machen den ganzen Topf bitter — und Bitterkeit ist das Einzige, was sich später nicht mehr korrigieren lässt.*\n> **Zielfarbe:** Haselnuss bis heller Bernstein, durch die ganze Masse hindurch, ohne dunkle Ränder. Die tiefe Farbe des fertigen Gulaschs kommt vom Paprika, nicht von den Zwiebeln — im Zweifel eine Stufe früher aufhören.\n> **Induktion:** Nicht auf höchster Stufe — die Bodenmitte brennt zuerst. Bräter auf der Bräterzone gelegentlich um 180° drehen, er hat zwei heiße Stellen.\n> **Schneller:** Die ersten 15 Min. mit Deckel anschwitzen (zieht schneller Wasser), dann offen rösten.\n> **Zu dunkel geworden?** Einzelne schwarze Stellen sofort herausnehmen. Riecht es verbrannt, ist die Charge verloren — nicht versuchen, das mit Paprika zu überdecken.",
-              "action": "230 g Schweineschmalz (Testlauf: 100 g) zerlassen (Fest: je die Hälfte im 14-L-Topf und im Bräter; Testlauf: im 6-L-Topf) und die 2,8 kg Zwiebeln (Testlauf: 1,2 kg) darin bei mittlerer bis mittelhoher Hitze 50–65 Min.",
+              "text": "230 g Schweineschmalz (Testlauf: 100 g) zerlassen (Fest: je die Hälfte im 14-L-Topf und im Bräter; Testlauf: im 6-L-Topf) und alle geschnittenen Zwiebeln darin (Fest: auf beide Gefäße verteilt) bei mittlerer bis mittelhoher Hitze 50–65 Min. (Testlauf: 45–60 Min.) rösten, bis sie gleichmäßig **goldbraun** sind und auf ein Drittel zusammengefallen. Die ersten 20 Min. geben sie Wasser ab und dünsten: alle 5 Min. rühren. Sobald das Wasser verkocht ist und es zu brutzeln beginnt, Hitze auf mittel zurücknehmen und alle 2–3 Min. vom Boden weg rühren. Braune Stellen am Boden mit 2 EL Wasser lösen und einrühren. *Hier entsteht der Geschmack des Gulaschs. Blonde Zwiebeln geben einen süßlich-flachen Saft, dunkle Ränder machen den ganzen Topf bitter — und Bitterkeit ist das Einzige, was sich später nicht mehr korrigieren lässt.*\n> **Zielfarbe:** Haselnuss bis heller Bernstein, durch die ganze Masse hindurch, ohne dunkle Ränder. Die tiefe Farbe des fertigen Gulaschs kommt vom Paprika, nicht von den Zwiebeln — im Zweifel eine Stufe früher aufhören.\n> **Induktion:** Nicht auf höchster Stufe — die Bodenmitte brennt zuerst. Bräter auf der Bräterzone gelegentlich um 180° drehen, er hat zwei heiße Stellen.\n> **Schneller:** Die ersten 15 Min. mit Deckel anschwitzen (zieht schneller Wasser), dann offen rösten.\n> **Zu dunkel geworden?** Einzelne schwarze Stellen sofort herausnehmen. Riecht es verbrannt, ist die Charge verloren — nicht versuchen, das mit Paprika zu überdecken.",
+              "action": "230 g Schweineschmalz (Testlauf: 100 g) zerlassen (Fest: je die Hälfte im 14-L-Topf und im Bräter; Testlauf: im 6-L-Topf) und alle geschnittenen Zwiebeln darin (Fest: auf beide Gefäße verteilt) bei mittlerer bis mittelhoher Hitze 50–65 Min.",
               "limits": [
                 "Zu dunkel geworden?"
               ],
@@ -563,27 +563,6 @@
                   }
                 },
                 {
-                  "ref": "zwiebeln",
-                  "amount": {
-                    "text": "2,8 kg Zwiebeln",
-                    "value": 2.8,
-                    "unit": "kg"
-                  },
-                  "reuse": true,
-                  "byVariant": {
-                    "anlass=testlauf": [
-                      {
-                        "ref": "zwiebeln",
-                        "amount": {
-                          "text": "1,2 kg",
-                          "value": 1.2,
-                          "unit": "kg"
-                        }
-                      }
-                    ]
-                  }
-                },
-                {
                   "ref": "wasser",
                   "amount": {
                     "text": "2 EL Wasser",
@@ -615,16 +594,13 @@
                   ]
                 },
                 {
-                  "text": "(Testlauf: 1,2 kg)",
+                  "text": "(Fest: auf beide Gefäße verteilt)",
                   "options": [
                     {
-                      "when": "anlass=testlauf",
-                      "text": "1,2 kg",
-                      "qty": true
+                      "when": "anlass=fest",
+                      "text": "auf beide Gefäße verteilt"
                     }
-                  ],
-                  "base": "2,8 kg Zwiebeln",
-                  "baseQty": "2,8 kg"
+                  ]
                 },
                 {
                   "text": "(Testlauf: 45–60 Min.)",
@@ -1589,7 +1565,7 @@
                 "source": "ca. 15 Min.",
                 "estimated": true
               },
-              "text": "Den Rotkohl mit 3 EL Wasser in einem mittleren Topf zugedeckt bei mittlerer Hitze erwärmen, bis er durchgehend dampft, dabei zweimal umrühren. Noch einmal abschmecken: Salz in Schritten von ¼ TL, Apfelessig in Schritten von 1 TL.",
+              "text": "Den Rotkohl mit 3 EL Wasser in einem mittleren Topf zugedeckt bei mittlerer Hitze erwärmen, bis er durchgehend dampft, dabei zweimal umrühren. Noch einmal abschmecken, erst Salz, dann Apfelessig, jeweils in kleinen Schritten.",
               "action": "Den Rotkohl mit 3 EL Wasser in einem mittleren Topf zugedeckt bei mittlerer Hitze erwärmen, bis er durchgehend dampft, dabei zweimal umrühren.",
               "cues": [
                 "bis er durchgehend dampft"
@@ -1601,14 +1577,6 @@
                     "text": "3 EL Wasser",
                     "value": 3.0,
                     "unit": "EL"
-                  }
-                },
-                {
-                  "ref": "apfelessig",
-                  "amount": {
-                    "text": "¼ TL, Apfelessig",
-                    "value": 0.25,
-                    "unit": "Stück"
                   }
                 }
               ],
@@ -1690,7 +1658,7 @@
                   }
                 },
                 {
-                  "ref": "m",
+                  "ref": "eier",
                   "amount": {
                     "text": "8 Eier",
                     "value": 8.0,
@@ -1793,7 +1761,7 @@
                 "source": "ca. 15 Min.",
                 "estimated": true
               },
-              "text": "Die Spätzle 1 Std. vorher aus dem Kühlschrank nehmen. In zwei Chargen arbeiten: je 40 g Butter im Bräter auf der Bräterzone aufschäumen lassen, die Hälfte der Spätzle dazugeben und bei mittelhoher Hitze 5–6 Min. schwenken, bis sie durch und durch heiß sind und stellenweise leicht Farbe nehmen. Die erste Charge in einer Schüssel im Ofen bei 80 °C warm halten. Am Ende alles mischen und mit ½ TL Salz und 2 Prisen Muskatnuss würzen. *Knapp 2 kg kalte Spätzle auf einmal liegen im Bräter zentimeterhoch und dämpfen nur.*",
+              "text": "Die Spätzle 1 Std. vorher aus dem Kühlschrank nehmen. In zwei Chargen arbeiten, dafür 2 × 40 g Butter bereitstellen: pro Charge eine Portion im Bräter auf der Bräterzone aufschäumen lassen, die Hälfte der Spätzle dazugeben und bei mittelhoher Hitze 5–6 Min. schwenken, bis sie durch und durch heiß sind und stellenweise leicht Farbe nehmen. Die erste Charge in einer Schüssel im Ofen bei 80 °C warm halten. Am Ende alles mischen und mit ½ TL Salz und 2 Prisen Muskatnuss würzen. *Knapp 2 kg kalte Spätzle auf einmal liegen im Bräter zentimeterhoch und dämpfen nur.*",
               "action": "Die Spätzle 1 Std. vorher aus dem Kühlschrank nehmen.",
               "why": "Knapp 2 kg kalte Spätzle auf einmal liegen im Bräter zentimeterhoch und dämpfen nur.",
               "cues": [
@@ -1820,10 +1788,10 @@
                 {
                   "ref": "butter",
                   "amount": {
-                    "text": "je 40 g Butter",
+                    "text": "40 g Butter",
                     "value": 40.0,
                     "unit": "g",
-                    "per": "Pfanne"
+                    "times": 2
                   }
                 },
                 {
@@ -2823,8 +2791,8 @@
     }
   ],
   "derived": {
-    "generatedAt": "2026-12-11T21:30:51Z",
-    "sourceHash": "51d5e19cf0e20afc",
+    "generatedAt": "2026-12-11T21:31:32Z",
+    "sourceHash": "ba0d84b5c8e52f14",
     "select": {
       "anlass": "fest"
     },
@@ -2962,7 +2930,7 @@
         }
       },
       {
-        "ingredient": "m",
+        "ingredient": "eier",
         "total": {
           "text": "8",
           "value": 8.0,
@@ -2977,14 +2945,14 @@
       {
         "ingredient": "butter",
         "total": {
-          "text": "40 g",
-          "value": 40.0,
-          "max": 40.0,
+          "text": "80 g",
+          "value": 80.0,
+          "max": 80.0,
           "unit": "g",
           "approx": false
         },
         "perTask": {
-          "spaetzle": "je 40 g Butter"
+          "spaetzle": "40 g Butter ×2"
         }
       },
       {
@@ -3029,27 +2997,17 @@
       {
         "ingredient": "apfelessig",
         "total": {
-          "text": "¼ + 190–195 ml",
-          "value": 0.25,
-          "max": 0.25,
-          "unit": "Stück",
-          "approx": false,
-          "plus": [
-            {
-              "text": "190–195 ml",
-              "value": 190.0,
-              "max": 195.0,
-              "unit": "ml",
-              "approx": false
-            }
-          ]
+          "text": "190–195 ml",
+          "value": 190.0,
+          "max": 195.0,
+          "unit": "ml",
+          "approx": false
         },
         "perTask": {
           "gulasch": "45 ml Apfelessig + 1–2 TL Apfelessig",
-          "rotkohl-ohne-zucker": "60 ml Apfelessig + 20 ml Apfelessig + ¼ TL, Apfelessig",
+          "rotkohl-ohne-zucker": "60 ml Apfelessig + 20 ml Apfelessig",
           "beilagen": "4 EL Apfelessig"
-        },
-        "unitMixed": true
+        }
       },
       {
         "ingredient": "kuemmel",
@@ -3450,8 +3408,8 @@
             "note": "Bedarf 290 g; Testlauf: 1 Becher, Bedarf 100 g"
           },
           {
-            "ingredient": "m",
-            "name": "Eier, Größe M",
+            "ingredient": "eier",
+            "name": "Eier",
             "need": {
               "text": "8",
               "value": 8.0,
@@ -3464,19 +3422,19 @@
             "buy": {
               "text": "10"
             },
-            "note": "Bedarf 8"
+            "note": "Größe M; Bedarf 8"
           },
           {
             "ingredient": "butter",
             "name": "Butter",
             "need": {
-              "text": "40 g",
-              "value": 40.0,
-              "max": 40.0,
+              "text": "80 g",
+              "value": 80.0,
+              "max": 80.0,
               "unit": "g",
               "approx": false
             },
-            "display": "40 g",
+            "display": "80 g",
             "inStock": false,
             "buy": {
               "text": "250 g"
@@ -3550,22 +3508,13 @@
             "ingredient": "apfelessig",
             "name": "Apfelessig",
             "need": {
-              "text": "¼ + 190–195 ml",
-              "value": 0.25,
-              "max": 0.25,
-              "unit": "Stück",
-              "approx": false,
-              "plus": [
-                {
-                  "text": "190–195 ml",
-                  "value": 190.0,
-                  "max": 195.0,
-                  "unit": "ml",
-                  "approx": false
-                }
-              ]
+              "text": "190–195 ml",
+              "value": 190.0,
+              "max": 195.0,
+              "unit": "ml",
+              "approx": false
             },
-            "display": "¼ + 190–195 ml",
+            "display": "190–195 ml",
             "inStock": false,
             "buy": {
               "text": "500 ml"
@@ -3649,7 +3598,7 @@
             "display": "67 g + 2 EL + 2½ TL",
             "inStock": false,
             "pantry": true,
-            "note": "Bedarf ca. 140 g einschließlich Kochwasser; Testlauf: ca. 40 g"
+            "note": "Bedarf ca. 130 g einschließlich Kochwasser; Testlauf: ca. 40 g"
           },
           {
             "ingredient": "pfeffer",
@@ -3828,14 +3777,14 @@
           {
             "ingredient": "zwiebeln",
             "total": {
-              "text": "2400 g",
-              "value": 2400.0,
-              "max": 2400.0,
+              "text": "1200 g",
+              "value": 1200.0,
+              "max": 1200.0,
               "unit": "g",
               "approx": false
             },
             "perTask": {
-              "gulasch": "1,2 kg + 1,2 kg"
+              "gulasch": "1,2 kg"
             }
           },
           {
@@ -4132,13 +4081,13 @@
                 "ingredient": "zwiebeln",
                 "name": "Zwiebeln",
                 "need": {
-                  "text": "2400 g",
-                  "value": 2400.0,
-                  "max": 2400.0,
+                  "text": "1200 g",
+                  "value": 1200.0,
+                  "max": 1200.0,
                   "unit": "g",
                   "approx": false
                 },
-                "display": "2400 g",
+                "display": "1200 g",
                 "inStock": false,
                 "buy": {
                   "text": "4 kg"
@@ -4376,7 +4325,7 @@
                 "display": "15 g + 1 EL + ½ TL",
                 "inStock": false,
                 "pantry": true,
-                "note": "Bedarf ca. 140 g einschließlich Kochwasser; Testlauf: ca. 40 g"
+                "note": "Bedarf ca. 130 g einschließlich Kochwasser; Testlauf: ca. 40 g"
               },
               {
                 "ingredient": "pfeffer",
