@@ -1,0 +1,4127 @@
+{
+  "$schema": "../schema/recipe.schema.json",
+  "schemaVersion": "0.1",
+  "id": "gerichte/wiener-saftgulasch",
+  "kind": "dish",
+  "title": "Wiener Saftgulasch — Rinderwade im Zwiebel-Paprika-Saft mit Spätzle, Rotkohl ohne Zucker und Blattsalat (10 Personen + Vorrat)",
+  "status": "wip",
+  "yields": {
+    "text": "10 Personen + Vorrat",
+    "value": 10.0,
+    "unit": "Personen"
+  },
+  "statusNote": "> [!NOTE]\n> **Status: In Arbeit** — ungetestet. Testlauf mit 4 Portionen (Variante *Testlauf*) steht\n> an, danach Weihnachtsessen für 10.",
+  "intro": "*Aktive Zeit ca. 4 Std. über drei Tage (Testlauf: ca. 1,5 Std.), gesamt 2 Tage Vorlauf (Testlauf: ca. 5 Std.). Equipment: 14-L-Topf, Bräter, 6-L-Topf, Küchenmaschine mit Durchlaufschnitzler, Stabmixer, Spätzlereibe, Schaumkelle, Thermometer, Passiertuch, Salatschleuder, 2–3 flache Formen zum Abkühlen.*\n\n*Varianten: Anlass = Fest | Testlauf*\n\nDas Wiener Gulasch der Wirtshäuser: Rinderwade, fast gleich viel Zwiebeln, Schmalz,\nPaprika, Wasser — sonst fast nichts. Kein Wein, kein Fond, kein Mehl. Der „Saft“ entsteht\naus den über eine Stunde gerösteten Zwiebeln und der Gelatine der Wade; er ist von\nHaus aus alkoholfrei und nicht scharf. Gekocht wird am Vortag, weil Gulasch am zweiten\nTag besser ist und der Festtag dann nur noch aus Aufwärmen, Spätzle und Salat besteht.\n\n**Wo der Geschmack herkommt** — vier Stellen, an denen sich ein sehr gutes von einem\nmittelmäßigen Gulasch trennt:\n\n1. **Zwiebeln:** gleichmäßig tief goldbraun, nicht blond und nicht fleckig-schwarz. Das\n   dauert bei dieser Menge über eine Stunde und lässt sich nicht abkürzen.\n2. **Paprikapulver:** frisch, von guter Herkunft, reichlich — und nur Sekunden im heißen\n   Fett, dann sofort ablöschen. Altes Pulver schmeckt staubig, verbranntes bitter.\n3. **Wade statt „Gulaschfleisch“:** Nur ein sehnenreiches Stück gibt genug Gelatine für\n   einen Saft, der ohne Mehl bindet, und bleibt nach 3 Std. saftig.\n4. **Wenig Wasser, in Schüben:** Das Fleisch schmort im Zwiebelsaft, es kocht nicht in\n   Suppe. Am Ende wird der Saft eingestellt, nicht gestreckt.\n\n**Die Varianten:** *Fest* ist das Weihnachtsessen für 10 mit Vorrat (4,5 kg Wade), Spätzle,\nRotkohl und Salat; das Gulasch entsteht am Vortag. *Testlauf* ist ein Drittel der Menge\n(1,5 kg Wade, 4 Portionen), an einem Nachmittag gekocht und am selben Abend gegessen,\nnur mit Blattsalat und Vollkornnudeln.",
+  "times": {
+    "text": "Aktive Zeit ca. 4 Std. über drei Tage (Testlauf: ca. 1,5 Std.), gesamt 2 Tage",
+    "active": {
+      "typical": "PT4H",
+      "source": "ca. 4 Std.",
+      "estimated": true
+    },
+    "total": {
+      "typical": "P2D",
+      "source": "2 Tage"
+    }
+  },
+  "equipment": [
+    "14-L-Topf",
+    "Bräter",
+    "6-L-Topf",
+    "Küchenmaschine mit Durchlaufschnitzler",
+    "Stabmixer",
+    "Spätzlereibe",
+    "Schaumkelle",
+    "Thermometer",
+    "Passiertuch",
+    "Salatschleuder",
+    "2–3 flache Formen zum Abkühlen"
+  ],
+  "variants": [
+    {
+      "id": "anlass",
+      "label": "Anlass",
+      "choices": [
+        {
+          "id": "fest",
+          "label": "Fest"
+        },
+        {
+          "id": "testlauf",
+          "label": "Testlauf"
+        }
+      ],
+      "default": "fest"
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "paprikapulver",
+      "name": "Paprikapulver edelsüß",
+      "store": "Online",
+      "buy": {
+        "text": "250 g"
+      },
+      "note": "ungarisch oder österreichisch, aktuelle Ernte; Bedarf 100 g; Testlauf: frische Supermarkt-Packung, Bedarf 35 g"
+    },
+    {
+      "id": "rinderwade",
+      "name": "Rinderwade ohne Knochen, am Stück",
+      "store": "Selgros",
+      "group": "Fleisch & Fisch",
+      "buy": {
+        "text": "4,5 kg"
+      },
+      "note": "Testlauf: 1,5 kg, Theke REWE Center; Fallback siehe Beschaffung"
+    },
+    {
+      "id": "zwiebeln",
+      "name": "Zwiebeln",
+      "store": "REWE Center",
+      "group": "Obst & Gemüse",
+      "buy": {
+        "text": "4,5 kg"
+      },
+      "note": "geputzt 3,6 kg Gulasch + 300 g Rotkohl; Testlauf: 1,5 kg, geputzt 1,2 kg"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauch",
+      "store": "REWE Center",
+      "group": "Obst & Gemüse",
+      "buy": {
+        "text": "1 Knolle"
+      },
+      "note": "8 Zehen; Testlauf: 3 Zehen"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone, unbehandelt",
+      "store": "REWE Center",
+      "group": "Obst & Gemüse",
+      "buy": {
+        "text": "1"
+      },
+      "note": "nur Schale"
+    },
+    {
+      "id": "rotkohl",
+      "name": "Rotkohl, klein",
+      "store": "REWE Center",
+      "group": "Obst & Gemüse",
+      "buy": {
+        "text": "2"
+      },
+      "only": [
+        "anlass=fest"
+      ],
+      "note": "zusammen ca. 2,4 kg, geputzt 2 kg"
+    },
+    {
+      "id": "aepfel",
+      "name": "Äpfel, säuerlich",
+      "store": "REWE Center",
+      "group": "Obst & Gemüse",
+      "buy": {
+        "text": "3"
+      },
+      "only": [
+        "anlass=fest"
+      ],
+      "note": "Boskoop, ca. 400 g"
+    },
+    {
+      "id": "feldsalat",
+      "name": "Feldsalat",
+      "store": "REWE Center",
+      "group": "Obst & Gemüse",
+      "buy": {
+        "text": "300 g"
+      },
+      "note": "Testlauf: 150 g"
+    },
+    {
+      "id": "kopfsalat",
+      "name": "Kopfsalat",
+      "store": "REWE Center",
+      "group": "Obst & Gemüse",
+      "buy": {
+        "text": "2"
+      },
+      "note": "Testlauf: 1"
+    },
+    {
+      "id": "schweineschmalz",
+      "name": "Schweineschmalz à 250 g",
+      "store": "REWE Center",
+      "group": "Milchprodukte & Eier",
+      "buy": {
+        "text": "2 Becher"
+      },
+      "note": "Bedarf 360 g; Testlauf: 1 Becher, Bedarf 100 g"
+    },
+    {
+      "id": "m",
+      "name": "Eier, Größe M",
+      "store": "REWE Center",
+      "group": "Milchprodukte & Eier",
+      "buy": {
+        "text": "10"
+      },
+      "only": [
+        "anlass=fest"
+      ]
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "store": "REWE Center",
+      "group": "Milchprodukte & Eier",
+      "buy": {
+        "text": "250 g"
+      },
+      "only": [
+        "anlass=fest"
+      ],
+      "note": "Bedarf 80 g"
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "store": "REWE Center",
+      "group": "Trockenwaren",
+      "buy": {
+        "text": "1 kg"
+      },
+      "only": [
+        "anlass=fest"
+      ],
+      "note": "Spätzlemehl oder Dunst, ersatzweise Type 405"
+    },
+    {
+      "id": "vollkornnudeln",
+      "name": "Vollkornnudeln",
+      "store": "REWE Center",
+      "group": "Trockenwaren",
+      "buy": {
+        "text": "500 g"
+      },
+      "note": "kurze Form, z. B. Spirelli oder Penne; Bedarf 60 g, Testlauf: 300 g"
+    },
+    {
+      "id": "tomatenmark",
+      "name": "Tube Tomatenmark",
+      "store": "REWE Center",
+      "group": "Trockenwaren",
+      "buy": {
+        "text": "1"
+      },
+      "note": "Bedarf 90 g; Testlauf: 30 g"
+    },
+    {
+      "id": "apfelessig",
+      "name": "Apfelessig",
+      "store": "REWE Center",
+      "group": "Würzmittel & Gewürze",
+      "buy": {
+        "text": "500 ml"
+      },
+      "note": "Bedarf ca. 250 ml; Testlauf: ca. 60 ml"
+    },
+    {
+      "id": "kuemmel",
+      "name": "Kümmel, ganz",
+      "store": "Vorrat",
+      "pantry": true
+    },
+    {
+      "id": "majoran",
+      "name": "Majoran, getrocknet",
+      "store": "Vorrat",
+      "pantry": true
+    },
+    {
+      "id": "lorbeerblaetter",
+      "name": "Lorbeerblätter",
+      "store": "Vorrat",
+      "pantry": true
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "store": "Vorrat",
+      "pantry": true,
+      "note": "Bedarf ca. 100 g plus Kochwasser"
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "store": "Vorrat",
+      "pantry": true
+    },
+    {
+      "id": "senf",
+      "name": "Senf, mittelscharf",
+      "store": "Vorrat",
+      "pantry": true
+    },
+    {
+      "id": "rapsoel",
+      "name": "Rapsöl",
+      "store": "Vorrat",
+      "pantry": true
+    },
+    {
+      "id": "nelken",
+      "name": "Nelken",
+      "store": "Vorrat",
+      "pantry": true,
+      "only": [
+        "anlass=fest"
+      ]
+    },
+    {
+      "id": "wacholderbeeren",
+      "name": "Wacholderbeeren",
+      "store": "Vorrat",
+      "pantry": true,
+      "only": [
+        "anlass=fest"
+      ]
+    },
+    {
+      "id": "pimentkoerner",
+      "name": "Pimentkörner",
+      "store": "Vorrat",
+      "pantry": true,
+      "only": [
+        "anlass=fest"
+      ]
+    },
+    {
+      "id": "zimtstange",
+      "name": "Zimtstange",
+      "store": "Vorrat",
+      "pantry": true,
+      "only": [
+        "anlass=fest"
+      ]
+    },
+    {
+      "id": "muskatnuss",
+      "name": "Muskatnuss",
+      "store": "Vorrat",
+      "pantry": true,
+      "only": [
+        "anlass=fest"
+      ]
+    },
+    {
+      "id": "chiliflocken",
+      "name": "Chiliflocken",
+      "store": "Vorrat",
+      "optional": true,
+      "pantry": true,
+      "note": "nur am Tisch, für Erwachsene"
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "store": "Vorrat",
+      "pantry": true
+    }
+  ],
+  "sections": [
+    {
+      "type": "markdown",
+      "title": "Beschaffung",
+      "level": 2,
+      "markdown": "- **Rinderwade (österr. Wadschinken, auch Hesse) ohne Knochen, am Stück:** Plan A ist\n  **Selgros** (ganze Wade ist dort Standardware). Im REWE Center an der Theke ein paar\n  Tage vorher bestellen; nicht fest damit rechnen. **Fertig gewürfeltes „Rindergulasch“\n  ist kein Ersatz** — meist magere Keule, die nach 3 Std. trocken-faserig ist und kaum\n  Gelatine abgibt. Fallback, wenn es keine Wade gibt: Beinscheiben kaufen (dasselbe\n  Stück mit Knochen, ca. 30–40 % mehr Gewicht einplanen) und auslösen, oder dicke\n  Schulter/Bug. Für den Testlauf morgen reicht das, was die Theke hat — in dieser\n  Reihenfolge: Wade, ausgelöste Beinscheibe, Schulter.\n- **Paprikapulver edelsüß — der wichtigste Einzelposten.** Ungarische Ware (Szeged\n  oder Kalocsa) oder österreichische Markenware aus aktueller Ernte, online bestellt;\n  100 g gehen komplett ins Festtags-Gulasch, also 250 g kaufen. Rechtzeitig vor\n  Weihnachten bestellen. Supermarkt-Dosen sind der Fallback und für den Testlauf in\n  Ordnung: frisch gekaufte, ungeöffnete Packung, nicht die angebrochene aus dem\n  Gewürzregal. Der Testlauf zeigt damit Technik und Mengen, nicht das volle Aroma.\n  **Kein Rosenpaprika, kein geräuchertes Pulver** (Pimentón) — das eine ist scharf, das\n  andere schmeckt nach Spanien.\n- **Schweineschmalz** (REWE, Kühlregal beim Fett, 250-g-Becher): reines Schmalz, kein\n  Griebenschmalz. Butterschmalz funktioniert, schmeckt aber runder-milchiger und\n  weniger nach Wirtshaus.\n- **Rotkohl:** feste, schwere Köpfe; 2 kleine sind leichter zu hobeln als ein großer.\n- **Äpfel:** säuerlich und aromatisch — Boskoop, ersatzweise Elstar. Sie sind die\n  einzige Süße im Rotkohl.\n- **Salat:** Feldsalat (in Wien Vogerlsalat) hat im Dezember Saison. Lose Ware oder\n  Schale kaufen und selbst waschen, **keinen vorgeschnittenen Tütensalat**\n  (Schwangerschaft, siehe unten).\n- **Mehl für Spätzle:** Spätzlemehl oder Dunst (griffig), ersatzweise Type 405.",
+      "tags": [
+        "beschaffung"
+      ]
+    },
+    {
+      "type": "shopping",
+      "title": "Einkaufsliste"
+    },
+    {
+      "type": "tasks",
+      "title": "Zubereitung",
+      "tasks": [
+        {
+          "id": "gulasch",
+          "name": "Gulasch",
+          "steps": [
+            {
+              "id": "fleisch-schneiden",
+              "label": "1",
+              "heading": "**1. Fleisch schneiden (ca. 30 Min.)**",
+              "title": "Fleisch schneiden",
+              "duration": {
+                "typical": "PT30M",
+                "source": "ca. 30 Min.",
+                "estimated": true
+              },
+              "text": "4,5 kg Rinderwade (Testlauf: 1,5 kg) in Würfel von 4–5 cm schneiden (je 50–60 g), mit 45 g Salz (Testlauf: 15 g) mischen und bei Raumtemperatur stehen lassen, bis die Zwiebeln fertig sind. Nur dicke Silberhaut außen und lose Fettlappen wegschneiden; **die Sehnen im Fleisch bleiben drin**. *Die Sehnen schmelzen in 3 Std. zu Gelatine — sie sind die Bindung des Safts. Große Würfel bleiben saftig; kleine sind nach der langen Schmorzeit trocken.*",
+              "action": "4,5 kg Rinderwade (Testlauf: 1,5 kg) in Würfel von 4–5 cm schneiden (je 50–60 g), mit 45 g Salz (Testlauf: 15 g) mischen und bei Raumtemperatur stehen lassen, bis die Zwiebeln fertig sind.",
+              "limits": [
+                "die Sehnen im Fleisch bleiben drin"
+              ],
+              "why": "Die Sehnen schmelzen in 3 Std. zu Gelatine — sie sind die Bindung des Safts. Große Würfel bleiben saftig; kleine sind nach der langen Schmorzeit trocken.",
+              "cues": [
+                "bis die Zwiebeln fertig sind"
+              ],
+              "ingredients": [
+                {
+                  "ref": "rinderwade",
+                  "amount": {
+                    "text": "4,5 kg Rinderwade",
+                    "value": 4.5,
+                    "unit": "kg"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "rinderwade",
+                        "amount": {
+                          "text": "1,5 kg",
+                          "value": 1.5,
+                          "unit": "kg"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "salz",
+                  "amount": {
+                    "text": "45 g Salz",
+                    "value": 45.0,
+                    "unit": "g"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "salz",
+                        "amount": {
+                          "text": "15 g",
+                          "value": 15.0,
+                          "unit": "g"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "alts": [
+                {
+                  "text": "(Testlauf: 1,5 kg)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "1,5 kg",
+                      "qty": true
+                    }
+                  ],
+                  "base": "4,5 kg Rinderwade",
+                  "baseQty": "4,5 kg"
+                },
+                {
+                  "text": "(Testlauf: 15 g)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "15 g",
+                      "qty": true
+                    }
+                  ],
+                  "base": "45 g Salz",
+                  "baseQty": "45 g"
+                }
+              ],
+              "meta": "*jederzeit*",
+              "attention": "active",
+              "after": []
+            },
+            {
+              "id": "zwiebeln-schneiden",
+              "label": "2",
+              "heading": "**2. Zwiebeln schneiden (ca. 25 Min.)**",
+              "title": "Zwiebeln schneiden",
+              "duration": {
+                "typical": "PT25M",
+                "source": "ca. 25 Min.",
+                "estimated": true
+              },
+              "text": "3,6 kg Zwiebeln (Testlauf: 1,2 kg) schälen — das Gewicht gilt geputzt —, halbieren und mit der Schneidscheibe des Durchlaufschnitzlers in dünne Scheiben schneiden. *Gleich dicke Scheiben bräunen gleichmäßig; von Hand geschnitten sind bei dieser Menge immer dicke Stücke dabei, die noch blond sind, wenn die dünnen schon verbrennen.*\n> **Testlauf:** 1,2 kg gehen von Hand in 10 Min.; der Schnitzler lohnt trotzdem als Probe für das Fest.",
+              "action": "3,6 kg Zwiebeln (Testlauf: 1,2 kg) schälen — das Gewicht gilt geputzt —, halbieren und mit der Schneidscheibe des Durchlaufschnitzlers in dünne Scheiben schneiden.",
+              "ingredients": [
+                {
+                  "ref": "zwiebeln",
+                  "amount": {
+                    "text": "3,6 kg Zwiebeln",
+                    "value": 3.6,
+                    "unit": "kg"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "zwiebeln",
+                        "amount": {
+                          "text": "1,2 kg",
+                          "value": 1.2,
+                          "unit": "kg"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "alts": [
+                {
+                  "text": "(Testlauf: 1,2 kg)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "1,2 kg",
+                      "qty": true
+                    }
+                  ],
+                  "base": "3,6 kg Zwiebeln",
+                  "baseQty": "3,6 kg"
+                }
+              ],
+              "meta": "*jederzeit*",
+              "attention": "active",
+              "after": []
+            },
+            {
+              "id": "zwiebeln-roesten",
+              "label": "3",
+              "heading": "**3. Zwiebeln rösten (60–75 Min.)**",
+              "title": "Zwiebeln rösten",
+              "duration": {
+                "min": "PT1H",
+                "max": "PT1H15M",
+                "source": "60–75 Min."
+              },
+              "text": "300 g Schweineschmalz (Testlauf: 100 g) zerlassen — Fest: je die Hälfte im 14-L-Topf und im Bräter, Testlauf: im 6-L-Topf — und die Zwiebeln darin bei mittlerer bis mittelhoher Hitze rösten, bis sie gleichmäßig **tief goldbraun** sind und auf ein Drittel zusammengefallen. Die ersten 20 Min. geben sie Wasser ab und dünsten: alle 5 Min. rühren. Sobald das Wasser verkocht ist und es zu brutzeln beginnt, Hitze auf mittel zurücknehmen und alle 2–3 Min. vom Boden weg rühren. Braune Stellen am Boden mit 2 EL Wasser lösen und einrühren. Testlauf: 40–50 Min. *Hier entsteht der Geschmack und die Farbe des Gulaschs. Blonde Zwiebeln geben einen süßlich-flachen Saft, einzelne schwarze Streifen machen den ganzen Topf bitter.*\n> **Zielfarbe:** Wie dunkler Bernstein oder Karamellbonbon, durch die ganze Masse hindurch. Im Zweifel 10 Min. länger bei kleinerer Hitze.\n> **Induktion:** Nicht auf höchster Stufe — die Bodenmitte brennt zuerst. Bräter auf der Bräterzone gelegentlich um 180° drehen.\n> **Zu dunkel geworden?** Einzelne schwarze Stellen sofort herausnehmen. Riecht es verbrannt, ist die Charge verloren — nicht versuchen, das mit Paprika zu überdecken.",
+              "action": "300 g Schweineschmalz (Testlauf: 100 g) zerlassen — Fest: je die Hälfte im 14-L-Topf und im Bräter, Testlauf: im 6-L-Topf — und die Zwiebeln darin bei mittlerer bis mittelhoher Hitze rösten, bis sie gleichmäßig **tief goldbraun** sind und auf ein Drittel zusammengefallen.",
+              "limits": [
+                "tief goldbraun",
+                "Zu dunkel geworden?"
+              ],
+              "cues": [
+                "bis sie gleichmäßig"
+              ],
+              "timers": [
+                {
+                  "label": "Zwiebeln rösten",
+                  "duration": {
+                    "typical": "PT20M"
+                  },
+                  "text": "20 Min."
+                },
+                {
+                  "label": "Zwiebeln rösten",
+                  "duration": {
+                    "min": "PT40M",
+                    "max": "PT50M"
+                  },
+                  "text": "40–50 Min."
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "schweineschmalz",
+                  "amount": {
+                    "text": "300 g Schweineschmalz",
+                    "value": 300.0,
+                    "unit": "g"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "schweineschmalz",
+                        "amount": {
+                          "text": "100 g",
+                          "value": 100.0,
+                          "unit": "g"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "2 EL Wasser",
+                    "value": 2.0,
+                    "unit": "EL"
+                  }
+                }
+              ],
+              "alts": [
+                {
+                  "text": "(Testlauf: 100 g)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "100 g",
+                      "qty": true
+                    }
+                  ],
+                  "base": "300 g Schweineschmalz",
+                  "baseQty": "300 g"
+                }
+              ],
+              "meta": "*nach Zwiebeln schneiden · Herd*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "attention": "attended",
+              "after": [
+                "step:zwiebeln-schneiden"
+              ]
+            },
+            {
+              "id": "gulaschwuerze",
+              "label": "4",
+              "heading": "**4. Gulaschwürze (10 Min.)**",
+              "title": "Gulaschwürze",
+              "duration": {
+                "typical": "PT10M",
+                "source": "10 Min."
+              },
+              "text": "8 Knoblauchzehen (Testlauf: 3 Knoblauchzehen) schälen und mit 1 EL Kümmel (Testlauf: 1 TL), 1½ EL Majoran (Testlauf: 1½ TL) und der dünn abgeschälten Schale von ½ Zitrone (Testlauf: ¼ Zitrone) auf dem Brett zu einer feinen Paste hacken. *Gehackter Kümmel gibt sein Aroma ab, ohne dass man auf Körner beißt; die Zitronenschale ist die Frische, die man im fertigen Gulasch nicht benennen kann, aber vermisst.*",
+              "action": "8 Knoblauchzehen (Testlauf: 3 Knoblauchzehen) schälen und mit 1 EL Kümmel (Testlauf: 1 TL), 1½ EL Majoran (Testlauf: 1½ TL) und der dünn abgeschälten Schale von ½ Zitrone (Testlauf: ¼ Zitrone) auf dem Brett zu einer feinen Paste hacken.",
+              "why": "Gehackter Kümmel gibt sein Aroma ab, ohne dass man auf Körner beißt; die Zitronenschale ist die Frische, die man im fertigen Gulasch nicht benennen kann, aber vermisst.",
+              "ingredients": [
+                {
+                  "ref": "knoblauch",
+                  "amount": {
+                    "text": "8 Knoblauchzehen",
+                    "value": 8.0,
+                    "unit": "Stück"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "knoblauch",
+                        "amount": {
+                          "text": "3 Knoblauchzehen",
+                          "value": 3.0,
+                          "unit": "Stück"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "kuemmel",
+                  "amount": {
+                    "text": "1 EL Kümmel",
+                    "value": 1.0,
+                    "unit": "EL"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "kuemmel",
+                        "amount": {
+                          "text": "1 TL",
+                          "value": 1.0,
+                          "unit": "TL"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "majoran",
+                  "amount": {
+                    "text": "1½ EL Majoran",
+                    "value": 1.5,
+                    "unit": "EL"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "majoran",
+                        "amount": {
+                          "text": "1½ TL",
+                          "value": 1.5,
+                          "unit": "TL"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "zitrone",
+                  "amount": {
+                    "text": "½ Zitrone",
+                    "value": 0.5,
+                    "unit": "Stück"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "zitrone",
+                        "amount": {
+                          "text": "¼ Zitrone",
+                          "value": 0.25,
+                          "unit": "Stück"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "alts": [
+                {
+                  "text": "(Testlauf: 3 Knoblauchzehen)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "3 Knoblauchzehen"
+                    }
+                  ],
+                  "base": "8 Knoblauchzehen",
+                  "baseQty": "8"
+                },
+                {
+                  "text": "(Testlauf: 1 TL)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "1 TL",
+                      "qty": true
+                    }
+                  ],
+                  "base": "1 EL Kümmel",
+                  "baseQty": "1 EL"
+                },
+                {
+                  "text": "(Testlauf: 1½ TL)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "1½ TL",
+                      "qty": true
+                    }
+                  ],
+                  "base": "1½ EL Majoran",
+                  "baseQty": "1½ EL"
+                },
+                {
+                  "text": "(Testlauf: ¼ Zitrone)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "¼ Zitrone"
+                    }
+                  ],
+                  "base": "½ Zitrone",
+                  "baseQty": "½"
+                }
+              ],
+              "meta": "*jederzeit*",
+              "attention": "active",
+              "after": []
+            },
+            {
+              "id": "paprizieren",
+              "label": "5",
+              "heading": "**5. Paprizieren (ca. 5 Min.)**",
+              "title": "Paprizieren",
+              "duration": {
+                "typical": "PT5M",
+                "source": "ca. 5 Min.",
+                "estimated": true
+              },
+              "text": "Fest: die Zwiebeln aus dem Bräter in den 14-L-Topf umfüllen, den Bräter mit 200 ml Wasser auskochen und beiseitestellen. Hitze auf mittel. 90 g Tomatenmark (Testlauf: 30 g) in die Zwiebeln rühren und 2 Min. mitrösten, die Gulaschwürze dazugeben und 30 Sek. rühren. **Topf vom Kochfeld ziehen**, 100 g Paprikapulver (Testlauf: 35 g) einrühren und nach höchstens 30 Sek. mit 60 ml Apfelessig (Testlauf: 20 ml) und 1,5 l Wasser (Testlauf: 500 ml) ablöschen; Fest: das Bräter-Wasser dazugießen. Zurück aufs Feld und aufkochen. *Paprika löst sein Aroma im heißen Fett, verbrennt aber ab ca. 130 °C in Sekunden und wird dann bitter — darum vom Feld ziehen und Essig und Wasser abgemessen daneben stehen haben.*",
+              "action": "Fest: die Zwiebeln aus dem Bräter in den 14-L-Topf umfüllen, den Bräter mit 200 ml Wasser auskochen und beiseitestellen.",
+              "limits": [
+                "Topf vom Kochfeld ziehen"
+              ],
+              "why": "Paprika löst sein Aroma im heißen Fett, verbrennt aber ab ca.",
+              "rescue": "130 °C in Sekunden und wird dann bitter — darum vom Feld ziehen und Essig und Wasser abgemessen daneben stehen haben.",
+              "timers": [
+                {
+                  "label": "Paprizieren",
+                  "duration": {
+                    "typical": "PT2M"
+                  },
+                  "text": "2 Min."
+                }
+              ],
+              "temps": [
+                {
+                  "kind": "ziel",
+                  "text": "130 °C",
+                  "value": 130
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "200 ml Wasser",
+                    "value": 200.0,
+                    "unit": "ml"
+                  }
+                },
+                {
+                  "ref": "tomatenmark",
+                  "amount": {
+                    "text": "90 g Tomatenmark",
+                    "value": 90.0,
+                    "unit": "g"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "tomatenmark",
+                        "amount": {
+                          "text": "30 g",
+                          "value": 30.0,
+                          "unit": "g"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "paprikapulver",
+                  "amount": {
+                    "text": "100 g Paprikapulver",
+                    "value": 100.0,
+                    "unit": "g"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "paprikapulver",
+                        "amount": {
+                          "text": "35 g",
+                          "value": 35.0,
+                          "unit": "g"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "apfelessig",
+                  "amount": {
+                    "text": "60 ml Apfelessig",
+                    "value": 60.0,
+                    "unit": "ml"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "apfelessig",
+                        "amount": {
+                          "text": "20 ml",
+                          "value": 20.0,
+                          "unit": "ml"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "1,5 l Wasser",
+                    "value": 1.5,
+                    "unit": "l"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "wasser",
+                        "amount": {
+                          "text": "500 ml",
+                          "value": 500.0,
+                          "unit": "ml"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "alts": [
+                {
+                  "text": "(Testlauf: 30 g)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "30 g",
+                      "qty": true
+                    }
+                  ],
+                  "base": "90 g Tomatenmark",
+                  "baseQty": "90 g"
+                },
+                {
+                  "text": "(Testlauf: 35 g)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "35 g",
+                      "qty": true
+                    }
+                  ],
+                  "base": "100 g Paprikapulver",
+                  "baseQty": "100 g"
+                },
+                {
+                  "text": "(Testlauf: 20 ml)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "20 ml",
+                      "qty": true
+                    }
+                  ],
+                  "base": "60 ml Apfelessig",
+                  "baseQty": "60 ml"
+                },
+                {
+                  "text": "(Testlauf: 500 ml)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "500 ml",
+                      "qty": true
+                    }
+                  ],
+                  "base": "1,5 l Wasser",
+                  "baseQty": "1,5 l"
+                }
+              ],
+              "meta": "*nach Zwiebeln rösten, Gulaschwürze · Herd*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "attention": "attended",
+              "after": [
+                "step:zwiebeln-roesten",
+                "step:gulaschwuerze"
+              ]
+            },
+            {
+              "id": "schmoren",
+              "label": "6",
+              "heading": "**6. Schmoren (3–3,5 Std., passiv)**",
+              "title": "Schmoren",
+              "duration": {
+                "min": "PT3H",
+                "max": "PT3H30M",
+                "source": "3–3,5 Std."
+              },
+              "attention": "passive",
+              "text": "Die gesalzene Rinderwade roh, **ohne Anbraten**, mit 3 Lorbeerblättern (Testlauf: 1 Lorbeerblatt) in den Topf geben, umrühren und einmal aufkochen. Dann auf kleinste Stufe: Es soll nur an einzelnen Stellen leise blubbern. Deckel mit einem Spalt auflegen. Alle 20–30 Min. vom Boden weg rühren. Das Fleisch soll zu etwa drei Vierteln im Saft liegen; ragt es weiter heraus oder setzt der Saft am Boden an, 250 ml heißes Wasser (Testlauf: 100 ml) nachgießen — im Lauf der Zeit 2–4 Schübe. Ab 2,5 Std. alle 15 Min. prüfen: Fertig ist es, wenn sich ein Würfel mit dem Löffelrand ohne Druck teilen lässt, aber noch nicht zerfällt. *Roh eingelegtes Fleisch bleibt zarter und der Saft schmeckt sauber nach Zwiebel und Paprika; Röstaroma bringen die Zwiebeln mehr als genug. Jeder Schub Wasser, der wieder einkocht, konzentriert den Saft — einmal viel Wasser gibt Suppe.*\n> **Ansetzen:** Der Zwiebelsaft ist dick und setzt auf Induktion leichter an als eine Brühe. Beim Rühren mit dem Holzspatel den ganzen Boden abfahren; spürt man Belag, sofort 100 ml Wasser dazu und lösen.\n> **Ofen statt Herd:** Passt der Topf mit Deckel in den Ofen (keine Kunststoffgriffe), schmort das Gulasch bei 150 °C Ober-/Unterhitze gleichmäßiger und setzt nicht an. Zeiten und Wasser-Schübe bleiben gleich.",
+              "action": "Die gesalzene Rinderwade roh, **ohne Anbraten**, mit 3 Lorbeerblättern (Testlauf: 1 Lorbeerblatt) in den Topf geben, umrühren und einmal aufkochen.",
+              "limits": [
+                "ohne Anbraten"
+              ],
+              "timers": [
+                {
+                  "label": "Schmoren",
+                  "duration": {
+                    "min": "PT20M",
+                    "max": "PT30M"
+                  },
+                  "text": "20–30 Min."
+                },
+                {
+                  "label": "Schmoren",
+                  "duration": {
+                    "typical": "PT2H30M"
+                  },
+                  "text": "2,5 Std."
+                }
+              ],
+              "temps": [
+                {
+                  "kind": "ziel",
+                  "text": "150 °C",
+                  "value": 150
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "lorbeerblaetter",
+                  "amount": {
+                    "text": "3 Lorbeerblättern",
+                    "value": 3.0,
+                    "unit": "Stück"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "lorbeerblaetter",
+                        "amount": {
+                          "text": "1 Lorbeerblatt",
+                          "value": 1.0,
+                          "unit": "Stück"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "250 ml heißes Wasser",
+                    "value": 250.0,
+                    "unit": "ml"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "wasser",
+                        "amount": {
+                          "text": "100 ml",
+                          "value": 100.0,
+                          "unit": "ml"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "alts": [
+                {
+                  "text": "(Testlauf: 1 Lorbeerblatt)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "1 Lorbeerblatt"
+                    }
+                  ],
+                  "base": "3 Lorbeerblättern",
+                  "baseQty": "3"
+                },
+                {
+                  "text": "(Testlauf: 100 ml)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "100 ml",
+                      "qty": true
+                    }
+                  ],
+                  "base": "250 ml heißes Wasser",
+                  "baseQty": "250 ml"
+                }
+              ],
+              "meta": "*nach Paprizieren, Fleisch schneiden · Herd · fertig wenn sich ein Würfel mit dem Löffel teilen lässt*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "endCondition": {
+                "type": "visual",
+                "text": "wenn sich ein Würfel mit dem Löffel teilen lässt"
+              },
+              "after": [
+                "step:paprizieren",
+                "step:fleisch-schneiden"
+              ]
+            },
+            {
+              "id": "saft-einstellen",
+              "label": "7",
+              "heading": "**7. Saft einstellen (ca. 25 Min.)**",
+              "title": "Saft einstellen",
+              "duration": {
+                "typical": "PT25M",
+                "source": "ca. 25 Min.",
+                "estimated": true
+              },
+              "text": "Das Fleisch mit der Schaumkelle in eine Schüssel heben, die Lorbeerblätter entfernen. Den Saft 15–20 Sek. mit dem Stabmixer anmixen, bis er sämig ist, aber noch Zwiebelstruktur zeigt. Bei mittlerer Hitze offen einkochen, bis er einen Löffelrücken dick überzieht und eine mit dem Finger gezogene Spur stehen bleibt; ist er schon zu dick, mit Wasser schluckweise verdünnen. Vom rot schimmernden Fett obenauf etwa die Hälfte abschöpfen, der Rest bleibt als „Spiegel“. Abschmecken in dieser Reihenfolge: erst Salz (in Schritten von ½ TL), dann Apfelessig (in Schritten von 1 TL, meist 1–3 TL), zuletzt Pfeffer. Fleisch zurück in den Saft legen. *Der Saft soll das Fleisch überziehen wie eine Sauce, nicht umspülen wie eine Suppe. Er bindet nur über Zwiebeln und Gelatine; das kurze Mixen macht ihn samtig, ohne dass er zum Püree wird.*\n> **Abschmecken:** Schmeckt es flach, fehlt fast immer Salz, nicht Säure. Der Essig soll den Saft heller und klarer machen, man soll ihn nicht als sauer wahrnehmen.\n> **Fest:** Der Saft dickt über Nacht deutlich nach — heute lieber eine Spur zu dünn lassen.",
+              "action": "Das Fleisch mit der Schaumkelle in eine Schüssel heben, die Lorbeerblätter entfernen.",
+              "cues": [
+                "bis er sämig ist",
+                "bis er einen Löffelrücken dick überzieht und eine mit dem Finger gezogene Spur stehen bleibt"
+              ],
+              "ingredients": [],
+              "meta": "*nach Schmoren · Herd*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "attention": "attended",
+              "timers": [
+                {
+                  "label": "Saft einstellen",
+                  "duration": {
+                    "typical": "PT25M"
+                  },
+                  "text": "ca. 25 Min."
+                }
+              ],
+              "after": [
+                "step:schmoren"
+              ]
+            },
+            {
+              "id": "ruhen",
+              "label": "8",
+              "heading": "**8. Ruhen (20 Min., passiv)**",
+              "title": "Ruhen",
+              "duration": {
+                "typical": "PT20M",
+                "source": "20 Min."
+              },
+              "attention": "passive",
+              "text": "Topf zugedeckt neben dem Herd 20 Min. ruhen lassen. In dieser Zeit entstehen Salat und Nudeln. *Das Fleisch nimmt Saft zurück; brühheiß schmeckt Gulasch außerdem stumpfer als gut heiß.*",
+              "action": "Topf zugedeckt neben dem Herd 20 Min. ruhen lassen.",
+              "why": "Das Fleisch nimmt Saft zurück; brühheiß schmeckt Gulasch außerdem stumpfer als gut heiß.",
+              "timers": [
+                {
+                  "label": "Ruhen",
+                  "duration": {
+                    "typical": "PT20M"
+                  },
+                  "text": "20 Min."
+                }
+              ],
+              "ingredients": [],
+              "meta": "*nur Testlauf · nach Saft einstellen*",
+              "only": [
+                "anlass=testlauf"
+              ],
+              "after": [
+                "step:saft-einstellen"
+              ]
+            },
+            {
+              "id": "kuehlen",
+              "label": "9",
+              "heading": "**9. Kühlen (20 Min. + über Nacht, passiv)**",
+              "title": "Kühlen",
+              "duration": {
+                "min": "PT8H",
+                "max": "PT14H",
+                "source": "über Nacht"
+              },
+              "attention": "passive",
+              "text": "Das Gulasch auf den Bräter und 2–3 flache Formen verteilen (höchstens 6–7 cm hoch), 20 Min. offen ausdampfen lassen, dann abgedeckt kalt stellen: bei Außentemperatur unter 7 °C auf Balkon oder Terrasse, sonst in den Kühlschrank. **Innerhalb von 2 Std. nach Kochende muss es kalt stehen.** *7–8 l im geschlossenen Topf brauchen viele Stunden, um durchzukühlen — flach verteilt geht es in einer.*\n> **Vorrat:** Was eingefroren werden soll (ca. ein Viertel der Menge), am nächsten Morgen kalt in Dosen abfüllen.",
+              "action": "Das Gulasch auf den Bräter und 2–3 flache Formen verteilen (höchstens 6–7 cm hoch), 20 Min. offen ausdampfen lassen, dann abgedeckt kalt stellen: bei Außentemperatur unter 7 °C auf Balkon oder Terrasse, sonst in den Kühlschrank.",
+              "limits": [
+                "Innerhalb von 2 Std. nach Kochende muss es kalt stehen."
+              ],
+              "timers": [
+                {
+                  "label": "Kühlen",
+                  "duration": {
+                    "typical": "PT20M"
+                  },
+                  "text": "20 Min."
+                },
+                {
+                  "label": "Kühlen",
+                  "duration": {
+                    "typical": "PT2H"
+                  },
+                  "text": "2 Std."
+                }
+              ],
+              "temps": [
+                {
+                  "kind": "ziel",
+                  "text": "7 °C",
+                  "value": 7
+                }
+              ],
+              "ingredients": [],
+              "meta": "*nur Fest · nach Saft einstellen*",
+              "only": [
+                "anlass=fest"
+              ],
+              "after": [
+                "step:saft-einstellen"
+              ]
+            },
+            {
+              "id": "erwaermen",
+              "label": "10",
+              "heading": "**10. Erwärmen (45–60 Min.)**",
+              "title": "Erwärmen",
+              "duration": {
+                "min": "PT45M",
+                "max": "PT1H",
+                "source": "45–60 Min."
+              },
+              "text": "Das kalte Gulasch mit 200 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst. Konsistenz mit Wasser schluckweise einstellen und noch einmal abschmecken: Salz, dann 1–2 TL Apfelessig. Danach auf kleinster Stufe zugedeckt warm halten. *Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das. Vorsichtig rühren, das Fleisch ist jetzt weich.*",
+              "action": "Das kalte Gulasch mit 200 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst.",
+              "limits": [
+                "Vorsichtig rühren, das Fleisch ist jetzt weich."
+              ],
+              "why": "Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das.",
+              "cues": [
+                "bis es überall blubbert und in der Mitte mindestens 75 °C misst"
+              ],
+              "temps": [
+                {
+                  "kind": "ziel",
+                  "text": "75 °C",
+                  "value": 75
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "200 ml Wasser",
+                    "value": 200.0,
+                    "unit": "ml"
+                  }
+                },
+                {
+                  "ref": "apfelessig",
+                  "amount": {
+                    "text": "1–2 TL Apfelessig",
+                    "value": 1.0,
+                    "unit": "TL",
+                    "max": 2.0
+                  }
+                }
+              ],
+              "meta": "*nur Fest · nach Kühlen · Herd · fertig bei ≥ 75 °C*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "endCondition": {
+                "type": "temperature",
+                "text": "bei ≥ 75 °C",
+                "value": 75
+              },
+              "only": [
+                "anlass=fest"
+              ],
+              "attention": "active",
+              "after": [
+                "step:kuehlen"
+              ]
+            }
+          ],
+          "heading": "**Gulasch (Vortag, hält gekühlt 3 Tage):**",
+          "phaseHint": "Vortag",
+          "produces": [
+            {
+              "id": "gulasch",
+              "name": "Gulasch"
+            }
+          ],
+          "intro": "Fest: Die Zwiebeln rösten in zwei Gefäßen parallel (14-L-Topf auf dem großen Mittelfeld,\nBräter auf der gekoppelten Bräterzone), geschmort wird im 14-L-Topf. Testlauf: alles im\n6-L-Topf auf dem großen Mittelfeld. Füllstand im 14-L-Topf nach dem Einlegen des\nFleischs ca. 8 l — Platz ist kein Thema."
+        },
+        {
+          "id": "rotkohl-ohne-zucker",
+          "name": "Rotkohl ohne Zucker",
+          "steps": [
+            {
+              "id": "rotkohl-marinieren",
+              "label": "11",
+              "heading": "**11. Rotkohl marinieren (25 Min. + über Nacht, passiv)**",
+              "title": "Rotkohl marinieren",
+              "duration": {
+                "min": "PT8H",
+                "max": "PT14H",
+                "source": "über Nacht"
+              },
+              "attention": "passive",
+              "text": "2 Rotkohl vierteln, Strunk herausschneiden und 2 kg davon mit der Schneidscheibe des Durchlaufschnitzlers fein hobeln. In der größten Schüssel mit 20 g Salz und 80 ml Apfelessig 3 Min. kräftig kneten, bis der Kohl weich wird und Saft zieht. Abgedeckt über Nacht kalt stellen. *Salz und Säure brechen die Zellstruktur auf — der Kohl schmort schneller, bleibt leuchtend rot und ist schon von innen gewürzt.*",
+              "action": "2 Rotkohl vierteln, Strunk herausschneiden und 2 kg davon mit der Schneidscheibe des Durchlaufschnitzlers fein hobeln.",
+              "why": "Salz und Säure brechen die Zellstruktur auf — der Kohl schmort schneller, bleibt leuchtend rot und ist schon von innen gewürzt.",
+              "cues": [
+                "bis der Kohl weich wird und Saft zieht"
+              ],
+              "timers": [
+                {
+                  "label": "Rotkohl marinieren",
+                  "duration": {
+                    "typical": "PT3M"
+                  },
+                  "text": "3 Min."
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "rotkohl",
+                  "amount": {
+                    "text": "2 Rotkohl",
+                    "value": 2.0,
+                    "unit": "Stück"
+                  }
+                },
+                {
+                  "ref": "salz",
+                  "amount": {
+                    "text": "20 g Salz",
+                    "value": 20.0,
+                    "unit": "g"
+                  }
+                },
+                {
+                  "ref": "apfelessig",
+                  "amount": {
+                    "text": "80 ml Apfelessig",
+                    "value": 80.0,
+                    "unit": "ml"
+                  }
+                }
+              ],
+              "meta": "*nur Fest · jederzeit*",
+              "only": [
+                "anlass=fest"
+              ],
+              "after": []
+            },
+            {
+              "id": "rotkohl-schmoren",
+              "label": "12",
+              "heading": "**12. Rotkohl schmoren (20 Min. + 70 Min. passiv)**",
+              "title": "Rotkohl schmoren",
+              "duration": {
+                "typical": "PT1H30M",
+                "source": "20 Min. + 70 Min."
+              },
+              "attention": "passive",
+              "text": "60 g Schweineschmalz im 6-L-Topf zerlassen und 300 g Zwiebeln (2 Stück, in feinen Streifen) darin bei mittlerer Hitze 10 Min. hellbraun rösten. 3 Äpfel (ca. 400 g, geschält und grob gerieben) 2 Min. mitdünsten. Den Rotkohl samt Marinade und 300 ml Wasser dazugeben. 2 Lorbeerblätter, 4 Nelken, 6 Wacholderbeeren (angedrückt), 4 Pimentkörner und 1 Zimtstange in ein Stück Passiertuch binden und in den Kohl drücken. Aufkochen, dann zugedeckt bei kleiner Hitze 60–70 Min. schmoren, alle 20 Min. umrühren, bis der Kohl weich ist, aber noch leichten Biss hat. Die letzten 10 Min. offen einkochen, bis kaum noch Flüssigkeit am Boden steht. Gewürzsäckchen entfernen, mit Salz und 1–2 EL Apfelessig abschmecken, abkühlen lassen und kalt stellen. *Die Süße kommt nur aus Apfel und Röstzwiebel; das genügt, weil das Gulasch selbst süßlich ist und der Rotkohl hier die Säure liefern soll.*\n> **Zu sauer?** 1 weiteren geriebenen Apfel 10 Min. mitschmoren. Kein Zucker, kein Saft.",
+              "action": "60 g Schweineschmalz im 6-L-Topf zerlassen und 300 g Zwiebeln (2 Stück, in feinen Streifen) darin bei mittlerer Hitze 10 Min. hellbraun rösten.",
+              "limits": [
+                "Zu sauer?"
+              ],
+              "cues": [
+                "bis der Kohl weich ist"
+              ],
+              "timers": [
+                {
+                  "label": "Rotkohl schmoren",
+                  "duration": {
+                    "typical": "PT10M"
+                  },
+                  "text": "10 Min."
+                },
+                {
+                  "label": "Rotkohl schmoren",
+                  "duration": {
+                    "typical": "PT2M"
+                  },
+                  "text": "2 Min."
+                },
+                {
+                  "label": "Rotkohl schmoren",
+                  "duration": {
+                    "min": "PT1H",
+                    "max": "PT1H10M"
+                  },
+                  "text": "60–70 Min."
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "schweineschmalz",
+                  "amount": {
+                    "text": "60 g Schweineschmalz",
+                    "value": 60.0,
+                    "unit": "g"
+                  }
+                },
+                {
+                  "ref": "zwiebeln",
+                  "amount": {
+                    "text": "300 g Zwiebeln",
+                    "value": 300.0,
+                    "unit": "g"
+                  }
+                },
+                {
+                  "ref": "aepfel",
+                  "amount": {
+                    "text": "3 Äpfel",
+                    "value": 3.0,
+                    "unit": "Stück"
+                  }
+                },
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "300 ml Wasser",
+                    "value": 300.0,
+                    "unit": "ml"
+                  }
+                },
+                {
+                  "ref": "lorbeerblaetter",
+                  "amount": {
+                    "text": "2 Lorbeerblätter",
+                    "value": 2.0,
+                    "unit": "Stück"
+                  }
+                },
+                {
+                  "ref": "nelken",
+                  "amount": {
+                    "text": "4 Nelken",
+                    "value": 4.0,
+                    "unit": "Stück"
+                  }
+                },
+                {
+                  "ref": "wacholderbeeren",
+                  "amount": {
+                    "text": "6 Wacholderbeeren",
+                    "value": 6.0,
+                    "unit": "Stück"
+                  }
+                },
+                {
+                  "ref": "pimentkoerner",
+                  "amount": {
+                    "text": "4 Pimentkörner",
+                    "value": 4.0,
+                    "unit": "Stück"
+                  }
+                },
+                {
+                  "ref": "zimtstange",
+                  "amount": {
+                    "text": "1 Zimtstange",
+                    "value": 1.0,
+                    "unit": "Stück"
+                  }
+                },
+                {
+                  "ref": "apfelessig",
+                  "amount": {
+                    "text": "1–2 EL Apfelessig",
+                    "value": 1.0,
+                    "unit": "EL",
+                    "max": 2.0
+                  }
+                }
+              ],
+              "meta": "*nur Fest · nach Rotkohl marinieren · Herd*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "only": [
+                "anlass=fest"
+              ],
+              "after": [
+                "step:rotkohl-marinieren"
+              ]
+            },
+            {
+              "id": "rotkohl-erwaermen",
+              "label": "13",
+              "heading": "**13. Rotkohl erwärmen (ca. 15 Min.)**",
+              "title": "Rotkohl erwärmen",
+              "duration": {
+                "typical": "PT15M",
+                "source": "ca. 15 Min.",
+                "estimated": true
+              },
+              "text": "Den Rotkohl mit 3 EL Wasser in einem mittleren Topf zugedeckt bei mittlerer Hitze erwärmen, bis er durchgehend dampft, dabei zweimal umrühren. Noch einmal mit Salz und Apfelessig abschmecken.",
+              "action": "Den Rotkohl mit 3 EL Wasser in einem mittleren Topf zugedeckt bei mittlerer Hitze erwärmen, bis er durchgehend dampft, dabei zweimal umrühren.",
+              "cues": [
+                "bis er durchgehend dampft"
+              ],
+              "ingredients": [
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "3 EL Wasser",
+                    "value": 3.0,
+                    "unit": "EL"
+                  }
+                }
+              ],
+              "meta": "*nur Fest · nach Rotkohl schmoren · Herd*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "only": [
+                "anlass=fest"
+              ],
+              "attention": "active",
+              "after": [
+                "step:rotkohl-schmoren"
+              ]
+            }
+          ],
+          "heading": "**Rotkohl ohne Zucker (2 Tage vorher marinieren, am Vortag schmoren, hält gekühlt 4 Tage):**",
+          "phaseHint": "Vortag",
+          "produces": [
+            {
+              "id": "rotkohl-ohne-zucker",
+              "name": "Rotkohl ohne Zucker"
+            }
+          ],
+          "consumes": [
+            "product:gulasch"
+          ]
+        },
+        {
+          "id": "spaetzle",
+          "name": "Spätzle",
+          "steps": [
+            {
+              "id": "spaetzleteig",
+              "label": "14",
+              "heading": "**14. Spätzleteig (10 Min. + 20 Min. passiv)**",
+              "title": "Spätzleteig",
+              "duration": {
+                "typical": "PT30M",
+                "source": "10 Min. + 20 Min."
+              },
+              "attention": "passive",
+              "text": "1 kg Mehl, 10 Eier, 20 g Salz und 300 ml Wasser in der Schüssel der Küchenmaschine mit dem Knethaken 1 Min. auf Stufe 1 mischen, dann 4–5 Min. auf Stufe 3 schlagen, bis der Teig glatt ist, zäh vom Haken reißt und **Blasen wirft**. 20 Min. abgedeckt quellen lassen. *Das Schlagen baut Kleber auf — er macht die Spätzle bissfest statt mehlig.*\n> **Konsistenz:** Der Teig soll langsam und in einem zähen Band vom Löffel fließen. Zu fest (bleibt am Löffel stehen): esslöffelweise bis zu 50 ml Wasser einschlagen. Zu dünn (läuft wie Pfannkuchenteig): 1–2 EL Mehl.",
+              "action": "1 kg Mehl, 10 Eier, 20 g Salz und 300 ml Wasser in der Schüssel der Küchenmaschine mit dem Knethaken 1 Min. auf Stufe 1 mischen, dann 4–5 Min. auf Stufe 3 schlagen, bis der Teig glatt ist, zäh vom Haken reißt und **Blasen wirft**.",
+              "limits": [
+                "Blasen wirft"
+              ],
+              "cues": [
+                "bis der Teig glatt ist"
+              ],
+              "timers": [
+                {
+                  "label": "Spätzleteig",
+                  "duration": {
+                    "min": "PT4M",
+                    "max": "PT5M"
+                  },
+                  "text": "4–5 Min."
+                },
+                {
+                  "label": "Spätzleteig",
+                  "duration": {
+                    "typical": "PT20M"
+                  },
+                  "text": "20 Min."
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "mehl",
+                  "amount": {
+                    "text": "1 kg Mehl",
+                    "value": 1.0,
+                    "unit": "kg"
+                  }
+                },
+                {
+                  "ref": "m",
+                  "amount": {
+                    "text": "10 Eier",
+                    "value": 10.0,
+                    "unit": "Stück"
+                  }
+                },
+                {
+                  "ref": "salz",
+                  "amount": {
+                    "text": "20 g Salz",
+                    "value": 20.0,
+                    "unit": "g"
+                  }
+                },
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "300 ml Wasser",
+                    "value": 300.0,
+                    "unit": "ml"
+                  }
+                }
+              ],
+              "meta": "*nur Fest · jederzeit*",
+              "only": [
+                "anlass=fest"
+              ],
+              "after": []
+            },
+            {
+              "id": "spaetzle-hobeln",
+              "label": "15",
+              "heading": "**15. Spätzle hobeln (ca. 35 Min.)**",
+              "title": "Spätzle hobeln",
+              "duration": {
+                "typical": "PT35M",
+                "source": "ca. 35 Min.",
+                "estimated": true
+              },
+              "text": "Im 6-L-Topf 4 l Wasser mit 2 EL Salz zum Kochen bringen. Den Teig in 6 Portionen durch die Spätzlereibe ins sprudelnde Wasser hobeln, einmal aufwallen lassen und 1 Min. nach dem Aufsteigen mit der Schaumkelle in eine große Schüssel mit kaltem Wasser heben. Wenn alle Chargen fertig sind, abgießen, gut abtropfen lassen, mit 1 EL Rapsöl mischen und abgedeckt kalt stellen. *Kleine Chargen halten das Wasser am Kochen; in überfülltem Wasser kleben die Spätzle zu Klumpen.*\n> **Reibe:** Zwischen den Chargen kurz in kaltes Wasser tauchen — am heißen Dampf stockt der Teig in den Löchern.\n> **Probe:** Die erste Charge probieren und das Kochwasser nachsalzen, wenn die Spätzle fad sind.",
+              "action": "Im 6-L-Topf 4 l Wasser mit 2 EL Salz zum Kochen bringen.",
+              "rescue": "Wenn alle Chargen fertig sind, abgießen, gut abtropfen lassen, mit 1 EL Rapsöl mischen und abgedeckt kalt stellen.",
+              "ingredients": [
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "4 l Wasser",
+                    "value": 4.0,
+                    "unit": "l"
+                  }
+                },
+                {
+                  "ref": "salz",
+                  "amount": {
+                    "text": "2 EL Salz",
+                    "value": 2.0,
+                    "unit": "EL"
+                  }
+                },
+                {
+                  "ref": "rapsoel",
+                  "amount": {
+                    "text": "1 EL Rapsöl",
+                    "value": 1.0,
+                    "unit": "EL"
+                  }
+                }
+              ],
+              "meta": "*nur Fest · nach Spätzleteig · Herd*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "only": [
+                "anlass=fest"
+              ],
+              "attention": "attended",
+              "timers": [
+                {
+                  "label": "Spätzle hobeln",
+                  "duration": {
+                    "typical": "PT35M"
+                  },
+                  "text": "ca. 35 Min."
+                }
+              ],
+              "after": [
+                "step:spaetzleteig"
+              ]
+            },
+            {
+              "id": "spaetzle-schwenken",
+              "label": "16",
+              "heading": "**16. Spätzle schwenken (ca. 10 Min.)**",
+              "title": "Spätzle schwenken",
+              "duration": {
+                "typical": "PT10M",
+                "source": "ca. 10 Min.",
+                "estimated": true
+              },
+              "text": "80 g Butter im Bräter auf der Bräterzone aufschäumen lassen, die Spätzle dazugeben und bei mittelhoher Hitze 6–8 Min. schwenken, bis sie durch und durch heiß sind und stellenweise leicht Farbe nehmen. Mit ½ TL Salz und 2 Prisen Muskatnuss würzen.",
+              "action": "80 g Butter im Bräter auf der Bräterzone aufschäumen lassen, die Spätzle dazugeben und bei mittelhoher Hitze 6–8 Min. schwenken, bis sie durch und durch heiß sind und stellenweise leicht Farbe nehmen.",
+              "cues": [
+                "bis sie durch und durch heiß sind und stellenweise leicht Farbe nehmen"
+              ],
+              "timers": [
+                {
+                  "label": "Spätzle schwenken",
+                  "duration": {
+                    "min": "PT6M",
+                    "max": "PT8M"
+                  },
+                  "text": "6–8 Min."
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "butter",
+                  "amount": {
+                    "text": "80 g Butter",
+                    "value": 80.0,
+                    "unit": "g"
+                  }
+                },
+                {
+                  "ref": "salz",
+                  "amount": {
+                    "text": "½ TL Salz",
+                    "value": 0.5,
+                    "unit": "TL"
+                  }
+                },
+                {
+                  "ref": "muskatnuss",
+                  "amount": {
+                    "text": "2 Prisen Muskatnuss",
+                    "value": 2.0,
+                    "unit": "Prise"
+                  }
+                }
+              ],
+              "meta": "*nur Fest · nach Spätzle hobeln, Kühlen · Herd · ≤ 15 Min. vor dem Anrichten*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "only": [
+                "anlass=fest"
+              ],
+              "attention": "active",
+              "after": [
+                "step:spaetzle-hobeln",
+                "step:kuehlen"
+              ],
+              "start": {
+                "ref": "step:anrichten:start",
+                "offset": {
+                  "min": "-PT15M",
+                  "max": "PT0M",
+                  "source": "≤ 15 Min. vor dem Anrichten"
+                }
+              }
+            }
+          ],
+          "heading": "**Spätzle (am Festtag vormittags, bis zum Schwenken abgedeckt im Kühlschrank):**",
+          "produces": [
+            {
+              "id": "spaetzle",
+              "name": "Spätzle",
+              "storage": {
+                "place": "fridge"
+              }
+            }
+          ]
+        },
+        {
+          "id": "beilagen-kurz-vor-dem-essen",
+          "name": "Beilagen kurz vor dem Essen",
+          "steps": [
+            {
+              "id": "salat-waschen",
+              "label": "17",
+              "heading": "**17. Salat waschen (ca. 15 Min.)**",
+              "title": "Salat waschen",
+              "duration": {
+                "typical": "PT15M",
+                "source": "ca. 15 Min.",
+                "estimated": true
+              },
+              "text": "300 g Feldsalat (Testlauf: 150 g) putzen und in stehendem kaltem Wasser dreimal gründlich waschen, 2 Kopfsalat (Testlauf: 1 Kopfsalat) zerpflücken und ebenso waschen. Beides trocken schleudern und in einer großen Schüssel kalt stellen. *Feldsalat hat Sand in den Wurzelansätzen, und Rohkost muss in der Schwangerschaft ohnehin sehr gründlich gewaschen sein.*",
+              "action": "300 g Feldsalat (Testlauf: 150 g) putzen und in stehendem kaltem Wasser dreimal gründlich waschen, 2 Kopfsalat (Testlauf: 1 Kopfsalat) zerpflücken und ebenso waschen.",
+              "why": "Feldsalat hat Sand in den Wurzelansätzen, und Rohkost muss in der Schwangerschaft ohnehin sehr gründlich gewaschen sein.",
+              "ingredients": [
+                {
+                  "ref": "feldsalat",
+                  "amount": {
+                    "text": "300 g Feldsalat",
+                    "value": 300.0,
+                    "unit": "g"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "feldsalat",
+                        "amount": {
+                          "text": "150 g",
+                          "value": 150.0,
+                          "unit": "g"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "kopfsalat",
+                  "amount": {
+                    "text": "2 Kopfsalat",
+                    "value": 2.0,
+                    "unit": "Stück"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "kopfsalat",
+                        "amount": {
+                          "text": "1 Kopfsalat",
+                          "value": 1.0,
+                          "unit": "Stück"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "alts": [
+                {
+                  "text": "(Testlauf: 150 g)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "150 g",
+                      "qty": true
+                    }
+                  ],
+                  "base": "300 g Feldsalat",
+                  "baseQty": "300 g"
+                },
+                {
+                  "text": "(Testlauf: 1 Kopfsalat)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "1 Kopfsalat"
+                    }
+                  ],
+                  "base": "2 Kopfsalat",
+                  "baseQty": "2"
+                }
+              ],
+              "meta": "*jederzeit*",
+              "attention": "active",
+              "after": []
+            },
+            {
+              "id": "salatmarinade",
+              "label": "18",
+              "heading": "**18. Salatmarinade (5 Min.)**",
+              "title": "Salatmarinade",
+              "duration": {
+                "typical": "PT5M",
+                "source": "5 Min."
+              },
+              "text": "4 EL Apfelessig (Testlauf: 2 EL) mit 4 EL Wasser, 2 TL Senf (Testlauf: 1 TL), 1 TL Salz (Testlauf: ½ TL) und reichlich Pfeffer verrühren, bis das Salz gelöst ist, dann 6 EL Rapsöl (Testlauf: 3 EL) unterschlagen. *Wiener Salatmarinade ist dünn und deutlich sauer; mit Wasser gestreckt trägt sie die Säure, ohne zu beißen — sie ist der frische Gegenpol zum Saft.*",
+              "action": "4 EL Apfelessig (Testlauf: 2 EL) mit 4 EL Wasser, 2 TL Senf (Testlauf: 1 TL), 1 TL Salz (Testlauf: ½ TL) und reichlich Pfeffer verrühren, bis das Salz gelöst ist, dann 6 EL Rapsöl (Testlauf: 3 EL) unterschlagen.",
+              "why": "Wiener Salatmarinade ist dünn und deutlich sauer; mit Wasser gestreckt trägt sie die Säure, ohne zu beißen — sie ist der frische Gegenpol zum Saft.",
+              "cues": [
+                "bis das Salz gelöst ist"
+              ],
+              "ingredients": [
+                {
+                  "ref": "apfelessig",
+                  "amount": {
+                    "text": "4 EL Apfelessig",
+                    "value": 4.0,
+                    "unit": "EL"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "apfelessig",
+                        "amount": {
+                          "text": "2 EL",
+                          "value": 2.0,
+                          "unit": "EL"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "4 EL Wasser",
+                    "value": 4.0,
+                    "unit": "EL"
+                  }
+                },
+                {
+                  "ref": "senf",
+                  "amount": {
+                    "text": "2 TL Senf",
+                    "value": 2.0,
+                    "unit": "TL"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "senf",
+                        "amount": {
+                          "text": "1 TL",
+                          "value": 1.0,
+                          "unit": "TL"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "salz",
+                  "amount": {
+                    "text": "1 TL Salz",
+                    "value": 1.0,
+                    "unit": "TL"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "salz",
+                        "amount": {
+                          "text": "½ TL",
+                          "value": 0.5,
+                          "unit": "TL"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "rapsoel",
+                  "amount": {
+                    "text": "6 EL Rapsöl",
+                    "value": 6.0,
+                    "unit": "EL"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "rapsoel",
+                        "amount": {
+                          "text": "3 EL",
+                          "value": 3.0,
+                          "unit": "EL"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "ref": "pfeffer",
+                  "amount": {
+                    "text": "reichlich Pfeffer"
+                  }
+                }
+              ],
+              "alts": [
+                {
+                  "text": "(Testlauf: 2 EL)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "2 EL",
+                      "qty": true
+                    }
+                  ],
+                  "base": "4 EL Apfelessig",
+                  "baseQty": "4 EL"
+                },
+                {
+                  "text": "(Testlauf: 1 TL)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "1 TL",
+                      "qty": true
+                    }
+                  ],
+                  "base": "2 TL Senf",
+                  "baseQty": "2 TL"
+                },
+                {
+                  "text": "(Testlauf: ½ TL)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "½ TL",
+                      "qty": true
+                    }
+                  ],
+                  "base": "1 TL Salz",
+                  "baseQty": "1 TL"
+                },
+                {
+                  "text": "(Testlauf: 3 EL)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "3 EL",
+                      "qty": true
+                    }
+                  ],
+                  "base": "6 EL Rapsöl",
+                  "baseQty": "6 EL"
+                }
+              ],
+              "meta": "*jederzeit*",
+              "attention": "active",
+              "after": []
+            },
+            {
+              "id": "vollkornnudeln-kochen",
+              "label": "19",
+              "heading": "**19. Vollkornnudeln kochen (ca. 12 Min.)**",
+              "title": "Vollkornnudeln kochen",
+              "duration": {
+                "typical": "PT12M",
+                "source": "ca. 12 Min.",
+                "estimated": true
+              },
+              "text": "60 g Vollkornnudeln (Testlauf: 300 g) in reichlich kochendem Salzwasser nach Packungsangabe **al dente** garen und abgießen. *Bissfest gegarte Vollkornnudeln lassen den Blutzucker langsamer steigen als weich gekochte.*",
+              "action": "60 g Vollkornnudeln (Testlauf: 300 g) in reichlich kochendem Salzwasser nach Packungsangabe **al dente** garen und abgießen.",
+              "limits": [
+                "al dente"
+              ],
+              "why": "Bissfest gegarte Vollkornnudeln lassen den Blutzucker langsamer steigen als weich gekochte.",
+              "ingredients": [
+                {
+                  "ref": "vollkornnudeln",
+                  "amount": {
+                    "text": "60 g Vollkornnudeln",
+                    "value": 60.0,
+                    "unit": "g"
+                  },
+                  "byVariant": {
+                    "anlass=testlauf": [
+                      {
+                        "ref": "vollkornnudeln",
+                        "amount": {
+                          "text": "300 g",
+                          "value": 300.0,
+                          "unit": "g"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "alts": [
+                {
+                  "text": "(Testlauf: 300 g)",
+                  "options": [
+                    {
+                      "when": "anlass=testlauf",
+                      "text": "300 g",
+                      "qty": true
+                    }
+                  ],
+                  "base": "60 g Vollkornnudeln",
+                  "baseQty": "60 g"
+                }
+              ],
+              "meta": "*jederzeit · Herd · ≤ 15 Min. vor dem Anrichten*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "attention": "attended",
+              "timers": [
+                {
+                  "label": "Vollkornnudeln kochen",
+                  "duration": {
+                    "typical": "PT12M"
+                  },
+                  "text": "ca. 12 Min."
+                }
+              ],
+              "after": [],
+              "start": {
+                "ref": "step:anrichten:start",
+                "offset": {
+                  "min": "-PT15M",
+                  "max": "PT0M",
+                  "source": "≤ 15 Min. vor dem Anrichten"
+                }
+              }
+            },
+            {
+              "id": "anrichten",
+              "label": "20",
+              "heading": "**20. Anrichten (ca. 10 Min.)**",
+              "title": "Anrichten",
+              "duration": {
+                "typical": "PT10M",
+                "source": "ca. 10 Min.",
+                "estimated": true
+              },
+              "text": "Den Salat erst jetzt mit der Salatmarinade mischen und als Schüssel auf den Tisch stellen. Pro Teller 4–5 Würfel Fleisch mit reichlich Saft; Fest: Spätzle und Rotkohl daneben, für den GDM-Teller die Vollkornnudeln statt Spätzle. Etwas Fett-Spiegel aus dem Topf über jeden Teller ziehen. Optional 1 Prise Chiliflocken pro Erwachsenem am Tisch.",
+              "action": "Den Salat erst jetzt mit der Salatmarinade mischen und als Schüssel auf den Tisch stellen.",
+              "ingredients": [
+                {
+                  "ref": "chiliflocken",
+                  "amount": {
+                    "text": "1 Prise Chiliflocken",
+                    "value": 1.0,
+                    "unit": "Prise"
+                  }
+                }
+              ],
+              "meta": "*nach Erwärmen, Ruhen, Spätzle schwenken, Rotkohl erwärmen, Vollkornnudeln kochen, Salat waschen, Salatmarinade*",
+              "attention": "active",
+              "after": [
+                "step:erwaermen",
+                "step:ruhen",
+                "step:spaetzle-schwenken",
+                "step:rotkohl-erwaermen",
+                "step:vollkornnudeln-kochen",
+                "step:salat-waschen",
+                "step:salatmarinade"
+              ]
+            }
+          ],
+          "heading": "**Beilagen kurz vor dem Essen (in der letzten halben Stunde):**",
+          "produces": [
+            {
+              "id": "beilagen-kurz-vor-dem-essen",
+              "name": "Beilagen kurz vor dem Essen"
+            }
+          ],
+          "consumes": [
+            "product:spaetzle"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "markdown",
+      "title": "Kinder-Anpassung",
+      "level": 2,
+      "markdown": "- **Mild von Haus aus:** Im Topf ist nur edelsüßes Paprikapulver. Schärfe gibt es\n  ausschließlich am Tisch (Chiliflocken oder scharfes Paprikapulver für Erwachsene).\n- **Fleisch** in kleine Stücke teilen — es zerfällt mit der Gabel. Sichtbare, noch\n  nicht ganz geschmolzene Sehnenstücke für das Kind herausnehmen.\n- **Spätzle mit Saft** ist der Kinderteller; der Saft ist süßlich-zwiebelig und kommt\n  bei Kindern meist gut an. Für den Testlauf: Vollkornnudeln mit Saft.\n- **Rotkohl und Salat** sind deutlich sauer. Für das Kind eine kleine Portion Salat\n  vor dem Anmachen abnehmen und nur mit etwas Öl und Salz mischen.",
+      "tags": [
+        "kind"
+      ]
+    },
+    {
+      "type": "markdown",
+      "title": "Schwangerschaft & GDM",
+      "level": 2,
+      "markdown": "Nach [Leitfaden](/schwangerschaft/leitfaden.md) direkt geeignet:\n\n- **Kein Alkohol im ganzen Menü.** Wiener Saftgulasch braucht traditionell keinen Wein;\n  der Rotkohl schmort mit Wasser und Essig statt Rotwein.\n- **Alles durchgegart:** Rind über 3 Std. geschmort, Eier in den Spätzle gekocht.\n- **Vorkochen:** Die zwei kritischen Stellen sind das Abkühlen und das Erwärmen — flach\n  verteilt innerhalb von 2 Std. kalt stellen (Schritt „Kühlen“) und am Festtag\n  durchgehend auf ≥ 75 °C bringen (Schritt „Erwärmen“), nicht nur lauwarm ziehen lassen.\n- **Salat:** selbst gewaschen, kein Tütensalat, erst beim Anrichten angemacht.\n- **Kohlenhydrate im Gulasch:** Der Saft ist ohne Mehl gebunden. Zwiebeln, Paprikapulver\n  und Tomatenmark bringen grob 15–20 g KH pro Portion mit — langsam, weil in Fett und\n  Protein verpackt, aber sie zählen.\n- **GDM-Teller:** 60 g Vollkornnudeln trocken (ca. 35–40 g KH), dazu Gulasch mit eher\n  viel Fleisch und etwas weniger Saft, eine große Portion Salat und Rotkohl. Zusammen\n  liegt der Teller bei grob 60–70 g KH; wem das zu viel ist, nimmt 40–50 g Nudeln. Der\n  Testlauf ist die Gelegenheit, genau diesen Teller zu messen.\n- **Rotkohl:** ohne Zucker, Saft oder Gelee. 400 g Apfel auf 2 kg Kohl sind pro Portion\n  ca. 4–5 g Fruchtzucker, dazu ca. 6–8 g KH aus dem Kohl selbst.\n- **Salz:** Das Gulasch ist kräftig gesalzen (ca. 1 % vom Fleisch) — im Rahmen eines\n  Festessens unkritisch.\n- Ein Spaziergang nach dem Essen passt zu Weihnachten und senkt die Spitze.",
+      "tags": [
+        "schwangerschaft"
+      ]
+    },
+    {
+      "type": "schedule",
+      "title": "Zeitplan Fest",
+      "schedule": {
+        "id": "zeitplan-fest",
+        "label": "Zeitplan Fest",
+        "phases": [
+          {
+            "id": "3-tage-vorher",
+            "label": "3 Tage vorher",
+            "day": -3
+          },
+          {
+            "id": "t-2",
+            "label": "T-2",
+            "day": -2
+          },
+          {
+            "id": "vortag",
+            "label": "Vortag",
+            "day": -1
+          },
+          {
+            "id": "uhr-11-00",
+            "label": "11:00 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "-PT7H",
+            "clock": "11:00"
+          },
+          {
+            "id": "uhr-16-45",
+            "label": "16:45 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "-PT1H15M",
+            "clock": "16:45"
+          },
+          {
+            "id": "uhr-17-00",
+            "label": "17:00 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "-PT1H",
+            "clock": "17:00"
+          },
+          {
+            "id": "uhr-17-25",
+            "label": "17:25 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "-PT35M",
+            "clock": "17:25"
+          },
+          {
+            "id": "uhr-17-35",
+            "label": "17:35 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "-PT25M",
+            "clock": "17:35"
+          },
+          {
+            "id": "uhr-17-50",
+            "label": "17:50 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "-PT10M",
+            "clock": "17:50"
+          },
+          {
+            "id": "uhr-18-00",
+            "label": "18:00 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "PT0M",
+            "clock": "18:00"
+          }
+        ],
+        "entries": [
+          {
+            "phase": "3-tage-vorher",
+            "text": "Einkauf — Rinderwade bei Selgros, Rest im REWE Center (Paprikapulver schon eine Woche vorher online bestellen)"
+          },
+          {
+            "phase": "t-2",
+            "text": "Rotkohl marinieren",
+            "steps": [
+              "rotkohl-marinieren"
+            ]
+          },
+          {
+            "phase": "vortag",
+            "text": "Rotkohl schmoren (vormittags, läuft nebenher)",
+            "steps": [
+              "rotkohl-schmoren"
+            ]
+          },
+          {
+            "phase": "vortag",
+            "text": "Fleisch schneiden",
+            "steps": [
+              "fleisch-schneiden"
+            ]
+          },
+          {
+            "phase": "vortag",
+            "text": "Zwiebeln schneiden",
+            "steps": [
+              "zwiebeln-schneiden"
+            ]
+          },
+          {
+            "phase": "vortag",
+            "text": "Zwiebeln rösten",
+            "steps": [
+              "zwiebeln-roesten"
+            ]
+          },
+          {
+            "phase": "vortag",
+            "text": "Gulaschwürze",
+            "steps": [
+              "gulaschwuerze"
+            ]
+          },
+          {
+            "phase": "vortag",
+            "text": "Paprizieren",
+            "steps": [
+              "paprizieren"
+            ]
+          },
+          {
+            "phase": "vortag",
+            "text": "Schmoren",
+            "steps": [
+              "schmoren"
+            ]
+          },
+          {
+            "phase": "vortag",
+            "text": "Saft einstellen",
+            "steps": [
+              "saft-einstellen"
+            ]
+          },
+          {
+            "phase": "vortag",
+            "text": "Kühlen",
+            "steps": [
+              "kuehlen"
+            ]
+          },
+          {
+            "phase": "uhr-11-00",
+            "text": "Spätzleteig",
+            "steps": [
+              "spaetzleteig"
+            ]
+          },
+          {
+            "phase": "uhr-11-00",
+            "text": "Spätzle hobeln",
+            "steps": [
+              "spaetzle-hobeln"
+            ]
+          },
+          {
+            "phase": "uhr-16-45",
+            "text": "Erwärmen",
+            "steps": [
+              "erwaermen"
+            ]
+          },
+          {
+            "phase": "uhr-17-00",
+            "text": "Salat waschen",
+            "steps": [
+              "salat-waschen"
+            ]
+          },
+          {
+            "phase": "uhr-17-00",
+            "text": "Salatmarinade",
+            "steps": [
+              "salatmarinade"
+            ]
+          },
+          {
+            "phase": "uhr-17-25",
+            "text": "Rotkohl erwärmen",
+            "steps": [
+              "rotkohl-erwaermen"
+            ]
+          },
+          {
+            "phase": "uhr-17-35",
+            "text": "Vollkornnudeln kochen",
+            "steps": [
+              "vollkornnudeln-kochen"
+            ]
+          },
+          {
+            "phase": "uhr-17-35",
+            "text": "Spätzle schwenken",
+            "steps": [
+              "spaetzle-schwenken"
+            ]
+          },
+          {
+            "phase": "uhr-17-50",
+            "text": "Anrichten",
+            "steps": [
+              "anrichten"
+            ]
+          },
+          {
+            "phase": "uhr-18-00",
+            "text": "Essen"
+          }
+        ],
+        "only": [
+          "anlass=fest"
+        ],
+        "anchorOverride": {
+          "time": "18:00"
+        }
+      }
+    },
+    {
+      "type": "schedule",
+      "title": "Zeitplan Testlauf",
+      "schedule": {
+        "id": "zeitplan-testlauf",
+        "label": "Zeitplan Testlauf",
+        "phases": [
+          {
+            "id": "uhr-13-15",
+            "label": "13:15 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "-PT5H15M",
+            "clock": "13:15"
+          },
+          {
+            "id": "uhr-13-45",
+            "label": "13:45 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "-PT4H45M",
+            "clock": "13:45"
+          },
+          {
+            "id": "uhr-14-35",
+            "label": "14:35 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "-PT3H55M",
+            "clock": "14:35"
+          },
+          {
+            "id": "uhr-17-45",
+            "label": "17:45 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "-PT45M",
+            "clock": "17:45"
+          },
+          {
+            "id": "uhr-18-05",
+            "label": "18:05 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "-PT25M",
+            "clock": "18:05"
+          },
+          {
+            "id": "uhr-18-25",
+            "label": "18:25 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "-PT5M",
+            "clock": "18:25"
+          },
+          {
+            "id": "uhr-18-30",
+            "label": "18:30 Uhr",
+            "day": 0,
+            "part": "service",
+            "at": "PT0M",
+            "clock": "18:30"
+          }
+        ],
+        "entries": [
+          {
+            "phase": "uhr-13-15",
+            "text": "Fleisch schneiden",
+            "steps": [
+              "fleisch-schneiden"
+            ]
+          },
+          {
+            "phase": "uhr-13-15",
+            "text": "Zwiebeln schneiden",
+            "steps": [
+              "zwiebeln-schneiden"
+            ]
+          },
+          {
+            "phase": "uhr-13-45",
+            "text": "Zwiebeln rösten",
+            "steps": [
+              "zwiebeln-roesten"
+            ]
+          },
+          {
+            "phase": "uhr-13-45",
+            "text": "Gulaschwürze",
+            "steps": [
+              "gulaschwuerze"
+            ]
+          },
+          {
+            "phase": "uhr-14-35",
+            "text": "Paprizieren",
+            "steps": [
+              "paprizieren"
+            ]
+          },
+          {
+            "phase": "uhr-14-35",
+            "text": "Schmoren",
+            "steps": [
+              "schmoren"
+            ]
+          },
+          {
+            "phase": "uhr-17-45",
+            "text": "Saft einstellen",
+            "steps": [
+              "saft-einstellen"
+            ]
+          },
+          {
+            "phase": "uhr-18-05",
+            "text": "Ruhen",
+            "steps": [
+              "ruhen"
+            ]
+          },
+          {
+            "phase": "uhr-18-05",
+            "text": "Salat waschen",
+            "steps": [
+              "salat-waschen"
+            ]
+          },
+          {
+            "phase": "uhr-18-05",
+            "text": "Salatmarinade",
+            "steps": [
+              "salatmarinade"
+            ]
+          },
+          {
+            "phase": "uhr-18-05",
+            "text": "Vollkornnudeln kochen",
+            "steps": [
+              "vollkornnudeln-kochen"
+            ]
+          },
+          {
+            "phase": "uhr-18-25",
+            "text": "Anrichten",
+            "steps": [
+              "anrichten"
+            ]
+          },
+          {
+            "phase": "uhr-18-30",
+            "text": "Essen"
+          }
+        ],
+        "only": [
+          "anlass=testlauf"
+        ],
+        "anchorOverride": {
+          "time": "18:30"
+        }
+      }
+    },
+    {
+      "type": "markdown",
+      "title": "Notizen",
+      "level": 2,
+      "markdown": "- **Worauf der Testlauf achten soll:** (1) Zielfarbe und Dauer der Zwiebeln, (2) ob\n  100 g Schmalz auf 1,2 kg Zwiebeln zu fett oder richtig sind, (3) Garzeit der Wade\n  bis „Löffel teilt“, (4) wie viele Wasser-Schübe es braucht, (5) Salz- und Essigmenge\n  beim Abschmecken, (6) Blutzucker nach dem GDM-Teller. Eine Portion vom Testlauf über\n  Nacht kalt stellen und am nächsten Tag probieren — das ist der Zustand, in dem es an\n  Weihnachten auf den Tisch kommt.\n- **Vortag im Detail (Fest):** ca. 5,5 Std. vom ersten Schnitt bis zum Kühlen, davon\n  gut 3 Std. ohne Arbeit — 10:00 Rotkohl aufsetzen · 10:30 Fleisch und Zwiebeln\n  schneiden · 11:30 Zwiebeln rösten · 12:45 Paprizieren, Fleisch einlegen · 16:00 Saft\n  einstellen · 16:30 verteilen und kühlen.\n- **Was nicht linear skaliert:** Die Zwiebeln brauchen bei dreifacher Menge nicht\n  dreimal so lang, weil sie auf zwei Gefäße verteilt sind (60–75 statt 40–50 Min.).\n  Die Schmorzeit hängt an der Würfelgröße, nicht an der Menge. Im großen Topf verdampft\n  relativ weniger — beim Fest eher weniger Wasser nachgießen als beim Testlauf\n  hochgerechnet.\n- **Vorrat:** Gulasch friert sehr gut ein (Fleisch im Saft, portionsweise, 3 Monate).\n  Langsam im Kühlschrank auftauen, mit einem Schluck Wasser erwärmen. Spätzle lassen\n  sich ebenfalls einfrieren, Rotkohl ohnehin.\n- **Schnellkochtopf:** bewusst nicht. Er fasst die Menge nicht, und unter Druck\n  reduziert nichts — der Saft bliebe dünn und müsste danach lange einkochen.\n- **Klassische Wiener Beilagen** wären Semmel, Salzerdäpfel oder Nockerl; Spätzle sind\n  die schwäbische Schwester der Nockerl und passen genauso. Rotkohl ist zu Gulasch\n  eine deutsche, keine Wiener Gewohnheit — hier als weihnachtliche Säure-Beilage.\n- **Am Tisch für Erwachsene:** Ein paar Tropfen steirisches Kürbiskernöl über den\n  Feldsalat sind eine schöne Ergänzung, falls vorhanden.",
+      "tags": [
+        "notizen"
+      ]
+    },
+    {
+      "type": "markdown",
+      "title": "Quellen & Entscheidungen",
+      "level": 2,
+      "markdown": "- **Grundrezept und Verhältnisse:** [wien.info — Wiener Saftgulasch](https://www.wien.info/de/essen-trinken/wiener-kueche/rezepte/fleisch-fisch/wiener-saftgulasch-365710)\n  (nach Wagner/Winkler, „Das Neue Sacher-Kochbuch“): 1,5 kg Wadschinken, 1,25 kg\n  Zwiebeln, 150 g Schmalz, 4 EL Paprikapulver, 2 EL Tomatenmark, Knoblauch,\n  Zitronenschale, Apfelessig, Majoran, Kümmel, 2 l Wasser; Faustregel dort: Zwiebeln\n  mindestens drei Viertel des Fleischgewichts. Unsere Mengen sind dieses Rezept mal\n  drei (Fest) bzw. mal eins (Testlauf), mit 80 % Zwiebeln.\n- **Fleisch roh einlegen:** Das Sacher-Rezept gibt die Fleischwürfel ohne Anbraten in\n  den abgelöschten Zwiebelansatz und lässt sie ca. 2½ Std. weich dünsten. Wir planen\n  3–3,5 Std., weil die Würfel etwas größer sind, und prüfen nach Gefühl statt nach Uhr.\n- **Paprizieren und sofort ablöschen:** Sacher/wien.info („rasch mit Essig und Wasser\n  ablöschen“); ebenso das Küchengötter-Rezept [Saftgulasch vom Basic Bacsi](https://www.kuechengoetter.de/rezepte/download/Saftgulasch-vom-Basic-Bacsi-9902.pdf).\n  Das Vom-Feld-Ziehen ist unsere Absicherung für Induktion.\n- **Abweichungen vom Sacher-Rezept, bewusst:** (1) **Kein Mehl** — dort wird am Ende mit\n  2 EL Mehl gebunden; wir binden über Reduktion und kurzes Anmixen (eigene\n  Entscheidung, nicht aus der Quelle), das spart Stärke für den GDM-Teller und\n  schmeckt klarer. (2) **Keine Prise Zucker** — die Zwiebeln sind süß genug.\n  (3) **Weniger Wasser** (ca. 1 l statt 2 l pro 1,5 kg Fleisch), weil nichts mit Mehl\n  gebunden wird. (4) **Schmalz** etwas reduziert (100 statt 150 g pro 1,5 kg) und der\n  Fettspiegel zur Hälfte abgenommen. (5) **Wacholder** weggelassen, weil er beim\n  Anmixen zerkleinert würde und dann dominiert. (6) Fleisch vorab gesalzen statt Salz\n  in den Ansatz.\n- **Am zweiten Tag am besten:** steht so bei wien.info („hält sich kühl gelagert\n  einige Tage“) — Grundlage für das Kochen am Vortag.\n- **Gewürze sind in Wien umstritten:** Manche Wirtshäuser lassen Knoblauch, Kümmel und\n  Majoran ganz weg. Wir folgen der Sacher-Linie mit allen dreien, fein gehackt.\n- **Spätzle:** Übliches Verhältnis 500 g Mehl, 5 Eier, 150–200 ml Wasser, Teig\n  schlagen, bis er Blasen wirft, dann quellen lassen ([Lecker — Käsespätzle](https://www.lecker.de/kaesespaetzle-70000.html):\n  175 ml Wasser, 30 Min. quellen; [Schmeck den Süden — Spätzle](https://www.schmeck-den-sueden.de/rezept/spatzle/?pdf=1)).\n  Wir starten mit 300 ml auf 1 kg und stellen nach Konsistenz ein.\n- **Rotkohl ohne Zucker und Wein:** Übliche Rezepte arbeiten mit Rotwein, Apfelsaft\n  und einer Prise Zucker gegen die Essigsäure ([REWE — Rotkohl selber machen](https://www.rewe.de/ernaehrung/weihnachten/weihnachtsessen/rotkohl-selber-machen/):\n  ca. 1 Std. schmoren). Unsere Fassung ohne alle drei ist eine eigene Anpassung: Süße\n  nur aus Apfel und gerösteter Zwiebel, Flüssigkeit Wasser. Ungetestet — beim Schmoren\n  am Vortag abschmecken, ob die Balance trägt.\n- **Nicht gelesen:** der Standard-Artikel „Die Suche nach dem perfekten Gulasch“\n  (Bezahlschranke).",
+      "tags": [
+        "quellen"
+      ]
+    }
+  ],
+  "derived": {
+    "generatedAt": "2026-12-11T21:03:02Z",
+    "sourceHash": "414bb04bfaaae781",
+    "select": {
+      "anlass": "fest"
+    },
+    "quantities": [
+      {
+        "ingredient": "paprikapulver",
+        "total": {
+          "text": "100 g",
+          "value": 100.0,
+          "max": 100.0,
+          "unit": "g",
+          "approx": false
+        },
+        "perTask": {
+          "gulasch": "100 g Paprikapulver"
+        }
+      },
+      {
+        "ingredient": "rinderwade",
+        "total": {
+          "text": "4500 g",
+          "value": 4500.0,
+          "max": 4500.0,
+          "unit": "g",
+          "approx": false
+        },
+        "perTask": {
+          "gulasch": "4,5 kg Rinderwade"
+        }
+      },
+      {
+        "ingredient": "zwiebeln",
+        "total": {
+          "text": "3900 g",
+          "value": 3900.0,
+          "max": 3900.0,
+          "unit": "g",
+          "approx": false
+        },
+        "perTask": {
+          "gulasch": "3,6 kg Zwiebeln",
+          "rotkohl-ohne-zucker": "300 g Zwiebeln"
+        }
+      },
+      {
+        "ingredient": "knoblauch",
+        "total": {
+          "text": "8",
+          "value": 8.0,
+          "max": 8.0,
+          "unit": "Stück",
+          "approx": false
+        },
+        "perTask": {
+          "gulasch": "8 Knoblauchzehen"
+        }
+      },
+      {
+        "ingredient": "zitrone",
+        "total": {
+          "text": "½",
+          "value": 0.5,
+          "max": 0.5,
+          "unit": "Stück",
+          "approx": false
+        },
+        "perTask": {
+          "gulasch": "½ Zitrone"
+        }
+      },
+      {
+        "ingredient": "rotkohl",
+        "total": {
+          "text": "2",
+          "value": 2.0,
+          "max": 2.0,
+          "unit": "Stück",
+          "approx": false
+        },
+        "perTask": {
+          "rotkohl-ohne-zucker": "2 Rotkohl"
+        }
+      },
+      {
+        "ingredient": "aepfel",
+        "total": {
+          "text": "3",
+          "value": 3.0,
+          "max": 3.0,
+          "unit": "Stück",
+          "approx": false
+        },
+        "perTask": {
+          "rotkohl-ohne-zucker": "3 Äpfel"
+        }
+      },
+      {
+        "ingredient": "feldsalat",
+        "total": {
+          "text": "300 g",
+          "value": 300.0,
+          "max": 300.0,
+          "unit": "g",
+          "approx": false
+        },
+        "perTask": {
+          "beilagen-kurz-vor-dem-essen": "300 g Feldsalat"
+        }
+      },
+      {
+        "ingredient": "kopfsalat",
+        "total": {
+          "text": "2",
+          "value": 2.0,
+          "max": 2.0,
+          "unit": "Stück",
+          "approx": false
+        },
+        "perTask": {
+          "beilagen-kurz-vor-dem-essen": "2 Kopfsalat"
+        }
+      },
+      {
+        "ingredient": "schweineschmalz",
+        "total": {
+          "text": "360 g",
+          "value": 360.0,
+          "max": 360.0,
+          "unit": "g",
+          "approx": false
+        },
+        "perTask": {
+          "gulasch": "300 g Schweineschmalz",
+          "rotkohl-ohne-zucker": "60 g Schweineschmalz"
+        }
+      },
+      {
+        "ingredient": "m",
+        "total": {
+          "text": "10",
+          "value": 10.0,
+          "max": 10.0,
+          "unit": "Stück",
+          "approx": false
+        },
+        "perTask": {
+          "spaetzle": "10 Eier"
+        }
+      },
+      {
+        "ingredient": "butter",
+        "total": {
+          "text": "80 g",
+          "value": 80.0,
+          "max": 80.0,
+          "unit": "g",
+          "approx": false
+        },
+        "perTask": {
+          "spaetzle": "80 g Butter"
+        }
+      },
+      {
+        "ingredient": "mehl",
+        "total": {
+          "text": "1000 g",
+          "value": 1000.0,
+          "max": 1000.0,
+          "unit": "g",
+          "approx": false
+        },
+        "perTask": {
+          "spaetzle": "1 kg Mehl"
+        }
+      },
+      {
+        "ingredient": "vollkornnudeln",
+        "total": {
+          "text": "60 g",
+          "value": 60.0,
+          "max": 60.0,
+          "unit": "g",
+          "approx": false
+        },
+        "perTask": {
+          "beilagen-kurz-vor-dem-essen": "60 g Vollkornnudeln"
+        }
+      },
+      {
+        "ingredient": "tomatenmark",
+        "total": {
+          "text": "90 g",
+          "value": 90.0,
+          "max": 90.0,
+          "unit": "g",
+          "approx": false
+        },
+        "perTask": {
+          "gulasch": "90 g Tomatenmark"
+        }
+      },
+      {
+        "ingredient": "apfelessig",
+        "total": {
+          "text": "220–240 ml",
+          "value": 220.0,
+          "max": 240.0,
+          "unit": "ml",
+          "approx": false
+        },
+        "perTask": {
+          "gulasch": "60 ml Apfelessig + 1–2 TL Apfelessig",
+          "rotkohl-ohne-zucker": "80 ml Apfelessig + 1–2 EL Apfelessig",
+          "beilagen-kurz-vor-dem-essen": "4 EL Apfelessig"
+        }
+      },
+      {
+        "ingredient": "kuemmel",
+        "total": {
+          "text": "1 EL",
+          "value": 1.0,
+          "max": 1.0,
+          "unit": "EL",
+          "approx": false
+        },
+        "perTask": {
+          "gulasch": "1 EL Kümmel"
+        }
+      },
+      {
+        "ingredient": "majoran",
+        "total": {
+          "text": "1½ EL",
+          "value": 1.5,
+          "max": 1.5,
+          "unit": "EL",
+          "approx": false
+        },
+        "perTask": {
+          "gulasch": "1½ EL Majoran"
+        }
+      },
+      {
+        "ingredient": "lorbeerblaetter",
+        "total": {
+          "text": "5",
+          "value": 5.0,
+          "max": 5.0,
+          "unit": "Stück",
+          "approx": false
+        },
+        "perTask": {
+          "gulasch": "3 Lorbeerblättern",
+          "rotkohl-ohne-zucker": "2 Lorbeerblätter"
+        }
+      },
+      {
+        "ingredient": "salz",
+        "total": {
+          "text": "85 g + 2 EL + 1½ TL",
+          "value": 85.0,
+          "max": 85.0,
+          "unit": "g",
+          "approx": false,
+          "plus": [
+            {
+              "text": "2 EL",
+              "value": 2.0,
+              "max": 2.0,
+              "unit": "EL",
+              "approx": false
+            },
+            {
+              "text": "1½ TL",
+              "value": 1.5,
+              "max": 1.5,
+              "unit": "TL",
+              "approx": false
+            }
+          ]
+        },
+        "perTask": {
+          "gulasch": "45 g Salz",
+          "rotkohl-ohne-zucker": "20 g Salz",
+          "spaetzle": "20 g Salz + 2 EL Salz + ½ TL Salz",
+          "beilagen-kurz-vor-dem-essen": "1 TL Salz"
+        },
+        "unitMixed": true
+      },
+      {
+        "ingredient": "pfeffer",
+        "total": {
+          "text": ""
+        },
+        "perTask": {},
+        "unitless": [
+          "reichlich Pfeffer"
+        ]
+      },
+      {
+        "ingredient": "senf",
+        "total": {
+          "text": "2 TL",
+          "value": 2.0,
+          "max": 2.0,
+          "unit": "TL",
+          "approx": false
+        },
+        "perTask": {
+          "beilagen-kurz-vor-dem-essen": "2 TL Senf"
+        }
+      },
+      {
+        "ingredient": "rapsoel",
+        "total": {
+          "text": "7 EL",
+          "value": 7.0,
+          "max": 7.0,
+          "unit": "EL",
+          "approx": false
+        },
+        "perTask": {
+          "spaetzle": "1 EL Rapsöl",
+          "beilagen-kurz-vor-dem-essen": "6 EL Rapsöl"
+        }
+      },
+      {
+        "ingredient": "nelken",
+        "total": {
+          "text": "4",
+          "value": 4.0,
+          "max": 4.0,
+          "unit": "Stück",
+          "approx": false
+        },
+        "perTask": {
+          "rotkohl-ohne-zucker": "4 Nelken"
+        }
+      },
+      {
+        "ingredient": "wacholderbeeren",
+        "total": {
+          "text": "6",
+          "value": 6.0,
+          "max": 6.0,
+          "unit": "Stück",
+          "approx": false
+        },
+        "perTask": {
+          "rotkohl-ohne-zucker": "6 Wacholderbeeren"
+        }
+      },
+      {
+        "ingredient": "pimentkoerner",
+        "total": {
+          "text": "4",
+          "value": 4.0,
+          "max": 4.0,
+          "unit": "Stück",
+          "approx": false
+        },
+        "perTask": {
+          "rotkohl-ohne-zucker": "4 Pimentkörner"
+        }
+      },
+      {
+        "ingredient": "zimtstange",
+        "total": {
+          "text": "1",
+          "value": 1.0,
+          "max": 1.0,
+          "unit": "Stück",
+          "approx": false
+        },
+        "perTask": {
+          "rotkohl-ohne-zucker": "1 Zimtstange"
+        }
+      },
+      {
+        "ingredient": "muskatnuss",
+        "total": {
+          "text": "2 Prise",
+          "value": 2.0,
+          "max": 2.0,
+          "unit": "Prise",
+          "approx": false
+        },
+        "perTask": {
+          "spaetzle": "2 Prisen Muskatnuss"
+        }
+      },
+      {
+        "ingredient": "chiliflocken",
+        "total": {
+          "text": "1 Prise",
+          "value": 1.0,
+          "max": 1.0,
+          "unit": "Prise",
+          "approx": false
+        },
+        "perTask": {
+          "beilagen-kurz-vor-dem-essen": "1 Prise Chiliflocken"
+        }
+      },
+      {
+        "ingredient": "wasser",
+        "total": {
+          "text": "6885 ml",
+          "value": 6885.0,
+          "max": 6885.0,
+          "unit": "ml",
+          "approx": false
+        },
+        "perTask": {
+          "gulasch": "2 EL Wasser + 200 ml Wasser + 1,5 l Wasser + 250 ml heißes Wasser + 200 ml Wasser",
+          "rotkohl-ohne-zucker": "300 ml Wasser + 3 EL Wasser",
+          "spaetzle": "300 ml Wasser + 4 l Wasser",
+          "beilagen-kurz-vor-dem-essen": "4 EL Wasser"
+        }
+      }
+    ],
+    "shopping": [
+      {
+        "store": "Online",
+        "group": null,
+        "items": [
+          {
+            "ingredient": "paprikapulver",
+            "name": "Paprikapulver edelsüß",
+            "need": {
+              "text": "100 g",
+              "value": 100.0,
+              "max": 100.0,
+              "unit": "g",
+              "approx": false
+            },
+            "display": "100 g",
+            "inStock": false,
+            "buy": {
+              "text": "250 g"
+            },
+            "note": "ungarisch oder österreichisch, aktuelle Ernte; Bedarf 100 g; Testlauf: frische Supermarkt-Packung, Bedarf 35 g"
+          }
+        ]
+      },
+      {
+        "store": "Selgros",
+        "group": "Fleisch & Fisch",
+        "items": [
+          {
+            "ingredient": "rinderwade",
+            "name": "Rinderwade ohne Knochen, am Stück",
+            "need": {
+              "text": "4500 g",
+              "value": 4500.0,
+              "max": 4500.0,
+              "unit": "g",
+              "approx": false
+            },
+            "display": "4500 g",
+            "inStock": false,
+            "buy": {
+              "text": "4,5 kg"
+            },
+            "note": "Testlauf: 1,5 kg, Theke REWE Center; Fallback siehe Beschaffung"
+          }
+        ]
+      },
+      {
+        "store": "REWE Center",
+        "group": "Obst & Gemüse",
+        "items": [
+          {
+            "ingredient": "zwiebeln",
+            "name": "Zwiebeln",
+            "need": {
+              "text": "3900 g",
+              "value": 3900.0,
+              "max": 3900.0,
+              "unit": "g",
+              "approx": false
+            },
+            "display": "3900 g",
+            "inStock": false,
+            "buy": {
+              "text": "4,5 kg"
+            },
+            "note": "geputzt 3,6 kg Gulasch + 300 g Rotkohl; Testlauf: 1,5 kg, geputzt 1,2 kg"
+          },
+          {
+            "ingredient": "knoblauch",
+            "name": "Knoblauch",
+            "need": {
+              "text": "8",
+              "value": 8.0,
+              "max": 8.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "display": "8",
+            "inStock": false,
+            "buy": {
+              "text": "1 Knolle"
+            },
+            "note": "8 Zehen; Testlauf: 3 Zehen"
+          },
+          {
+            "ingredient": "zitrone",
+            "name": "Zitrone, unbehandelt",
+            "need": {
+              "text": "½",
+              "value": 0.5,
+              "max": 0.5,
+              "unit": "Stück",
+              "approx": false
+            },
+            "display": "½",
+            "inStock": false,
+            "buy": {
+              "text": "1"
+            },
+            "note": "nur Schale"
+          },
+          {
+            "ingredient": "rotkohl",
+            "name": "Rotkohl, klein",
+            "need": {
+              "text": "2",
+              "value": 2.0,
+              "max": 2.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "display": "2",
+            "inStock": false,
+            "buy": {
+              "text": "2"
+            },
+            "note": "zusammen ca. 2,4 kg, geputzt 2 kg"
+          },
+          {
+            "ingredient": "aepfel",
+            "name": "Äpfel, säuerlich",
+            "need": {
+              "text": "3",
+              "value": 3.0,
+              "max": 3.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "display": "3",
+            "inStock": false,
+            "buy": {
+              "text": "3"
+            },
+            "note": "Boskoop, ca. 400 g"
+          },
+          {
+            "ingredient": "feldsalat",
+            "name": "Feldsalat",
+            "need": {
+              "text": "300 g",
+              "value": 300.0,
+              "max": 300.0,
+              "unit": "g",
+              "approx": false
+            },
+            "display": "300 g",
+            "inStock": false,
+            "buy": {
+              "text": "300 g"
+            },
+            "note": "Testlauf: 150 g"
+          },
+          {
+            "ingredient": "kopfsalat",
+            "name": "Kopfsalat",
+            "need": {
+              "text": "2",
+              "value": 2.0,
+              "max": 2.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "display": "2",
+            "inStock": false,
+            "buy": {
+              "text": "2"
+            },
+            "note": "Testlauf: 1"
+          }
+        ]
+      },
+      {
+        "store": "REWE Center",
+        "group": "Milchprodukte & Eier",
+        "items": [
+          {
+            "ingredient": "schweineschmalz",
+            "name": "Schweineschmalz à 250 g",
+            "need": {
+              "text": "360 g",
+              "value": 360.0,
+              "max": 360.0,
+              "unit": "g",
+              "approx": false
+            },
+            "display": "360 g",
+            "inStock": false,
+            "buy": {
+              "text": "2 Becher"
+            },
+            "note": "Bedarf 360 g; Testlauf: 1 Becher, Bedarf 100 g"
+          },
+          {
+            "ingredient": "m",
+            "name": "Eier, Größe M",
+            "need": {
+              "text": "10",
+              "value": 10.0,
+              "max": 10.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "display": "10",
+            "inStock": false,
+            "buy": {
+              "text": "10"
+            }
+          },
+          {
+            "ingredient": "butter",
+            "name": "Butter",
+            "need": {
+              "text": "80 g",
+              "value": 80.0,
+              "max": 80.0,
+              "unit": "g",
+              "approx": false
+            },
+            "display": "80 g",
+            "inStock": false,
+            "buy": {
+              "text": "250 g"
+            },
+            "note": "Bedarf 80 g"
+          }
+        ]
+      },
+      {
+        "store": "REWE Center",
+        "group": "Trockenwaren",
+        "items": [
+          {
+            "ingredient": "mehl",
+            "name": "Mehl",
+            "need": {
+              "text": "1000 g",
+              "value": 1000.0,
+              "max": 1000.0,
+              "unit": "g",
+              "approx": false
+            },
+            "display": "1000 g",
+            "inStock": false,
+            "buy": {
+              "text": "1 kg"
+            },
+            "note": "Spätzlemehl oder Dunst, ersatzweise Type 405"
+          },
+          {
+            "ingredient": "vollkornnudeln",
+            "name": "Vollkornnudeln",
+            "need": {
+              "text": "60 g",
+              "value": 60.0,
+              "max": 60.0,
+              "unit": "g",
+              "approx": false
+            },
+            "display": "60 g",
+            "inStock": false,
+            "buy": {
+              "text": "500 g"
+            },
+            "note": "kurze Form, z. B. Spirelli oder Penne; Bedarf 60 g, Testlauf: 300 g"
+          },
+          {
+            "ingredient": "tomatenmark",
+            "name": "Tube Tomatenmark",
+            "need": {
+              "text": "90 g",
+              "value": 90.0,
+              "max": 90.0,
+              "unit": "g",
+              "approx": false
+            },
+            "display": "90 g",
+            "inStock": false,
+            "buy": {
+              "text": "1"
+            },
+            "note": "Bedarf 90 g; Testlauf: 30 g"
+          }
+        ]
+      },
+      {
+        "store": "REWE Center",
+        "group": "Würzmittel & Gewürze",
+        "items": [
+          {
+            "ingredient": "apfelessig",
+            "name": "Apfelessig",
+            "need": {
+              "text": "220–240 ml",
+              "value": 220.0,
+              "max": 240.0,
+              "unit": "ml",
+              "approx": false
+            },
+            "display": "220–240 ml",
+            "inStock": false,
+            "buy": {
+              "text": "500 ml"
+            },
+            "note": "Bedarf ca. 250 ml; Testlauf: ca. 60 ml"
+          }
+        ]
+      },
+      {
+        "store": "Vorrat",
+        "group": null,
+        "items": [
+          {
+            "ingredient": "kuemmel",
+            "name": "Kümmel, ganz",
+            "need": {
+              "text": "1 EL",
+              "value": 1.0,
+              "max": 1.0,
+              "unit": "EL",
+              "approx": false
+            },
+            "display": "1 EL",
+            "inStock": false,
+            "pantry": true
+          },
+          {
+            "ingredient": "majoran",
+            "name": "Majoran, getrocknet",
+            "need": {
+              "text": "1½ EL",
+              "value": 1.5,
+              "max": 1.5,
+              "unit": "EL",
+              "approx": false
+            },
+            "display": "1½ EL",
+            "inStock": false,
+            "pantry": true
+          },
+          {
+            "ingredient": "lorbeerblaetter",
+            "name": "Lorbeerblätter",
+            "need": {
+              "text": "5",
+              "value": 5.0,
+              "max": 5.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "display": "5",
+            "inStock": false,
+            "pantry": true
+          },
+          {
+            "ingredient": "salz",
+            "name": "Salz",
+            "need": {
+              "text": "85 g + 2 EL + 1½ TL",
+              "value": 85.0,
+              "max": 85.0,
+              "unit": "g",
+              "approx": false,
+              "plus": [
+                {
+                  "text": "2 EL",
+                  "value": 2.0,
+                  "max": 2.0,
+                  "unit": "EL",
+                  "approx": false
+                },
+                {
+                  "text": "1½ TL",
+                  "value": 1.5,
+                  "max": 1.5,
+                  "unit": "TL",
+                  "approx": false
+                }
+              ]
+            },
+            "display": "85 g + 2 EL + 1½ TL",
+            "inStock": false,
+            "pantry": true,
+            "note": "Bedarf ca. 100 g plus Kochwasser"
+          },
+          {
+            "ingredient": "pfeffer",
+            "name": "Pfeffer",
+            "need": {
+              "text": ""
+            },
+            "display": "",
+            "inStock": false,
+            "pantry": true
+          },
+          {
+            "ingredient": "senf",
+            "name": "Senf, mittelscharf",
+            "need": {
+              "text": "2 TL",
+              "value": 2.0,
+              "max": 2.0,
+              "unit": "TL",
+              "approx": false
+            },
+            "display": "2 TL",
+            "inStock": false,
+            "pantry": true
+          },
+          {
+            "ingredient": "rapsoel",
+            "name": "Rapsöl",
+            "need": {
+              "text": "7 EL",
+              "value": 7.0,
+              "max": 7.0,
+              "unit": "EL",
+              "approx": false
+            },
+            "display": "7 EL",
+            "inStock": false,
+            "pantry": true
+          },
+          {
+            "ingredient": "nelken",
+            "name": "Nelken",
+            "need": {
+              "text": "4",
+              "value": 4.0,
+              "max": 4.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "display": "4",
+            "inStock": false,
+            "pantry": true
+          },
+          {
+            "ingredient": "wacholderbeeren",
+            "name": "Wacholderbeeren",
+            "need": {
+              "text": "6",
+              "value": 6.0,
+              "max": 6.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "display": "6",
+            "inStock": false,
+            "pantry": true
+          },
+          {
+            "ingredient": "pimentkoerner",
+            "name": "Pimentkörner",
+            "need": {
+              "text": "4",
+              "value": 4.0,
+              "max": 4.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "display": "4",
+            "inStock": false,
+            "pantry": true
+          },
+          {
+            "ingredient": "zimtstange",
+            "name": "Zimtstange",
+            "need": {
+              "text": "1",
+              "value": 1.0,
+              "max": 1.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "display": "1",
+            "inStock": false,
+            "pantry": true
+          },
+          {
+            "ingredient": "muskatnuss",
+            "name": "Muskatnuss",
+            "need": {
+              "text": "2 Prise",
+              "value": 2.0,
+              "max": 2.0,
+              "unit": "Prise",
+              "approx": false
+            },
+            "display": "2 Prise",
+            "inStock": false,
+            "pantry": true
+          },
+          {
+            "ingredient": "chiliflocken",
+            "name": "Chiliflocken",
+            "need": {
+              "text": "1 Prise",
+              "value": 1.0,
+              "max": 1.0,
+              "unit": "Prise",
+              "approx": false
+            },
+            "display": "1 Prise",
+            "inStock": false,
+            "optional": true,
+            "pantry": true,
+            "note": "nur am Tisch, für Erwachsene"
+          },
+          {
+            "ingredient": "wasser",
+            "name": "Wasser",
+            "need": {
+              "text": "6885 ml",
+              "value": 6885.0,
+              "max": 6885.0,
+              "unit": "ml",
+              "approx": false
+            },
+            "display": "6885 ml",
+            "inStock": false,
+            "pantry": true
+          }
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "key": "anlass=testlauf",
+        "select": {
+          "anlass": "testlauf"
+        },
+        "quantities": [
+          {
+            "ingredient": "paprikapulver",
+            "total": {
+              "text": "35 g",
+              "value": 35.0,
+              "max": 35.0,
+              "unit": "g",
+              "approx": false
+            },
+            "perTask": {
+              "gulasch": "35 g"
+            }
+          },
+          {
+            "ingredient": "rinderwade",
+            "total": {
+              "text": "1500 g",
+              "value": 1500.0,
+              "max": 1500.0,
+              "unit": "g",
+              "approx": false
+            },
+            "perTask": {
+              "gulasch": "1,5 kg"
+            }
+          },
+          {
+            "ingredient": "zwiebeln",
+            "total": {
+              "text": "1200 g",
+              "value": 1200.0,
+              "max": 1200.0,
+              "unit": "g",
+              "approx": false
+            },
+            "perTask": {
+              "gulasch": "1,2 kg"
+            }
+          },
+          {
+            "ingredient": "knoblauch",
+            "total": {
+              "text": "3",
+              "value": 3.0,
+              "max": 3.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "perTask": {
+              "gulasch": "3 Knoblauchzehen"
+            }
+          },
+          {
+            "ingredient": "zitrone",
+            "total": {
+              "text": "¼",
+              "value": 0.25,
+              "max": 0.25,
+              "unit": "Stück",
+              "approx": false
+            },
+            "perTask": {
+              "gulasch": "¼ Zitrone"
+            }
+          },
+          {
+            "ingredient": "feldsalat",
+            "total": {
+              "text": "150 g",
+              "value": 150.0,
+              "max": 150.0,
+              "unit": "g",
+              "approx": false
+            },
+            "perTask": {
+              "beilagen-kurz-vor-dem-essen": "150 g"
+            }
+          },
+          {
+            "ingredient": "kopfsalat",
+            "total": {
+              "text": "1",
+              "value": 1.0,
+              "max": 1.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "perTask": {
+              "beilagen-kurz-vor-dem-essen": "1 Kopfsalat"
+            }
+          },
+          {
+            "ingredient": "schweineschmalz",
+            "total": {
+              "text": "100 g",
+              "value": 100.0,
+              "max": 100.0,
+              "unit": "g",
+              "approx": false
+            },
+            "perTask": {
+              "gulasch": "100 g"
+            }
+          },
+          {
+            "ingredient": "vollkornnudeln",
+            "total": {
+              "text": "300 g",
+              "value": 300.0,
+              "max": 300.0,
+              "unit": "g",
+              "approx": false
+            },
+            "perTask": {
+              "beilagen-kurz-vor-dem-essen": "300 g"
+            }
+          },
+          {
+            "ingredient": "tomatenmark",
+            "total": {
+              "text": "30 g",
+              "value": 30.0,
+              "max": 30.0,
+              "unit": "g",
+              "approx": false
+            },
+            "perTask": {
+              "gulasch": "30 g"
+            }
+          },
+          {
+            "ingredient": "apfelessig",
+            "total": {
+              "text": "50 ml",
+              "value": 50.0,
+              "max": 50.0,
+              "unit": "ml",
+              "approx": false
+            },
+            "perTask": {
+              "gulasch": "20 ml",
+              "beilagen-kurz-vor-dem-essen": "2 EL"
+            }
+          },
+          {
+            "ingredient": "kuemmel",
+            "total": {
+              "text": "1 TL",
+              "value": 1.0,
+              "max": 1.0,
+              "unit": "TL",
+              "approx": false
+            },
+            "perTask": {
+              "gulasch": "1 TL"
+            }
+          },
+          {
+            "ingredient": "majoran",
+            "total": {
+              "text": "1½ TL",
+              "value": 1.5,
+              "max": 1.5,
+              "unit": "TL",
+              "approx": false
+            },
+            "perTask": {
+              "gulasch": "1½ TL"
+            }
+          },
+          {
+            "ingredient": "lorbeerblaetter",
+            "total": {
+              "text": "1",
+              "value": 1.0,
+              "max": 1.0,
+              "unit": "Stück",
+              "approx": false
+            },
+            "perTask": {
+              "gulasch": "1 Lorbeerblatt"
+            }
+          },
+          {
+            "ingredient": "salz",
+            "total": {
+              "text": "15 g + ½ TL",
+              "value": 15.0,
+              "max": 15.0,
+              "unit": "g",
+              "approx": false,
+              "plus": [
+                {
+                  "text": "½ TL",
+                  "value": 0.5,
+                  "max": 0.5,
+                  "unit": "TL",
+                  "approx": false
+                }
+              ]
+            },
+            "perTask": {
+              "gulasch": "15 g",
+              "beilagen-kurz-vor-dem-essen": "½ TL"
+            },
+            "unitMixed": true
+          },
+          {
+            "ingredient": "pfeffer",
+            "total": {
+              "text": ""
+            },
+            "perTask": {},
+            "unitless": [
+              "reichlich Pfeffer"
+            ]
+          },
+          {
+            "ingredient": "senf",
+            "total": {
+              "text": "1 TL",
+              "value": 1.0,
+              "max": 1.0,
+              "unit": "TL",
+              "approx": false
+            },
+            "perTask": {
+              "beilagen-kurz-vor-dem-essen": "1 TL"
+            }
+          },
+          {
+            "ingredient": "rapsoel",
+            "total": {
+              "text": "3 EL",
+              "value": 3.0,
+              "max": 3.0,
+              "unit": "EL",
+              "approx": false
+            },
+            "perTask": {
+              "beilagen-kurz-vor-dem-essen": "3 EL"
+            }
+          },
+          {
+            "ingredient": "chiliflocken",
+            "total": {
+              "text": "1 Prise",
+              "value": 1.0,
+              "max": 1.0,
+              "unit": "Prise",
+              "approx": false
+            },
+            "perTask": {
+              "beilagen-kurz-vor-dem-essen": "1 Prise Chiliflocken"
+            }
+          },
+          {
+            "ingredient": "wasser",
+            "total": {
+              "text": "890 ml",
+              "value": 890.0,
+              "max": 890.0,
+              "unit": "ml",
+              "approx": false
+            },
+            "perTask": {
+              "gulasch": "2 EL Wasser + 200 ml Wasser + 500 ml + 100 ml",
+              "beilagen-kurz-vor-dem-essen": "4 EL Wasser"
+            }
+          }
+        ],
+        "shopping": [
+          {
+            "store": "Online",
+            "group": null,
+            "items": [
+              {
+                "ingredient": "paprikapulver",
+                "name": "Paprikapulver edelsüß",
+                "need": {
+                  "text": "35 g",
+                  "value": 35.0,
+                  "max": 35.0,
+                  "unit": "g",
+                  "approx": false
+                },
+                "display": "35 g",
+                "inStock": false,
+                "buy": {
+                  "text": "250 g"
+                },
+                "note": "ungarisch oder österreichisch, aktuelle Ernte; Bedarf 100 g; Testlauf: frische Supermarkt-Packung, Bedarf 35 g"
+              }
+            ]
+          },
+          {
+            "store": "Selgros",
+            "group": "Fleisch & Fisch",
+            "items": [
+              {
+                "ingredient": "rinderwade",
+                "name": "Rinderwade ohne Knochen, am Stück",
+                "need": {
+                  "text": "1500 g",
+                  "value": 1500.0,
+                  "max": 1500.0,
+                  "unit": "g",
+                  "approx": false
+                },
+                "display": "1500 g",
+                "inStock": false,
+                "buy": {
+                  "text": "4,5 kg"
+                },
+                "note": "Testlauf: 1,5 kg, Theke REWE Center; Fallback siehe Beschaffung"
+              }
+            ]
+          },
+          {
+            "store": "REWE Center",
+            "group": "Obst & Gemüse",
+            "items": [
+              {
+                "ingredient": "zwiebeln",
+                "name": "Zwiebeln",
+                "need": {
+                  "text": "1200 g",
+                  "value": 1200.0,
+                  "max": 1200.0,
+                  "unit": "g",
+                  "approx": false
+                },
+                "display": "1200 g",
+                "inStock": false,
+                "buy": {
+                  "text": "4,5 kg"
+                },
+                "note": "geputzt 3,6 kg Gulasch + 300 g Rotkohl; Testlauf: 1,5 kg, geputzt 1,2 kg"
+              },
+              {
+                "ingredient": "knoblauch",
+                "name": "Knoblauch",
+                "need": {
+                  "text": "3",
+                  "value": 3.0,
+                  "max": 3.0,
+                  "unit": "Stück",
+                  "approx": false
+                },
+                "display": "3",
+                "inStock": false,
+                "buy": {
+                  "text": "1 Knolle"
+                },
+                "note": "8 Zehen; Testlauf: 3 Zehen"
+              },
+              {
+                "ingredient": "zitrone",
+                "name": "Zitrone, unbehandelt",
+                "need": {
+                  "text": "¼",
+                  "value": 0.25,
+                  "max": 0.25,
+                  "unit": "Stück",
+                  "approx": false
+                },
+                "display": "¼",
+                "inStock": false,
+                "buy": {
+                  "text": "1"
+                },
+                "note": "nur Schale"
+              },
+              {
+                "ingredient": "feldsalat",
+                "name": "Feldsalat",
+                "need": {
+                  "text": "150 g",
+                  "value": 150.0,
+                  "max": 150.0,
+                  "unit": "g",
+                  "approx": false
+                },
+                "display": "150 g",
+                "inStock": false,
+                "buy": {
+                  "text": "300 g"
+                },
+                "note": "Testlauf: 150 g"
+              },
+              {
+                "ingredient": "kopfsalat",
+                "name": "Kopfsalat",
+                "need": {
+                  "text": "1",
+                  "value": 1.0,
+                  "max": 1.0,
+                  "unit": "Stück",
+                  "approx": false
+                },
+                "display": "1",
+                "inStock": false,
+                "buy": {
+                  "text": "2"
+                },
+                "note": "Testlauf: 1"
+              }
+            ]
+          },
+          {
+            "store": "REWE Center",
+            "group": "Milchprodukte & Eier",
+            "items": [
+              {
+                "ingredient": "schweineschmalz",
+                "name": "Schweineschmalz à 250 g",
+                "need": {
+                  "text": "100 g",
+                  "value": 100.0,
+                  "max": 100.0,
+                  "unit": "g",
+                  "approx": false
+                },
+                "display": "100 g",
+                "inStock": false,
+                "buy": {
+                  "text": "2 Becher"
+                },
+                "note": "Bedarf 360 g; Testlauf: 1 Becher, Bedarf 100 g"
+              }
+            ]
+          },
+          {
+            "store": "REWE Center",
+            "group": "Trockenwaren",
+            "items": [
+              {
+                "ingredient": "vollkornnudeln",
+                "name": "Vollkornnudeln",
+                "need": {
+                  "text": "300 g",
+                  "value": 300.0,
+                  "max": 300.0,
+                  "unit": "g",
+                  "approx": false
+                },
+                "display": "300 g",
+                "inStock": false,
+                "buy": {
+                  "text": "500 g"
+                },
+                "note": "kurze Form, z. B. Spirelli oder Penne; Bedarf 60 g, Testlauf: 300 g"
+              },
+              {
+                "ingredient": "tomatenmark",
+                "name": "Tube Tomatenmark",
+                "need": {
+                  "text": "30 g",
+                  "value": 30.0,
+                  "max": 30.0,
+                  "unit": "g",
+                  "approx": false
+                },
+                "display": "30 g",
+                "inStock": false,
+                "buy": {
+                  "text": "1"
+                },
+                "note": "Bedarf 90 g; Testlauf: 30 g"
+              }
+            ]
+          },
+          {
+            "store": "REWE Center",
+            "group": "Würzmittel & Gewürze",
+            "items": [
+              {
+                "ingredient": "apfelessig",
+                "name": "Apfelessig",
+                "need": {
+                  "text": "50 ml",
+                  "value": 50.0,
+                  "max": 50.0,
+                  "unit": "ml",
+                  "approx": false
+                },
+                "display": "50 ml",
+                "inStock": false,
+                "buy": {
+                  "text": "500 ml"
+                },
+                "note": "Bedarf ca. 250 ml; Testlauf: ca. 60 ml"
+              }
+            ]
+          },
+          {
+            "store": "Vorrat",
+            "group": null,
+            "items": [
+              {
+                "ingredient": "kuemmel",
+                "name": "Kümmel, ganz",
+                "need": {
+                  "text": "1 TL",
+                  "value": 1.0,
+                  "max": 1.0,
+                  "unit": "TL",
+                  "approx": false
+                },
+                "display": "1 TL",
+                "inStock": false,
+                "pantry": true
+              },
+              {
+                "ingredient": "majoran",
+                "name": "Majoran, getrocknet",
+                "need": {
+                  "text": "1½ TL",
+                  "value": 1.5,
+                  "max": 1.5,
+                  "unit": "TL",
+                  "approx": false
+                },
+                "display": "1½ TL",
+                "inStock": false,
+                "pantry": true
+              },
+              {
+                "ingredient": "lorbeerblaetter",
+                "name": "Lorbeerblätter",
+                "need": {
+                  "text": "1",
+                  "value": 1.0,
+                  "max": 1.0,
+                  "unit": "Stück",
+                  "approx": false
+                },
+                "display": "1",
+                "inStock": false,
+                "pantry": true
+              },
+              {
+                "ingredient": "salz",
+                "name": "Salz",
+                "need": {
+                  "text": "15 g + ½ TL",
+                  "value": 15.0,
+                  "max": 15.0,
+                  "unit": "g",
+                  "approx": false,
+                  "plus": [
+                    {
+                      "text": "½ TL",
+                      "value": 0.5,
+                      "max": 0.5,
+                      "unit": "TL",
+                      "approx": false
+                    }
+                  ]
+                },
+                "display": "15 g + ½ TL",
+                "inStock": false,
+                "pantry": true,
+                "note": "Bedarf ca. 100 g plus Kochwasser"
+              },
+              {
+                "ingredient": "pfeffer",
+                "name": "Pfeffer",
+                "need": {
+                  "text": ""
+                },
+                "display": "",
+                "inStock": false,
+                "pantry": true
+              },
+              {
+                "ingredient": "senf",
+                "name": "Senf, mittelscharf",
+                "need": {
+                  "text": "1 TL",
+                  "value": 1.0,
+                  "max": 1.0,
+                  "unit": "TL",
+                  "approx": false
+                },
+                "display": "1 TL",
+                "inStock": false,
+                "pantry": true
+              },
+              {
+                "ingredient": "rapsoel",
+                "name": "Rapsöl",
+                "need": {
+                  "text": "3 EL",
+                  "value": 3.0,
+                  "max": 3.0,
+                  "unit": "EL",
+                  "approx": false
+                },
+                "display": "3 EL",
+                "inStock": false,
+                "pantry": true
+              },
+              {
+                "ingredient": "chiliflocken",
+                "name": "Chiliflocken",
+                "need": {
+                  "text": "1 Prise",
+                  "value": 1.0,
+                  "max": 1.0,
+                  "unit": "Prise",
+                  "approx": false
+                },
+                "display": "1 Prise",
+                "inStock": false,
+                "optional": true,
+                "pantry": true,
+                "note": "nur am Tisch, für Erwachsene"
+              },
+              {
+                "ingredient": "wasser",
+                "name": "Wasser",
+                "need": {
+                  "text": "890 ml",
+                  "value": 890.0,
+                  "max": 890.0,
+                  "unit": "ml",
+                  "approx": false
+                },
+                "display": "890 ml",
+                "inStock": false,
+                "pantry": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

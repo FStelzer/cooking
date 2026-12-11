@@ -231,6 +231,13 @@
   "cooked": false
  },
  {
+  "path": "../gerichte/wiener-saftgulasch.json",
+  "title": "Wiener Saftgulasch — Rinderwade im Zwiebel-Paprika-Saft mit Spätzle, Rotkohl ohne Zucker und Blattsalat (10 Personen + Vorrat)",
+  "group": "gerichte",
+  "wip": true,
+  "cooked": false
+ },
+ {
   "path": "../gerichte/zheng-dan.json",
   "title": "Zhēng Dàn — chinesischer gedämpfter Eier-Custard mit knusprigem Schweinehack (3 Portionen)",
   "group": "gerichte",

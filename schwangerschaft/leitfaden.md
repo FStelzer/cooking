@@ -102,6 +102,7 @@ lohnt · ❌ nicht sinnvoll anpassbar (Problem *ist* das Gericht).
 | [Chicken Adobo](/gerichte/chicken-adobo.md) | Sauce ohne Zucker; Reis ist der einzige KH-Träger → 40 g Basmati roh, doppelt Pak Choi und Salat | Oberkeulen 85–90 °C Kern, kein Alkohol; Salz im Blick (reduzierte Sojasauce, deshalb nur 70 ml und Fleisch ungesalzen) | ✅ direkt |
 | [Blanquette de Veau](/gerichte/blanquette-de-veau.md) | Reis 30–40 g roh; Mehlbindung \~9 g + Karotten/Zwiebeln \~8 g KH pro Portion; viel Protein und Fett | Kalb durchgegart, kein Wein, Liaison mit Thermometer auf 80 °C (≥ 75 °C) | ✅ direkt |
 | [Lachs-Confit mit Linsensalat](/gerichte/lachs-confit-linsensalat.md) | Fisch 0 g KH, Linsen \~30 g KH pro Portion, niedrig-glykämisch | Lachs unkritisch, **63 °C Kern mit Thermometer** (kein glasiges 45–50-°C-Confit); Lachs-Reste nicht aufheben, Rest-Öl nur erhitzt und höchstens 2–3 Tage | ✅ direkt |
+| [Wiener Saftgulasch](/gerichte/wiener-saftgulasch.md) | Saft ohne Mehl gebunden, \~15–20 g KH pro Portion aus Zwiebeln/Paprika; 60 g Vollkornnudeln statt Spätzle, Rotkohl ohne Zucker, viel Blattsalat → messen | Kein Alkohol (traditionell ohne Wein, Rotkohl ohne Rotwein); Rind 3 Std. geschmort; vorgekocht: flach in 2 Std. kühlen, auf ≥ 75 °C erwärmen; Salat selbst gewaschen | ✅ direkt |
 | [Vitello tonnato](/gerichte/vitello-tonnato.md) | Praktisch KH-frei | Thunfisch (Quecksilber) ist die Sauce, Kalb rosa bei 58 °C, Sardellen nicht erhitzt | ❌ Rezept für nach der Geburt |
 
 ## Eigene Rezepte in diesem Ordner
