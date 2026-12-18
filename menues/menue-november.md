@@ -86,7 +86,7 @@ für Testläufe (Gang 2, Parfait) die jeweiligen Posten einzeln herauspicken.*
 
 - [ ] Kaisergranat, **TK roh, ganz**, 12 Stück (\~1 kg, Größe 10–15 St./kg) — Gang 2 *(Etikett: Nephrops norvegicus; nicht vorgekocht, keine argentinischen Rotgarnelen. Bei 5 Erwachsenen 14–15 Stück. Fallback: Selgros TK)*
 
-### Metzger (vorbestellen, Abholung spätestens T-2 vormittags)
+### Metzger (vorbestellen, Abholung am T-2 oder am T-1 früh)
 
 - [ ] 1,6–2 kg Ochsenbacken (5–6 Stück) — Gang 3 *(Rinderbacke, grob pariert, die feine Silberhaut bleibt dran; möglichst gleich große Stücke à 300–400 g; frisch, nicht gepökelt)*
 - [ ] 1 kg Kalbsknochen — Fond Gang 3 *(Gelenk- und Sandknochen mit Knorpel, **walnussgroß gesägt, nicht faustgroß** — sonst sprengen Knochen, Schwanz, Gemüse und 1,6 L Flüssigkeit die ⅔-Füllgrenze des 6-L-Schnellkochtopfs; **keine Markknochen** — Mark gibt nur Fett, keine Gelatine. Fallback: fleischige Rinderknochen)*
@@ -529,9 +529,10 @@ Chili). Beurre blanc ist alkoholfrei → Mini-Spiegel ist unkritisch.
 
 ### 3. Geschmorte Ochsenbacke, Selleriepüree, Rosenkohl zweierlei, Jus ohne Alkohol
 
-*T-2: \~45 Min. aktiv + \~2,5 Std. Schnellkochtopf (passiv) — brauner Fond | T-1:
-\~40 Min. aktiv + 3,5–4 h Schmoren (passiv) + über Nacht in der Schmorflüssigkeit
-kalt | Am Tag: \~2 Std. verteilt (Entfetten, Jus, Püree, Rosenkohl), 25–30 Min.
+*T-2: nur Backen salzen (optional) | T-1: \~45 Min. aktiv + \~2,5 Std.
+Schnellkochtopf (passiv) — brauner Fond, direkt danach \~40 Min. aktiv + 3,5–4 h
+Schmoren (passiv) + über Nacht in der Schmorflüssigkeit kalt; von Knochenrösten bis
+Bräter im Kühlschrank \~9,5 Std. | Am Tag: \~2 Std. verteilt (Entfetten, Jus, Püree, Rosenkohl), 25–30 Min.
 Ofen während Gang 2 (passiv) + \~15 Min. à la minute | Pro Portion: \~150 g gegarte Backe (Kind ½) | Equipment:
 Schnellkochtopf (6 L), Bräter mit Deckel, Fleischthermometer, Passiertuch, Topf
 zum Frittieren, feine Reibe (Meerrettich)*
@@ -544,17 +545,19 @@ Schwangerschafts-Regel „durch“ erfüllt, ohne dass das Fleisch austrocknet. 
 ist mager, aber extrem kollagenreich: Sie wird „löffelzart“ und glänzend, ohne
 dass viel Fett auf dem Teller landet. **Die Jus ist komplett alkoholfrei**
 (Verjus + roter Traubensaft statt Rotwein): kein Alkohol im Gericht, auch kein
-verkochter. Seit dem Review 11/2026 ist die Jus zweistufig: Am T-2 entsteht im
-Schnellkochtopf ein brauner Fond aus Kalbsknochen und Ochsenschwanz, am T-1
-schmoren die Backen **in diesem Fond** statt in Wasser — mehr Körper, mehr
-Tiefe, und der Bräter gehört den Backen allein. Der Teller wäre ohne Gegenpol
+verkochter. Seit dem Review 11/2026 ist die Jus zweistufig: Am T-1 entsteht zuerst im
+Schnellkochtopf ein brauner Fond aus Kalbsknochen und Ochsenschwanz, direkt
+danach schmoren die Backen **in diesem heißen Fond** statt in Wasser — mehr
+Körper, mehr Tiefe, und der Bräter gehört den Backen allein. Beides läuft am
+selben Tag (am T-2 ist keine Kochzeit); entfettet wird gründlich erst am Tag,
+vom kalten Gelee. Der Teller wäre ohne Gegenpol
 weich, süßlich und braun (Backe, Milch-Püree, Traubensaft-Jus); deshalb
 **frisch geriebener Meerrettich** über der Backe, ein paar Tropfen Essig in der
 Jus und Nussbutter im Püree. Rosenkohl zweigleisig (kross UND knallgrün geht
 nicht im selben Blatt): die frittierten Blätter liefern Crunch und Bitternote.
 Die Sellerie-Chips sind gestrichen (Aufwand ≠ Wow, Sellerie ist schon das Püree).
 
-**Brauner Fond (T-2, ergibt \~1,3 L, Kühlschrank):**
+**Brauner Fond (T-1 vormittags, ergibt \~1,3 L, direkt weiterverwenden):**
 
 **1. Knochen rösten (30–40 Min.)**
 *jederzeit · Ofen 220 °C*
@@ -595,13 +598,15 @@ Knochen, die dicht packen. Steht es trotzdem darüber, entsprechend weniger
 Wasser angießen (beim Schmoren wird ohnehin mit Wasser aufgefüllt). **Kein Salz.** 2 Std. unter Hochdruck garen, dann den Druck von
 selbst abfallen lassen (\~20–30 Min.) — schnelles Abdampfen trübt.
 
-**5. Fond passieren und kühlen (ca. 10 Min.)**
-Durch das feine Sieb passieren, das Gemüse nur leicht andrücken. Abkühlen
-lassen (höchstens 1 Std. bei Raumtemperatur), dann abgedeckt in den
-Kühlschrank. Ergibt \~1,3 L. *Das Ochsenschwanz-Fleisch ist jetzt butterzart —
+**5. Fond passieren und abschöpfen (ca. 15 Min.)**
+Durch das feine Sieb in ein hohes, schmales Gefäß passieren, das Gemüse nur
+leicht andrücken. 10 Min. stehen lassen, dann mit der Kelle das meiste Fett von
+der Oberfläche abnehmen — **grob reicht**: Was bleibt, steigt beim Schmoren auf
+und wird am Tag mit dem kalten Fettdeckel abgehoben (Schritt 9). Der Fond geht
+heiß direkt in den Bräter. Ergibt \~1,3 L. *Das Ochsenschwanz-Fleisch ist jetzt butterzart —
 gezupft mit Salz der Lohn des Kochs oder ein Abendessen fürs Kind.*
 
-**Ochsenbacken (T-1, über Nacht in der Schmorflüssigkeit, Kühlschrank):**
+**Ochsenbacken (T-1, direkt nach dem Fond, über Nacht in der Schmorflüssigkeit, Kühlschrank):**
 
 **6. Backen parieren und anbraten (ca. 25 Min.)**
 *jederzeit · Herd*
@@ -612,14 +617,17 @@ für alle Backen zusammen) würzen — gern schon am T-2 als Dry-Brine unabgedec
 Kühlschrank. **Bewusst wenig:** Das Salz wandert beim Schmoren in die Flüssigkeit
 und konzentriert sich beim Reduzieren am nächsten Tag (s. Profi-Tipps). Bräter auf der gekoppelten
 Bräterzone, 1 EL Öl, bei hoher Hitze **in 2 Chargen** rundum tief braun anbraten
-(\~3–4 Min. pro Seite), herausnehmen. Den Bratsatz mit einer Kelle Fond loskratzen.
+(\~3–4 Min. pro Seite), herausnehmen. Den Bratsatz mit 100 ml Wasser loskratzen
+und im Bräter lassen. *Zeitlich liegt dieser Schritt im Fenster des
+Schnellkochtopfs (letzte halbe Stunde Druckgaren bzw. Druckabbau) — der Fond ist
+dann noch nicht verfügbar, deshalb Wasser.*
 
 **7. Schmoren (3,5–4 Std., passiv)**
-*nach Fond passieren und kühlen, Backen parieren und anbraten · Ofen 140 °C · fertig wenn die Gabel sich ohne Widerstand dreht*
-Vom kalten Fond den Fettdeckel abheben. Backen einlagig in den Bräter, die
-\~1,3 L Fond angießen und mit Wasser auffüllen, bis die Backen knapp bedeckt
-sind. 1 Lorbeerblatt, 3 Zweige Thymian und 4 angedrückte Knoblauchzehen dazu.
-Aufkochen, Schaum abschöpfen, Deckel drauf, im Ofen bei **140 °C 3,5–4 Std.**
+*nach Fond passieren und abschöpfen, Backen parieren und anbraten · Ofen 140 °C · fertig wenn die Gabel sich ohne Widerstand dreht*
+Backen einlagig in den Bräter, die \~1,3 L heißen Fond angießen und mit Wasser
+auffüllen, bis die Backen knapp bedeckt sind. 1 Lorbeerblatt, 3 Zweige Thymian
+und 4 angedrückte Knoblauchzehen dazu. Aufkochen, Schaum und das restliche
+Fett von der Oberfläche abschöpfen, Deckel drauf, im Ofen bei **140 °C 3,5–4 Std.**
 schmoren. Nach der Hälfte die Backen wenden. Fertig, wenn sich eine Gabel ohne
 Widerstand dreht — die Backe soll aber noch ihre Form halten, nicht zerfallen.
 
@@ -790,16 +798,19 @@ Funktioniert ohne Extra-Version.
 >   4–5 g bleibt die Jus bei unter 1 %: frei bis sirupös reduzieren, am Ende
 >   gezielt abschmecken. Die Backe ist dadurch innen mild — das gleichen die
 >   Salzflocken auf der Schnittfläche aus.
-> - Fettdeckel zweimal abheben (Fond am T-1, Schmorflüssigkeit am Tag): Die Jus
->   soll klar und leicht bleiben.
+> - Zweimal entfetten: am T-1 heiß und nur grob (Fond 10 Min. stehen lassen,
+>   Kelle; Rest beim Aufkochen im Bräter), am Tag gründlich vom kalten Gelee.
+>   Der kalte Fettdeckel ist die eigentliche Entfettung — das Abschöpfen davor
+>   hält nur die Fettmenge im Bräter klein, damit über 3,5–4 Std. wenig
+>   emulgiert und die Jus klar und leicht bleibt.
 > - Chips-Regel: alles, was knuspern soll, bleibt bis zur letzten Sekunde
 >   offen, trocken und ungesalzen.
 
 **Offen (Testlauf / Beschaffung):**
 - [ ] **Metzger-Bestellung aufgeben** (s. Einkaufsliste): Backen, Kalbsknochen
-      (walnussgroß gesägt), Ochsenschwanz — Abholung spätestens T-2 vormittags. Stückgröße der Backen
+      (walnussgroß gesägt), Ochsenschwanz — Abholung am T-2 oder am T-1 früh. Stückgröße der Backen
       schwankt stark (250–600 g); TK-Ware 24 h im Kühlschrank auftauen.
-- [ ] Jus-Balance: Verjus/Traubensaft 1:1 zu fruchtig-süß? Lässt sich am T-2 am
+- [ ] Jus-Balance: Verjus/Traubensaft 1:1 zu fruchtig-süß? Lässt sich am T-1 am
       fertigen Fond schon schmecken; Korrektur am Tag über Verjus und Essig.
 - [ ] Salz: Mit 4–5 g an den Backen die Jus bei 350 ml noch untersalzen
       (Schritt 11)? Backe innen nicht zu fad?
@@ -1001,11 +1012,11 @@ Gang 2 (fällt reichlich an) + Kugel Vanilleeis (gekauft).
 
 **Vortage:**
 - Saison-Teil (erledigt 09/2026): Tomaten salzen · Kurz mixen · Weg A: Püree einfrieren · Weg B: abtropfen und einfrieren
-- T-2: Metzger-Abholung (vormittags) · Auftauen und klären: Tomaten-Püree-Block (Weg A) aus dem Gefrierfach ins Passiertuch
-  (Drip-Thaw braucht 24–48 h!) · Brauner Fond (Knochen rösten, Röstgemüse, Reduktion, 2,5 Std. Schnellkochtopf,
-  über Nacht kalt) · Parfait (herstellen, einfrieren) · Ochsenbacken salzen (Dry-Brine, optional)
-- T-1: Ochsenbacken (anbraten, im Fond schmoren 3,5–4 h, in der Flüssigkeit abkühlen lassen, über Nacht kalt stellen) ·
-  Mango-Gel · Kräuteröl · Kaffee-Crumble · Weg B: Tomatenwasser in den Kühlschrank zum Auftauen
+- T-2: Auftauen und klären: Tomaten-Püree-Block (Weg A) aus dem Gefrierfach ins Passiertuch
+  (Drip-Thaw braucht 24–48 h!) · Metzger-Abholung, falls möglich · Ochsenbacken salzen (Dry-Brine, optional)
+- T-1: Einkauf früh (Metzger, REWE Center) · Brauner Fond (Knochen rösten, Röstgemüse, Reduktion, 2,5 Std. Schnellkochtopf,
+  heiß grob abschöpfen) · Ochsenbacken (anbraten, im heißen Fond schmoren 3,5–4 h, in der Flüssigkeit abkühlen lassen, über Nacht kalt stellen) ·
+  Kaffee-Crumble · Parfait (herstellen, einfrieren) · Mango-Gel · Kräuteröl · Weg B: Tomatenwasser in den Kühlschrank zum Auftauen
 - Vorabend: Kaisergranat auftauen (20–30 Min. kaltes Wasser, Köpfe sofort ab, Schwänze in der Schale über Nacht im Kühlschrank) · Karkassen rösten und auskochen (die frisch abgedrehten Köpfe, direkt im Anschluss) · Karkassen-Sud reduzieren (kalt stellen)
 
 **Am Tag:**
@@ -1024,6 +1035,28 @@ Gang 2 (fällt reichlich an) + Kugel Vanilleeis (gekauft).
 - 20:55 Uhr — Nach Gang 3: Temperieren und Teller frosten (Parfait in den Kühlschrank, Teller ins Gefrierfach, 2 Shaker und Zutaten bereitstellen)
 - 21:20 Uhr — Gang 4: Schneiden (Teller zuerst mit Crumble und Bohnen bestücken) · Shaken (Espresso frisch beziehen, beide Shakes in 2 Gefäßen) · Am Tisch (gießen, Rest im Glas daneben)
 
+**Takt am T-1:** Fond und Schmoren hängen hintereinander und bestimmen den Tag;
+alles andere passt in die passiven Fenster. Gerechnet mit Einkauf am Morgen
+(Metzger, REWE Center, zurück um 10:00 Uhr):
+**10:00** Ofen 220 °C, Knochen rösten (bis \~10:55), daneben Röstgemüse und
+Verjus-Traubensaft-Reduktion →
+**11:00** Schnellkochtopf zu (Aufheizen + 2 Std. + Druckabbau, bis \~13:45); in
+diesem Fenster ab 11:15 Kaffee-Crumble (der Ofen fällt auf 160 °C), Parfait,
+Mango-Gel kochen und Kräuteröl →
+**13:15** Backen parieren und anbraten, Ofen auf 140 °C →
+**13:45** Fond passieren, Fett grob abschöpfen →
+**14:15** Bräter in den Ofen (3,5–4 Std.); währenddessen Mango-Gel mixen,
+aufräumen, Pause →
+**\~17:00** Kaisergranat antauen, Köpfe ab, Karkassen-Reduktion auf dem Herd
+(\~45 Min.) →
+**\~18:15** Bräter aus dem Ofen, 1–1,5 Std. abkühlen →
+**\~19:45** Bräter kalt stellen (Balkon oder Kühlschrank).
+Aktiv sind das \~3,5 Std., verteilt auf knapp 10 Std. **Spätester Start fürs
+Knochenrösten ist \~12:00 Uhr** — danach steht der Bräter erst nach 22 Uhr kalt.
+Ventile bei Verzug: Kräuteröl und Kaffee-Crumble auf den Vormittag des Tages
+schieben (der 10-Uhr-Block ist dünn), Trockenware und Verjus schon in der Woche
+einkaufen, sodass am Morgen nur Metzger und Frischware anstehen.
+
 **Takt am Abend:** Gerechnet mit realistischen Essenszeiten — Gang 1 steht
 \~19:07 auf dem Tisch, Gang 2 \~19:35 (mit Brot und Sauce wird 20–25 Min.
 gegessen), Gang 3 \~20:15–20:20, Gang 4 \~21:30. Zwischen Gang 2 und 3 liegen
@@ -1040,8 +1073,8 @@ gekoppelte Bräterzone rechts, Jus und Rosenkohlblätter auf den kleinen Feldern
 links.
 
 **Logistik (November):** Balkon oder Keller taugen bei 2–7 °C als
-Zweitkühlschrank — für den geschlossenen Bräter (T-1 über Nacht), den Fond
-(T-2), das Püree zum Abkühlen und die Getränke. Thermometer hinlegen; über 7 °C
+Zweitkühlschrank — für den geschlossenen Bräter (T-1 über Nacht), das Püree
+zum Abkühlen und die Getränke. Thermometer hinlegen; über 7 °C
 gehört alles in den Kühlschrank. Der Kühlschrank selbst bleibt so frei für
 Kaisergranat, Jus, Tomatenwasser und Parfait-Temperieren. Gefrierfach: vorab
 prüfen, ob 5 Coup-Teller hineinpassen (Gang 4), und rechtzeitig Eiswürfel
@@ -1062,11 +1095,11 @@ vorfrieren.
       prüfen (Saft durch den Kaffeefilter)
 - [ ] Metzger-Bestellung: 1,6–2 kg Ochsenbacken (5–6 Stück), 1 kg Kalbsknochen
       (Gelenk-/Sandknochen, **walnussgroß gesägt**, keine Markknochen), 500 g
-      Ochsenschwanz in Scheiben — Abholung spätestens T-2 vormittags
+      Ochsenschwanz in Scheiben — Abholung am T-2 oder am T-1 früh
 - [ ] Equipment prüfen: 3 saubere Passiertücher, 2 Shaker/Schraubgläser, kleine
       Thermoskanne (0,35–0,5 L), Eiswürfel-Vorrat, TK-Platz für 5 Coup-Teller,
       Balkon/Keller als Zweitkühlschrank
-- [ ] Jus ohne Alkohol: Balance am fertigen Fond (T-2) und an der Jus (am Tag)
+- [ ] Jus ohne Alkohol: Balance am fertigen Fond (T-1) und an der Jus (am Tag)
       abschmecken — kein eigener Testlauf mehr nötig
 - [ ] Brot: Sauerteigbrot am Tag beim Bäcker (ggf. vorbestellen) oder
       Vollkornbrötchen aus dem Vorrat
@@ -1129,9 +1162,13 @@ vorfrieren.
   Karkassen-Reduktion in der Beurre blanc; Gang 3 ohne Sellerie-Chips, dafür
   Meerrettich, Essig in der Jus und Nussbutter im Püree; Brot und Butter am
   Tisch. Leitlinie aus dem Hochzeitstagsmenü: Aufwand ≠ Wow.
-- **Fond am T-2, Schmoren am T-1:** Die Backen schmoren im braunen Fond aus dem
-  Schnellkochtopf statt in Wasser; Schmorflüssigkeit = Jus. Mehr Körper, der
-  Bräter gehört den Backen allein, und die Arbeit verteilt sich auf zwei Tage.
+- **Fond und Schmoren beide am T-1 (12/2026, vorher Fond am T-2):** Die Backen
+  schmoren im braunen Fond aus dem Schnellkochtopf statt in Wasser;
+  Schmorflüssigkeit = Jus. Mehr Körper, der Bräter gehört den Backen allein. Am
+  T-2 ist keine Kochzeit, deshalb geht der Fond heiß direkt in den Bräter. Das
+  Abheben des Fettdeckels vom kalten Fond entfällt: heiß wird nur grob
+  abgeschöpft, gründlich entfettet wird am Tag vom kalten Gelee — dort landet
+  das Fett aus Fond und Backen ohnehin gemeinsam.
 - **Durchwärmen im Ofen während Gang 2, Glasieren auf dem Herd (Ablauf-Review
   11/2026):** Der zugedeckte Bräter geht beim Servieren von Gang 2 bei 135 °C in
   den Ofen und bringt den Kern ohne Aufsicht auf ≥ 70 °C; auf dem Herd wird nur

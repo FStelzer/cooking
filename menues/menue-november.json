@@ -2362,7 +2362,7 @@
               "type": "markdown",
               "title": "Teller-Logik",
               "level": "bold",
-              "markdown": "**Teller-Logik:** Ochsenbacke wird am Vortag im Ganzen geschmort und kühlt **in\nder Schmorflüssigkeit** aus. Am Tag wird sie portioniert; am Abend zieht sie\nzugedeckt in der Jus im Ofen auf ≥ 70 °C Kern durch, während Gang 2 gegessen\nwird, und wird danach auf dem Herd nur noch offen glasiert. Damit ist die\nSchwangerschafts-Regel „durch“ erfüllt, ohne dass das Fleisch austrocknet. Backe\nist mager, aber extrem kollagenreich: Sie wird „löffelzart“ und glänzend, ohne\ndass viel Fett auf dem Teller landet. **Die Jus ist komplett alkoholfrei**\n(Verjus + roter Traubensaft statt Rotwein): kein Alkohol im Gericht, auch kein\nverkochter. Seit dem Review 11/2026 ist die Jus zweistufig: Am T-2 entsteht im\nSchnellkochtopf ein brauner Fond aus Kalbsknochen und Ochsenschwanz, am T-1\nschmoren die Backen **in diesem Fond** statt in Wasser — mehr Körper, mehr\nTiefe, und der Bräter gehört den Backen allein. Der Teller wäre ohne Gegenpol\nweich, süßlich und braun (Backe, Milch-Püree, Traubensaft-Jus); deshalb\n**frisch geriebener Meerrettich** über der Backe, ein paar Tropfen Essig in der\nJus und Nussbutter im Püree. Rosenkohl zweigleisig (kross UND knallgrün geht\nnicht im selben Blatt): die frittierten Blätter liefern Crunch und Bitternote.\nDie Sellerie-Chips sind gestrichen (Aufwand ≠ Wow, Sellerie ist schon das Püree).",
+              "markdown": "**Teller-Logik:** Ochsenbacke wird am Vortag im Ganzen geschmort und kühlt **in\nder Schmorflüssigkeit** aus. Am Tag wird sie portioniert; am Abend zieht sie\nzugedeckt in der Jus im Ofen auf ≥ 70 °C Kern durch, während Gang 2 gegessen\nwird, und wird danach auf dem Herd nur noch offen glasiert. Damit ist die\nSchwangerschafts-Regel „durch“ erfüllt, ohne dass das Fleisch austrocknet. Backe\nist mager, aber extrem kollagenreich: Sie wird „löffelzart“ und glänzend, ohne\ndass viel Fett auf dem Teller landet. **Die Jus ist komplett alkoholfrei**\n(Verjus + roter Traubensaft statt Rotwein): kein Alkohol im Gericht, auch kein\nverkochter. Seit dem Review 11/2026 ist die Jus zweistufig: Am T-1 entsteht zuerst im\nSchnellkochtopf ein brauner Fond aus Kalbsknochen und Ochsenschwanz, direkt\ndanach schmoren die Backen **in diesem heißen Fond** statt in Wasser — mehr\nKörper, mehr Tiefe, und der Bräter gehört den Backen allein. Beides läuft am\nselben Tag (am T-2 ist keine Kochzeit); entfettet wird gründlich erst am Tag,\nvom kalten Gelee. Der Teller wäre ohne Gegenpol\nweich, süßlich und braun (Backe, Milch-Püree, Traubensaft-Jus); deshalb\n**frisch geriebener Meerrettich** über der Backe, ein paar Tropfen Essig in der\nJus und Nussbutter im Püree. Rosenkohl zweigleisig (kross UND knallgrün geht\nnicht im selben Blatt): die frittierten Blätter liefern Crunch und Bitternote.\nDie Sellerie-Chips sind gestrichen (Aufwand ≠ Wow, Sellerie ist schon das Püree).",
               "tags": [
                 "teller-logik"
               ]
@@ -2620,31 +2620,40 @@
                       ]
                     },
                     {
-                      "id": "gang-3-fond-passieren-und-kuehlen",
+                      "id": "gang-3-fond-passieren-und-abschoepfen",
                       "label": "5",
-                      "heading": "**5. Fond passieren und kühlen (ca. 10 Min.)**",
-                      "title": "Fond passieren und kühlen",
+                      "heading": "**5. Fond passieren und abschöpfen (ca. 15 Min.)**",
+                      "title": "Fond passieren und abschöpfen",
                       "duration": {
-                        "typical": "PT10M",
-                        "source": "ca. 10 Min.",
+                        "typical": "PT15M",
+                        "source": "ca. 15 Min.",
                         "estimated": true
                       },
-                      "text": "Durch das feine Sieb passieren, das Gemüse nur leicht andrücken. Abkühlen lassen (höchstens 1 Std. bei Raumtemperatur), dann abgedeckt in den Kühlschrank. Ergibt \\~1,3 L. *Das Ochsenschwanz-Fleisch ist jetzt butterzart — gezupft mit Salz der Lohn des Kochs oder ein Abendessen fürs Kind.*",
-                      "action": "Durch das feine Sieb passieren, das Gemüse nur leicht andrücken.",
+                      "text": "Durch das feine Sieb in ein hohes, schmales Gefäß passieren, das Gemüse nur leicht andrücken. 10 Min. stehen lassen, dann mit der Kelle das meiste Fett von der Oberfläche abnehmen — **grob reicht**: Was bleibt, steigt beim Schmoren auf und wird am Tag mit dem kalten Fettdeckel abgehoben (Schritt 9). Der Fond geht heiß direkt in den Bräter. Ergibt \\~1,3 L. *Das Ochsenschwanz-Fleisch ist jetzt butterzart — gezupft mit Salz der Lohn des Kochs oder ein Abendessen fürs Kind.*",
+                      "action": "Durch das feine Sieb in ein hohes, schmales Gefäß passieren, das Gemüse nur leicht andrücken.",
+                      "limits": [
+                        "grob reicht"
+                      ],
                       "why": "Das Ochsenschwanz-Fleisch ist jetzt butterzart — gezupft mit Salz der Lohn des Kochs oder ein Abendessen fürs Kind.",
+                      "timers": [
+                        {
+                          "label": "Fond passieren und abschöpfen",
+                          "duration": {
+                            "typical": "PT10M"
+                          },
+                          "text": "10 Min."
+                        }
+                      ],
                       "ingredients": [],
                       "attention": "active"
                     }
                   ],
-                  "heading": "**Brauner Fond (T-2, ergibt \\~1,3 L, Kühlschrank):**",
-                  "phaseHint": "T-2",
+                  "heading": "**Brauner Fond (T-1 vormittags, ergibt \\~1,3 L, direkt weiterverwenden):**",
+                  "phaseHint": "T-1",
                   "produces": [
                     {
                       "id": "brauner-fond",
-                      "name": "Brauner Fond",
-                      "storage": {
-                        "place": "fridge"
-                      }
+                      "name": "Brauner Fond"
                     }
                   ]
                 },
@@ -2662,11 +2671,13 @@
                         "source": "ca. 25 Min.",
                         "estimated": true
                       },
-                      "text": "1,6–2 kg Ochsenbacken (5–6 Stück) von groben Fett- und Sehnenauflagen befreien. Die feine Silberhaut bleibt dran: Sie hält die Backe beim Schmoren zusammen und lässt sich gegart in Sekunden abziehen. Trockentupfen, rundum mit knapp 1 TL Salz (\\~4–5 g, für alle Backen zusammen) würzen — gern schon am T-2 als Dry-Brine unabgedeckt im Kühlschrank. **Bewusst wenig:** Das Salz wandert beim Schmoren in die Flüssigkeit und konzentriert sich beim Reduzieren am nächsten Tag (s. Profi-Tipps). Bräter auf der gekoppelten Bräterzone, 1 EL Öl, bei hoher Hitze **in 2 Chargen** rundum tief braun anbraten (\\~3–4 Min. pro Seite), herausnehmen. Den Bratsatz mit einer Kelle Fond loskratzen.",
+                      "text": "1,6–2 kg Ochsenbacken (5–6 Stück) von groben Fett- und Sehnenauflagen befreien. Die feine Silberhaut bleibt dran: Sie hält die Backe beim Schmoren zusammen und lässt sich gegart in Sekunden abziehen. Trockentupfen, rundum mit knapp 1 TL Salz (\\~4–5 g, für alle Backen zusammen) würzen — gern schon am T-2 als Dry-Brine unabgedeckt im Kühlschrank. **Bewusst wenig:** Das Salz wandert beim Schmoren in die Flüssigkeit und konzentriert sich beim Reduzieren am nächsten Tag (s. Profi-Tipps). Bräter auf der gekoppelten Bräterzone, 1 EL Öl, bei hoher Hitze **in 2 Chargen** rundum tief braun anbraten (\\~3–4 Min. pro Seite), herausnehmen. Den Bratsatz mit 100 ml Wasser loskratzen und im Bräter lassen. *Zeitlich liegt dieser Schritt im Fenster des Schnellkochtopfs (letzte halbe Stunde Druckgaren bzw. Druckabbau) — der Fond ist dann noch nicht verfügbar, deshalb Wasser.*",
                       "action": "1,6–2 kg Ochsenbacken (5–6 Stück) von groben Fett- und Sehnenauflagen befreien.",
                       "limits": [
                         "in 2 Chargen"
                       ],
+                      "why": "Zeitlich liegt dieser Schritt im Fenster des Schnellkochtopfs (letzte halbe Stunde Druckgaren bzw.",
+                      "rescue": "Druckabbau) — der Fond ist dann noch nicht verfügbar, deshalb Wasser.",
                       "timers": [
                         {
                           "label": "Backen parieren und anbraten",
@@ -2703,6 +2714,14 @@
                             "value": 1.0,
                             "unit": "EL"
                           }
+                        },
+                        {
+                          "ref": "wasser",
+                          "amount": {
+                            "text": "100 ml Wasser",
+                            "value": 100.0,
+                            "unit": "ml"
+                          }
                         }
                       ],
                       "meta": "*jederzeit · Herd*",
@@ -2726,8 +2745,8 @@
                         "source": "3,5–4 Std."
                       },
                       "attention": "passive",
-                      "text": "Vom kalten Fond den Fettdeckel abheben. Backen einlagig in den Bräter, die \\~1,3 L Fond angießen und mit Wasser auffüllen, bis die Backen knapp bedeckt sind. 1 Lorbeerblatt, 3 Zweige Thymian und 4 angedrückte Knoblauchzehen dazu. Aufkochen, Schaum abschöpfen, Deckel drauf, im Ofen bei **140 °C 3,5–4 Std.** schmoren. Nach der Hälfte die Backen wenden. Fertig, wenn sich eine Gabel ohne Widerstand dreht — die Backe soll aber noch ihre Form halten, nicht zerfallen.",
-                      "action": "Vom kalten Fond den Fettdeckel abheben.",
+                      "text": "Backen einlagig in den Bräter, die \\~1,3 L heißen Fond angießen und mit Wasser auffüllen, bis die Backen knapp bedeckt sind. 1 Lorbeerblatt, 3 Zweige Thymian und 4 angedrückte Knoblauchzehen dazu. Aufkochen, Schaum und das restliche Fett von der Oberfläche abschöpfen, Deckel drauf, im Ofen bei **140 °C 3,5–4 Std.** schmoren. Nach der Hälfte die Backen wenden. Fertig, wenn sich eine Gabel ohne Widerstand dreht — die Backe soll aber noch ihre Form halten, nicht zerfallen.",
+                      "action": "Backen einlagig in den Bräter, die \\~1,3 L heißen Fond angießen und mit Wasser auffüllen, bis die Backen knapp bedeckt sind.",
                       "limits": [
                         "140 °C 3,5–4 Std."
                       ],
@@ -2777,7 +2796,7 @@
                           }
                         }
                       ],
-                      "meta": "*nach Fond passieren und kühlen, Backen parieren und anbraten · Ofen 140 °C · fertig wenn die Gabel sich ohne Widerstand dreht*",
+                      "meta": "*nach Fond passieren und abschöpfen, Backen parieren und anbraten · Ofen 140 °C · fertig wenn die Gabel sich ohne Widerstand dreht*",
                       "claims": [
                         {
                           "resource": "oven",
@@ -2789,7 +2808,7 @@
                         "text": "wenn die Gabel sich ohne Widerstand dreht"
                       },
                       "after": [
-                        "step:gang-3-fond-passieren-und-kuehlen",
+                        "step:gang-3-fond-passieren-und-abschoepfen",
                         "step:gang-3-backen-parieren-und-anbraten"
                       ]
                     },
@@ -2822,7 +2841,7 @@
                       ]
                     }
                   ],
-                  "heading": "**Ochsenbacken (T-1, über Nacht in der Schmorflüssigkeit, Kühlschrank):**",
+                  "heading": "**Ochsenbacken (T-1, direkt nach dem Fond, über Nacht in der Schmorflüssigkeit, Kühlschrank):**",
                   "phaseHint": "T-1",
                   "produces": [
                     {
@@ -3626,7 +3645,7 @@
               "type": "markdown",
               "title": "Profi-Tipps",
               "level": "bold",
-              "markdown": "> **Profi-Tipps:**\n> - Backe **in der Schmorflüssigkeit** auskühlen lassen: Heiß herausgenommen\n>   trocknen die Fasern aus, im Gelee bleiben sie saftig.\n> - Silberhaut erst nach dem Schmoren abziehen — roh ist das mühsame Messerarbeit,\n>   gegart geht es in Sekunden.\n> - Salz-Rechnung: Was an den Backen sitzt, wandert beim Schmoren und Auskühlen\n>   zu gut der Hälfte in die Flüssigkeit. Von 12 g (2 TL) wären das 6–8 g — bei\n>   der Reduktion von \\~1,4 L auf 350 ml (4:1) rund 2 % Salz, also versalzen\n>   (gute Jus: 1,0–1,3 %), und beim Glasieren reduziert sie noch weiter. Mit\n>   4–5 g bleibt die Jus bei unter 1 %: frei bis sirupös reduzieren, am Ende\n>   gezielt abschmecken. Die Backe ist dadurch innen mild — das gleichen die\n>   Salzflocken auf der Schnittfläche aus.\n> - Fettdeckel zweimal abheben (Fond am T-1, Schmorflüssigkeit am Tag): Die Jus\n>   soll klar und leicht bleiben.\n> - Chips-Regel: alles, was knuspern soll, bleibt bis zur letzten Sekunde\n>   offen, trocken und ungesalzen.",
+              "markdown": "> **Profi-Tipps:**\n> - Backe **in der Schmorflüssigkeit** auskühlen lassen: Heiß herausgenommen\n>   trocknen die Fasern aus, im Gelee bleiben sie saftig.\n> - Silberhaut erst nach dem Schmoren abziehen — roh ist das mühsame Messerarbeit,\n>   gegart geht es in Sekunden.\n> - Salz-Rechnung: Was an den Backen sitzt, wandert beim Schmoren und Auskühlen\n>   zu gut der Hälfte in die Flüssigkeit. Von 12 g (2 TL) wären das 6–8 g — bei\n>   der Reduktion von \\~1,4 L auf 350 ml (4:1) rund 2 % Salz, also versalzen\n>   (gute Jus: 1,0–1,3 %), und beim Glasieren reduziert sie noch weiter. Mit\n>   4–5 g bleibt die Jus bei unter 1 %: frei bis sirupös reduzieren, am Ende\n>   gezielt abschmecken. Die Backe ist dadurch innen mild — das gleichen die\n>   Salzflocken auf der Schnittfläche aus.\n> - Zweimal entfetten: am T-1 heiß und nur grob (Fond 10 Min. stehen lassen,\n>   Kelle; Rest beim Aufkochen im Bräter), am Tag gründlich vom kalten Gelee.\n>   Der kalte Fettdeckel ist die eigentliche Entfettung — das Abschöpfen davor\n>   hält nur die Fettmenge im Bräter klein, damit über 3,5–4 Std. wenig\n>   emulgiert und die Jus klar und leicht bleibt.\n> - Chips-Regel: alles, was knuspern soll, bleibt bis zur letzten Sekunde\n>   offen, trocken und ungesalzen.",
               "tags": [
                 "profi-tipps"
               ]
@@ -3637,11 +3656,11 @@
               "intro": "**Offen (Testlauf / Beschaffung):**",
               "items": [
                 {
-                  "text": "**Metzger-Bestellung aufgeben** (s. Einkaufsliste): Backen, Kalbsknochen (walnussgroß gesägt), Ochsenschwanz — Abholung spätestens T-2 vormittags. Stückgröße der Backen schwankt stark (250–600 g); TK-Ware 24 h im Kühlschrank auftauen.",
+                  "text": "**Metzger-Bestellung aufgeben** (s. Einkaufsliste): Backen, Kalbsknochen (walnussgroß gesägt), Ochsenschwanz — Abholung am T-2 oder am T-1 früh. Stückgröße der Backen schwankt stark (250–600 g); TK-Ware 24 h im Kühlschrank auftauen.",
                   "checked": false
                 },
                 {
-                  "text": "Jus-Balance: Verjus/Traubensaft 1:1 zu fruchtig-süß? Lässt sich am T-2 am fertigen Fond schon schmecken; Korrektur am Tag über Verjus und Essig.",
+                  "text": "Jus-Balance: Verjus/Traubensaft 1:1 zu fruchtig-süß? Lässt sich am T-1 am fertigen Fond schon schmecken; Korrektur am Tag über Verjus und Essig.",
                   "checked": false
                 },
                 {
@@ -3663,7 +3682,7 @@
               ]
             }
           ],
-          "intro": "*T-2: \\~45 Min. aktiv + \\~2,5 Std. Schnellkochtopf (passiv) — brauner Fond | T-1:\n\\~40 Min. aktiv + 3,5–4 h Schmoren (passiv) + über Nacht in der Schmorflüssigkeit\nkalt | Am Tag: \\~2 Std. verteilt (Entfetten, Jus, Püree, Rosenkohl), 25–30 Min.\nOfen während Gang 2 (passiv) + \\~15 Min. à la minute | Pro Portion: \\~150 g gegarte Backe (Kind ½) | Equipment:\nSchnellkochtopf (6 L), Bräter mit Deckel, Fleischthermometer, Passiertuch, Topf\nzum Frittieren, feine Reibe (Meerrettich)*"
+          "intro": "*T-2: nur Backen salzen (optional) | T-1: \\~45 Min. aktiv + \\~2,5 Std.\nSchnellkochtopf (passiv) — brauner Fond, direkt danach \\~40 Min. aktiv + 3,5–4 h\nSchmoren (passiv) + über Nacht in der Schmorflüssigkeit kalt; von Knochenrösten bis\nBräter im Kühlschrank \\~9,5 Std. | Am Tag: \\~2 Std. verteilt (Entfetten, Jus, Püree, Rosenkohl), 25–30 Min.\nOfen während Gang 2 (passiv) + \\~15 Min. à la minute | Pro Portion: \\~150 g gegarte Backe (Kind ½) | Equipment:\nSchnellkochtopf (6 L), Bräter mit Deckel, Fleischthermometer, Passiertuch, Topf\nzum Frittieren, feine Reibe (Meerrettich)*"
         },
         {
           "id": "gang-4",
@@ -4478,10 +4497,6 @@
           },
           {
             "phase": "t-2",
-            "text": "Metzger-Abholung (vormittags)"
-          },
-          {
-            "phase": "t-2",
             "text": "Auftauen und klären: Tomaten-Püree-Block (Weg A) aus dem Gefrierfach ins Passiertuch (Drip-Thaw braucht 24–48 h!)",
             "steps": [
               "gang-1-auftauen-und-klaeren"
@@ -4490,13 +4505,25 @@
           },
           {
             "phase": "t-2",
-            "text": "Brauner Fond (Knochen rösten, Röstgemüse, Reduktion, 2,5 Std. Schnellkochtopf, über Nacht kalt)",
+            "text": "Metzger-Abholung, falls möglich"
+          },
+          {
+            "phase": "t-2",
+            "text": "Ochsenbacken salzen (Dry-Brine, optional)"
+          },
+          {
+            "phase": "t-1",
+            "text": "Einkauf früh (Metzger, REWE Center)"
+          },
+          {
+            "phase": "t-1",
+            "text": "Brauner Fond (Knochen rösten, Röstgemüse, Reduktion, 2,5 Std. Schnellkochtopf, heiß grob abschöpfen)",
             "steps": [
               "gang-3-knochen-roesten",
               "gang-3-roestgemuese",
               "gang-3-verjus-traubensaft-reduktion",
               "gang-3-fond-druckgaren",
-              "gang-3-fond-passieren-und-kuehlen"
+              "gang-3-fond-passieren-und-abschoepfen"
             ],
             "tasks": [
               "brauner-fond"
@@ -4504,7 +4531,31 @@
             "course": "gang-3"
           },
           {
-            "phase": "t-2",
+            "phase": "t-1",
+            "text": "Ochsenbacken (anbraten, im heißen Fond schmoren 3,5–4 h, in der Flüssigkeit abkühlen lassen, über Nacht kalt stellen)",
+            "steps": [
+              "gang-3-backen-parieren-und-anbraten",
+              "gang-3-schmoren",
+              "gang-3-in-der-fluessigkeit-abkuehlen"
+            ],
+            "tasks": [
+              "ochsenbacken"
+            ],
+            "course": "gang-3"
+          },
+          {
+            "phase": "t-1",
+            "text": "Kaffee-Crumble",
+            "steps": [
+              "gang-4-kaffee-crumble"
+            ],
+            "tasks": [
+              "kaffee-crumble"
+            ],
+            "course": "gang-4"
+          },
+          {
+            "phase": "t-1",
             "text": "Parfait (herstellen, einfrieren)",
             "tasks": [
               "parfait"
@@ -4517,23 +4568,6 @@
               "gang-4-unterheben",
               "gang-4-einfrieren"
             ]
-          },
-          {
-            "phase": "t-2",
-            "text": "Ochsenbacken salzen (Dry-Brine, optional)"
-          },
-          {
-            "phase": "t-1",
-            "text": "Ochsenbacken (anbraten, im Fond schmoren 3,5–4 h, in der Flüssigkeit abkühlen lassen, über Nacht kalt stellen)",
-            "steps": [
-              "gang-3-backen-parieren-und-anbraten",
-              "gang-3-schmoren",
-              "gang-3-in-der-fluessigkeit-abkuehlen"
-            ],
-            "tasks": [
-              "ochsenbacken"
-            ],
-            "course": "gang-3"
           },
           {
             "phase": "t-1",
@@ -4559,17 +4593,6 @@
             "steps": [
               "gang-1-kraeuteroel-mixen"
             ]
-          },
-          {
-            "phase": "t-1",
-            "text": "Kaffee-Crumble",
-            "steps": [
-              "gang-4-kaffee-crumble"
-            ],
-            "tasks": [
-              "kaffee-crumble"
-            ],
-            "course": "gang-4"
           },
           {
             "phase": "t-1",
@@ -4921,7 +4944,7 @@
           }
         ]
       },
-      "note": "*Die Uhrzeit ist nur die Vorgabe: Im Kochmodus lässt sich die Essenszeit verstellen, alle Zeiten wandern mit. Die Abstände sind aus den Schrittdauern gerechnet, noch nicht gekocht — Feinschliff nach den Testläufen.*\n\n**Takt am Abend:** Gerechnet mit realistischen Essenszeiten — Gang 1 steht\n\\~19:07 auf dem Tisch, Gang 2 \\~19:35 (mit Brot und Sauce wird 20–25 Min.\ngegessen), Gang 3 \\~20:15–20:20, Gang 4 \\~21:30. Zwischen Gang 2 und 3 liegen\nam Herd nur noch \\~15 Min. Arbeit.\n\n**Ofen-Plan:** Der Ofen hat am Abend drei Aufgaben nacheinander: ab 18:35 Uhr\n**50–55 °C** für die Teller von Gang 2 (nicht 80 °C, nicht stundenlang); sobald\ndie Teller draußen sind, vorheizen auf **135 °C** für den zugedeckten Bräter, der\nbeim Servieren von Gang 2 hineinkommt (Durchwärmen der Backen, 25–30 Min.), zu Beginn von Gang 3 herunter auf **65–70 °C** für die\nHauptgangteller (Tür kurz offen lassen) und bei Bedarf 2 Min. für die Chips.\nFrittiert wird nachmittags auf dem Herd. **Herd-Plan Gang 3:** Püree zuerst auf\ndem Mittelfeld erwärmen, aufmixen und parken; dann Bräter zum Glasieren auf die\ngekoppelte Bräterzone rechts, Jus und Rosenkohlblätter auf den kleinen Feldern\nlinks.\n\n**Logistik (November):** Balkon oder Keller taugen bei 2–7 °C als\nZweitkühlschrank — für den geschlossenen Bräter (T-1 über Nacht), den Fond\n(T-2), das Püree zum Abkühlen und die Getränke. Thermometer hinlegen; über 7 °C\ngehört alles in den Kühlschrank. Der Kühlschrank selbst bleibt so frei für\nKaisergranat, Jus, Tomatenwasser und Parfait-Temperieren. Gefrierfach: vorab\nprüfen, ob 5 Coup-Teller hineinpassen (Gang 4), und rechtzeitig Eiswürfel\nvorfrieren."
+      "note": "*Die Uhrzeit ist nur die Vorgabe: Im Kochmodus lässt sich die Essenszeit verstellen, alle Zeiten wandern mit. Die Abstände sind aus den Schrittdauern gerechnet, noch nicht gekocht — Feinschliff nach den Testläufen.*\n\n**Takt am T-1:** Fond und Schmoren hängen hintereinander und bestimmen den Tag;\nalles andere passt in die passiven Fenster. Gerechnet mit Einkauf am Morgen\n(Metzger, REWE Center, zurück um 10:00 Uhr):\n**10:00** Ofen 220 °C, Knochen rösten (bis \\~10:55), daneben Röstgemüse und\nVerjus-Traubensaft-Reduktion →\n**11:00** Schnellkochtopf zu (Aufheizen + 2 Std. + Druckabbau, bis \\~13:45); in\ndiesem Fenster ab 11:15 Kaffee-Crumble (der Ofen fällt auf 160 °C), Parfait,\nMango-Gel kochen und Kräuteröl →\n**13:15** Backen parieren und anbraten, Ofen auf 140 °C →\n**13:45** Fond passieren, Fett grob abschöpfen →\n**14:15** Bräter in den Ofen (3,5–4 Std.); währenddessen Mango-Gel mixen,\naufräumen, Pause →\n**\\~17:00** Kaisergranat antauen, Köpfe ab, Karkassen-Reduktion auf dem Herd\n(\\~45 Min.) →\n**\\~18:15** Bräter aus dem Ofen, 1–1,5 Std. abkühlen →\n**\\~19:45** Bräter kalt stellen (Balkon oder Kühlschrank).\nAktiv sind das \\~3,5 Std., verteilt auf knapp 10 Std. **Spätester Start fürs\nKnochenrösten ist \\~12:00 Uhr** — danach steht der Bräter erst nach 22 Uhr kalt.\nVentile bei Verzug: Kräuteröl und Kaffee-Crumble auf den Vormittag des Tages\nschieben (der 10-Uhr-Block ist dünn), Trockenware und Verjus schon in der Woche\neinkaufen, sodass am Morgen nur Metzger und Frischware anstehen.\n\n**Takt am Abend:** Gerechnet mit realistischen Essenszeiten — Gang 1 steht\n\\~19:07 auf dem Tisch, Gang 2 \\~19:35 (mit Brot und Sauce wird 20–25 Min.\ngegessen), Gang 3 \\~20:15–20:20, Gang 4 \\~21:30. Zwischen Gang 2 und 3 liegen\nam Herd nur noch \\~15 Min. Arbeit.\n\n**Ofen-Plan:** Der Ofen hat am Abend drei Aufgaben nacheinander: ab 18:35 Uhr\n**50–55 °C** für die Teller von Gang 2 (nicht 80 °C, nicht stundenlang); sobald\ndie Teller draußen sind, vorheizen auf **135 °C** für den zugedeckten Bräter, der\nbeim Servieren von Gang 2 hineinkommt (Durchwärmen der Backen, 25–30 Min.), zu Beginn von Gang 3 herunter auf **65–70 °C** für die\nHauptgangteller (Tür kurz offen lassen) und bei Bedarf 2 Min. für die Chips.\nFrittiert wird nachmittags auf dem Herd. **Herd-Plan Gang 3:** Püree zuerst auf\ndem Mittelfeld erwärmen, aufmixen und parken; dann Bräter zum Glasieren auf die\ngekoppelte Bräterzone rechts, Jus und Rosenkohlblätter auf den kleinen Feldern\nlinks.\n\n**Logistik (November):** Balkon oder Keller taugen bei 2–7 °C als\nZweitkühlschrank — für den geschlossenen Bräter (T-1 über Nacht), das Püree\nzum Abkühlen und die Getränke. Thermometer hinlegen; über 7 °C\ngehört alles in den Kühlschrank. Der Kühlschrank selbst bleibt so frei für\nKaisergranat, Jus, Tomatenwasser und Parfait-Temperieren. Gefrierfach: vorab\nprüfen, ob 5 Coup-Teller hineinpassen (Gang 4), und rechtzeitig Eiswürfel\nvorfrieren."
     },
     {
       "type": "todo",
@@ -4952,7 +4975,7 @@
           "checked": false
         },
         {
-          "text": "Metzger-Bestellung: 1,6–2 kg Ochsenbacken (5–6 Stück), 1 kg Kalbsknochen (Gelenk-/Sandknochen, **walnussgroß gesägt**, keine Markknochen), 500 g Ochsenschwanz in Scheiben — Abholung spätestens T-2 vormittags",
+          "text": "Metzger-Bestellung: 1,6–2 kg Ochsenbacken (5–6 Stück), 1 kg Kalbsknochen (Gelenk-/Sandknochen, **walnussgroß gesägt**, keine Markknochen), 500 g Ochsenschwanz in Scheiben — Abholung am T-2 oder am T-1 früh",
           "checked": false
         },
         {
@@ -4960,7 +4983,7 @@
           "checked": false
         },
         {
-          "text": "Jus ohne Alkohol: Balance am fertigen Fond (T-2) und an der Jus (am Tag) abschmecken — kein eigener Testlauf mehr nötig",
+          "text": "Jus ohne Alkohol: Balance am fertigen Fond (T-1) und an der Jus (am Tag) abschmecken — kein eigener Testlauf mehr nötig",
           "checked": false
         },
         {
@@ -4985,15 +5008,15 @@
       "type": "markdown",
       "title": "Quellen & Entscheidungen",
       "level": 2,
-      "markdown": "**Gang 1 — Tomatenwasser:**\n- Drip-Thaw-Klärung: [Chef's Garden — Tomato Water](https://chefs-garden.com/recipes/tomato-water-drip-thaw-clarification/)\n- Klassische Klärung, Salz/kg: [LCBO — Tomato Water](https://www.lcbo.com/en/recipe/tomato-water/200705069), [7hauben — Tomatenwasser (Jens Rittmeyer)](https://www.7hauben.com/rezept/tomatenwasser/)\n- Klare Bloody-Mary-Würzung: [Looye — „Ghost of Mary“](https://www.looye.com/en/recipes/clear-bloody-mary), [Cocktails Distilled — Clarified Bloody Mary](https://cocktailsdistilled.com/clarify-bloody-mary/)\n- Kälte dämpft Umami: [Mashed — Ideal Soup Temperature (Chemical Senses 2016)](https://www.mashed.com/707361/science-says-this-is-the-ideal-temperature-for-soup/)\n\n**Gang 2 — Kaisergranat:**\n- Agar-Fluid-Gel (0,8 %, Säure nach dem Kochen): [Amazing Food Made Easy — Agar](https://www.amazingfoodmadeeasy.com/info/modernist-ingredients/more/agar-agar), [eathealthy365 — Fruit Fluid Gel](https://eathealthy365.com/how-to-make-a-basic-fruit-fluid-gel/)\n- Beurre blanc (Ratio, Ausbeute, Temperaturfenster): [Serious Eats — Beurre Blanc](https://www.seriouseats.com/beurre-blanc-recipe), [CooksInfo — Beurre Blanc](https://www.cooksinfo.com/beurre-blanc); Verjus als Wein-Ersatz ist Standard in der alkoholfreien Saucenküche (gleiche Säure/Frucht, kein Ethanol)\n- Garpunkt Schalentiere: [FDA — Safe Minimum Internal Temperatures](https://www.fda.gov/food/buy-store-serve-safe-food/safe-minimum-internal-temperatures) (63 °C / 145 °F für Fisch und Schalentiere, „opak“); Kaisergranat wird über \\~70 °C gummiartig — deshalb Ausstieg bei 60–62 °C mit Carryover\n- Auftauen ohne Kopf und Karkassen-Reduktion (Review 11/2026): Enzyme aus dem Kopf\n  (Hepatopankreas) bauen nach dem Tod das Schwanzfleisch ab — Küchenpraxis bei\n  Kaisergranat und Hummer, keine Einzelquelle; Sud nur kurz ziehen lassen wie in der\n  [Hummerbisque](/gerichte/hummerbisque.md). Aus demselben Grund werden die Köpfe\n  seit dem Ablauf-Review 11/2026 direkt am Vorabend verkocht statt aufgetaut über\n  Nacht gelagert, und nur leicht angeknackt statt ausgepresst (Bitterkeit)\n- Artbezeichnung: Kaisergranat = *Nephrops norvegicus* (auch „Langustine“, „Scampi“); argentinische Rotgarnele (*Pleoticus muelleri*) ist ein anderes Tier\n\n**Gang 3 — Ochsenbacke:**\n- Geschmorte Ochsenbacke (140 °C, \\~3,5 Std., in der Sauce auskühlen, am nächsten Tag entfetten und einkochen): [lecker.de — Geschmorte Ochsenbäcken](https://www.lecker.de/geschmorte-ochsenbaecken-131526.html); Silberhaut/Sehnen: [Grillfürst — Geschmorte Ochsenbäckchen](https://www.grillfuerst.de/magazin/grillrezepte/geschmorte-ochsenbaeckchen/)\n- Jus ohne Alkohol (Traubensaft + Säure, Verjus als 1:1-Ersatz): [Tasting Table — How To Braise Meat Without Wine](https://www.tastingtable.com/1889849/how-to-braise-without-wine/), [Chowhound — Alcohol-Free Substitutes For Red Wine](https://www.chowhound.com/1947125/best-alcohol-free-red-wine-susbtitutes-recipes); Röstgrad und Saucen-Grammatik intern aus `technik/dunkle-bratensauce.md`\n- Brauner Fond im Schnellkochtopf (Review 11/2026): Knochen mit Knorpel und\n  Ochsenschwanz statt Markknochen (Gelatine statt Fett), 2 Std. Hochdruck,\n  Anrösten separat (Geräte-Notiz in CLAUDE.md); Erfahrungswerte, keine Einzelquelle\n- Meerrettich zu geschmortem Rind: klassische Kombination der deutschen und\n  österreichischen Küche (vgl. Apfelkren im [Tafelspitz](/gerichte/tafelspitz.md))\n- Wechsel Lamm → Ochsenbacke (11/2026): Lamm gab es gerade erst ([Lamm-Kleftiko](/gerichte/lamm-kleftiko.md), 10/2026); Backe ist magerer als Lammschulter oder Short Ribs und entlastet die Fett-Bilanz des Menüs\n- Selleriepüree in Milch: [küchegemacht — Selleriepüree](https://kuechegemacht.de/rezepte/selleriepueree-rezept/)\n- Nussbutter im Püree: Baustein „Beurre noisette“ in `technik/mini-projekte.md`\n- Rosenkohl-Chips frittiert: [Saveur — Fried Brussels Sprout Chips](https://www.saveur.com/article/Recipes/Fried-Brussel-Sprout-Chips-with-Sweet-Chili-Sauce)\n- Schwangerschaft: Kerntemperatur ≥ 70 °C, kein Alkohol in der Jus → [Leitfaden](/schwangerschaft/leitfaden.md)\n\n**Gang 4 — Parfait:**\n- Pâte à bombe & Falttechnik: [Kitchen Projects #34 — All About Parfait (Nicola Lamb)](https://kitchenprojects.substack.com/p/kitchen-project-34-all-about-parfait)\n- PAC/Gefrierpunkt (Dextrose \\~190 vs. Saccharose 100): [Eisfunke — Freezing Point Depression](https://www.eisfunke.com/notes/freezing-point-depression); Dextrose-Stellschraube intern aus [Schokoladeneis](/eis/schokoladeneis-dunkel.md)\n- Espresso-Martini-Schaum: [The Double Strainer — Espresso Martini Guide](https://www.thedoublestrainer.com/post/espresso-martini-the-complete-recipe-technique-and-foam-troubleshooting-guide)\n- Caffè shakerato: italienischer Standard (Espresso + Zuckersirup auf Eis, hart geshakt, ohne Eis serviert) — keine Einzelquelle nötig\n- Kakaonib-Streusel: [Videri Chocolate Factory — Cocoa Nib Streusel](https://viderichocolatefactory.com/blog/recipie-cocoa-nib-streusel)\n\n**Zentrale Entscheidungen:**\n- **Umbau statt Sonderportionen (09/2026):** Schwangerschaft + GDM der Frau\n  → Kaisergranat statt Jakobsmuschel (durchgegart ohne Verlust), Schmorgericht\n  statt Karree (durch ≥ 70 °C, entlastet zugleich den Abend), Alkohol nur noch\n  im optionalen Schuss (das Konzept trug das schon), Verjus-Beurre-blanc und\n  Decaf durchgehend für alle.\n- **Review 11/2026 — weniger Bausteine, mehr Produkt:** Gang 2 ohne\n  Ziegenkäse-Praline und Walnusscrumble (lenkten vom Kaisergranat ab), dafür\n  Karkassen-Reduktion in der Beurre blanc; Gang 3 ohne Sellerie-Chips, dafür\n  Meerrettich, Essig in der Jus und Nussbutter im Püree; Brot und Butter am\n  Tisch. Leitlinie aus dem Hochzeitstagsmenü: Aufwand ≠ Wow.\n- **Fond am T-2, Schmoren am T-1:** Die Backen schmoren im braunen Fond aus dem\n  Schnellkochtopf statt in Wasser; Schmorflüssigkeit = Jus. Mehr Körper, der\n  Bräter gehört den Backen allein, und die Arbeit verteilt sich auf zwei Tage.\n- **Durchwärmen im Ofen während Gang 2, Glasieren auf dem Herd (Ablauf-Review\n  11/2026):** Der zugedeckte Bräter geht beim Servieren von Gang 2 bei 135 °C in\n  den Ofen und bringt den Kern ohne Aufsicht auf ≥ 70 °C; auf dem Herd wird nur\n  noch 4–5 Min. offen lackiert. Vorher lief beides auf dem Herd — zu lang\n  (real 20–30 Min.) und zeitgleich mit Püree, Jus und Rosenkohl der Stresspeak\n  des Abends.\n- **Backen nur mit 4–5 g Salz (Ablauf-Review 11/2026):** 12 g hätten die auf\n  350 ml reduzierte Jus auf rund 2 % Salz gebracht; gesalzen wird jetzt am Ende.\n- **Rosenkohl-Chips frittiert statt Ofen, und schon am Nachmittag:** krosser, der\n  Ofen bleibt frei; früh frittiert steht weder Geruch noch heißes Öl im Raum,\n  wenn die Gäste kommen.\n- **Karkassen-Reduktion am Vorabend, Schwänze erst nachmittags auslösen:** Die\n  Köpfe liegen nie aufgetaut herum, das ausgelöste Fleisch nur \\~3 Std.\n- **Espresso aus der Kapselmaschine:** echte Crema für den Schaum, 3–4 Bezüge in\n  \\~90 Sek.; Mokka-Kanne als Alternative dokumentiert.\n- **Zucker im Parfait 70 g + 25 g Dextrose:** Kälte dämpft Süße\n  überproportional; ohne Alkohol übernimmt die Dextrose die Gefrierpunkt-\n  Senkung des früheren Wodka/Kahlúa-Anteils — teilweise, nicht ganz, deshalb\n  temperieren.\n- **Ein kombinierter Einkauf statt Listen pro Gang:** Export-Buttons der Site\n  hängen an `## Einkaufsliste` + Laden-Gruppen; Gang-Zuordnung steht am Posten.",
+      "markdown": "**Gang 1 — Tomatenwasser:**\n- Drip-Thaw-Klärung: [Chef's Garden — Tomato Water](https://chefs-garden.com/recipes/tomato-water-drip-thaw-clarification/)\n- Klassische Klärung, Salz/kg: [LCBO — Tomato Water](https://www.lcbo.com/en/recipe/tomato-water/200705069), [7hauben — Tomatenwasser (Jens Rittmeyer)](https://www.7hauben.com/rezept/tomatenwasser/)\n- Klare Bloody-Mary-Würzung: [Looye — „Ghost of Mary“](https://www.looye.com/en/recipes/clear-bloody-mary), [Cocktails Distilled — Clarified Bloody Mary](https://cocktailsdistilled.com/clarify-bloody-mary/)\n- Kälte dämpft Umami: [Mashed — Ideal Soup Temperature (Chemical Senses 2016)](https://www.mashed.com/707361/science-says-this-is-the-ideal-temperature-for-soup/)\n\n**Gang 2 — Kaisergranat:**\n- Agar-Fluid-Gel (0,8 %, Säure nach dem Kochen): [Amazing Food Made Easy — Agar](https://www.amazingfoodmadeeasy.com/info/modernist-ingredients/more/agar-agar), [eathealthy365 — Fruit Fluid Gel](https://eathealthy365.com/how-to-make-a-basic-fruit-fluid-gel/)\n- Beurre blanc (Ratio, Ausbeute, Temperaturfenster): [Serious Eats — Beurre Blanc](https://www.seriouseats.com/beurre-blanc-recipe), [CooksInfo — Beurre Blanc](https://www.cooksinfo.com/beurre-blanc); Verjus als Wein-Ersatz ist Standard in der alkoholfreien Saucenküche (gleiche Säure/Frucht, kein Ethanol)\n- Garpunkt Schalentiere: [FDA — Safe Minimum Internal Temperatures](https://www.fda.gov/food/buy-store-serve-safe-food/safe-minimum-internal-temperatures) (63 °C / 145 °F für Fisch und Schalentiere, „opak“); Kaisergranat wird über \\~70 °C gummiartig — deshalb Ausstieg bei 60–62 °C mit Carryover\n- Auftauen ohne Kopf und Karkassen-Reduktion (Review 11/2026): Enzyme aus dem Kopf\n  (Hepatopankreas) bauen nach dem Tod das Schwanzfleisch ab — Küchenpraxis bei\n  Kaisergranat und Hummer, keine Einzelquelle; Sud nur kurz ziehen lassen wie in der\n  [Hummerbisque](/gerichte/hummerbisque.md). Aus demselben Grund werden die Köpfe\n  seit dem Ablauf-Review 11/2026 direkt am Vorabend verkocht statt aufgetaut über\n  Nacht gelagert, und nur leicht angeknackt statt ausgepresst (Bitterkeit)\n- Artbezeichnung: Kaisergranat = *Nephrops norvegicus* (auch „Langustine“, „Scampi“); argentinische Rotgarnele (*Pleoticus muelleri*) ist ein anderes Tier\n\n**Gang 3 — Ochsenbacke:**\n- Geschmorte Ochsenbacke (140 °C, \\~3,5 Std., in der Sauce auskühlen, am nächsten Tag entfetten und einkochen): [lecker.de — Geschmorte Ochsenbäcken](https://www.lecker.de/geschmorte-ochsenbaecken-131526.html); Silberhaut/Sehnen: [Grillfürst — Geschmorte Ochsenbäckchen](https://www.grillfuerst.de/magazin/grillrezepte/geschmorte-ochsenbaeckchen/)\n- Jus ohne Alkohol (Traubensaft + Säure, Verjus als 1:1-Ersatz): [Tasting Table — How To Braise Meat Without Wine](https://www.tastingtable.com/1889849/how-to-braise-without-wine/), [Chowhound — Alcohol-Free Substitutes For Red Wine](https://www.chowhound.com/1947125/best-alcohol-free-red-wine-susbtitutes-recipes); Röstgrad und Saucen-Grammatik intern aus `technik/dunkle-bratensauce.md`\n- Brauner Fond im Schnellkochtopf (Review 11/2026): Knochen mit Knorpel und\n  Ochsenschwanz statt Markknochen (Gelatine statt Fett), 2 Std. Hochdruck,\n  Anrösten separat (Geräte-Notiz in CLAUDE.md); Erfahrungswerte, keine Einzelquelle\n- Meerrettich zu geschmortem Rind: klassische Kombination der deutschen und\n  österreichischen Küche (vgl. Apfelkren im [Tafelspitz](/gerichte/tafelspitz.md))\n- Wechsel Lamm → Ochsenbacke (11/2026): Lamm gab es gerade erst ([Lamm-Kleftiko](/gerichte/lamm-kleftiko.md), 10/2026); Backe ist magerer als Lammschulter oder Short Ribs und entlastet die Fett-Bilanz des Menüs\n- Selleriepüree in Milch: [küchegemacht — Selleriepüree](https://kuechegemacht.de/rezepte/selleriepueree-rezept/)\n- Nussbutter im Püree: Baustein „Beurre noisette“ in `technik/mini-projekte.md`\n- Rosenkohl-Chips frittiert: [Saveur — Fried Brussels Sprout Chips](https://www.saveur.com/article/Recipes/Fried-Brussel-Sprout-Chips-with-Sweet-Chili-Sauce)\n- Schwangerschaft: Kerntemperatur ≥ 70 °C, kein Alkohol in der Jus → [Leitfaden](/schwangerschaft/leitfaden.md)\n\n**Gang 4 — Parfait:**\n- Pâte à bombe & Falttechnik: [Kitchen Projects #34 — All About Parfait (Nicola Lamb)](https://kitchenprojects.substack.com/p/kitchen-project-34-all-about-parfait)\n- PAC/Gefrierpunkt (Dextrose \\~190 vs. Saccharose 100): [Eisfunke — Freezing Point Depression](https://www.eisfunke.com/notes/freezing-point-depression); Dextrose-Stellschraube intern aus [Schokoladeneis](/eis/schokoladeneis-dunkel.md)\n- Espresso-Martini-Schaum: [The Double Strainer — Espresso Martini Guide](https://www.thedoublestrainer.com/post/espresso-martini-the-complete-recipe-technique-and-foam-troubleshooting-guide)\n- Caffè shakerato: italienischer Standard (Espresso + Zuckersirup auf Eis, hart geshakt, ohne Eis serviert) — keine Einzelquelle nötig\n- Kakaonib-Streusel: [Videri Chocolate Factory — Cocoa Nib Streusel](https://viderichocolatefactory.com/blog/recipie-cocoa-nib-streusel)\n\n**Zentrale Entscheidungen:**\n- **Umbau statt Sonderportionen (09/2026):** Schwangerschaft + GDM der Frau\n  → Kaisergranat statt Jakobsmuschel (durchgegart ohne Verlust), Schmorgericht\n  statt Karree (durch ≥ 70 °C, entlastet zugleich den Abend), Alkohol nur noch\n  im optionalen Schuss (das Konzept trug das schon), Verjus-Beurre-blanc und\n  Decaf durchgehend für alle.\n- **Review 11/2026 — weniger Bausteine, mehr Produkt:** Gang 2 ohne\n  Ziegenkäse-Praline und Walnusscrumble (lenkten vom Kaisergranat ab), dafür\n  Karkassen-Reduktion in der Beurre blanc; Gang 3 ohne Sellerie-Chips, dafür\n  Meerrettich, Essig in der Jus und Nussbutter im Püree; Brot und Butter am\n  Tisch. Leitlinie aus dem Hochzeitstagsmenü: Aufwand ≠ Wow.\n- **Fond und Schmoren beide am T-1 (12/2026, vorher Fond am T-2):** Die Backen\n  schmoren im braunen Fond aus dem Schnellkochtopf statt in Wasser;\n  Schmorflüssigkeit = Jus. Mehr Körper, der Bräter gehört den Backen allein. Am\n  T-2 ist keine Kochzeit, deshalb geht der Fond heiß direkt in den Bräter. Das\n  Abheben des Fettdeckels vom kalten Fond entfällt: heiß wird nur grob\n  abgeschöpft, gründlich entfettet wird am Tag vom kalten Gelee — dort landet\n  das Fett aus Fond und Backen ohnehin gemeinsam.\n- **Durchwärmen im Ofen während Gang 2, Glasieren auf dem Herd (Ablauf-Review\n  11/2026):** Der zugedeckte Bräter geht beim Servieren von Gang 2 bei 135 °C in\n  den Ofen und bringt den Kern ohne Aufsicht auf ≥ 70 °C; auf dem Herd wird nur\n  noch 4–5 Min. offen lackiert. Vorher lief beides auf dem Herd — zu lang\n  (real 20–30 Min.) und zeitgleich mit Püree, Jus und Rosenkohl der Stresspeak\n  des Abends.\n- **Backen nur mit 4–5 g Salz (Ablauf-Review 11/2026):** 12 g hätten die auf\n  350 ml reduzierte Jus auf rund 2 % Salz gebracht; gesalzen wird jetzt am Ende.\n- **Rosenkohl-Chips frittiert statt Ofen, und schon am Nachmittag:** krosser, der\n  Ofen bleibt frei; früh frittiert steht weder Geruch noch heißes Öl im Raum,\n  wenn die Gäste kommen.\n- **Karkassen-Reduktion am Vorabend, Schwänze erst nachmittags auslösen:** Die\n  Köpfe liegen nie aufgetaut herum, das ausgelöste Fleisch nur \\~3 Std.\n- **Espresso aus der Kapselmaschine:** echte Crema für den Schaum, 3–4 Bezüge in\n  \\~90 Sek.; Mokka-Kanne als Alternative dokumentiert.\n- **Zucker im Parfait 70 g + 25 g Dextrose:** Kälte dämpft Süße\n  überproportional; ohne Alkohol übernimmt die Dextrose die Gefrierpunkt-\n  Senkung des früheren Wodka/Kahlúa-Anteils — teilweise, nicht ganz, deshalb\n  temperieren.\n- **Ein kombinierter Einkauf statt Listen pro Gang:** Export-Buttons der Site\n  hängen an `## Einkaufsliste` + Laden-Gruppen; Gang-Zuordnung steht am Posten.",
       "tags": [
         "quellen"
       ]
     }
   ],
   "derived": {
-    "generatedAt": "2026-11-26T14:43:24Z",
-    "sourceHash": "a43a5c5778406e7a",
+    "generatedAt": "2026-12-18T14:56:56Z",
+    "sourceHash": "d778e7b8f92a847c",
     "quantities": [
       {
         "ingredient": "verjus",
@@ -6294,9 +6317,9 @@
       {
         "ingredient": "wasser",
         "total": {
-          "text": "2095–2110 ml",
-          "value": 2095.0,
-          "max": 2110.0,
+          "text": "2195–2210 ml",
+          "value": 2195.0,
+          "max": 2210.0,
           "unit": "ml",
           "approx": false
         },
@@ -6304,6 +6327,7 @@
           "mango-gel": "2 EL Wasser",
           "karkassen-reduktion": "400 ml kaltem Wasser",
           "brauner-fond": "100 ml Wasser + 1,5 L kaltes Wasser",
+          "ochsenbacken": "100 ml Wasser",
           "ochsenbacke-und-service": "50 ml Wasser + 1–2 EL Wasser"
         },
         "perCourse": {
@@ -6314,9 +6338,9 @@
             "unit": "ml"
           },
           "gang-3": {
-            "text": "1665–1680 ml",
-            "value": 1665.0,
-            "max": 1680.0,
+            "text": "1765–1780 ml",
+            "value": 1765.0,
+            "max": 1780.0,
             "unit": "ml"
           }
         }
@@ -7297,13 +7321,13 @@
             "ingredient": "wasser",
             "name": "Wasser",
             "need": {
-              "text": "2095–2110 ml",
-              "value": 2095.0,
-              "max": 2110.0,
+              "text": "2195–2210 ml",
+              "value": 2195.0,
+              "max": 2210.0,
               "unit": "ml",
               "approx": false
             },
-            "display": "2095–2110 ml",
+            "display": "2195–2210 ml",
             "inStock": false,
             "pantry": true
           }
