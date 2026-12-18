@@ -613,14 +613,27 @@ gezupft mit Salz der Lohn des Kochs oder ein Abendessen fürs Kind.*
 1,6–2 kg Ochsenbacken (5–6 Stück) von groben Fett- und Sehnenauflagen befreien. Die
 feine Silberhaut bleibt dran: Sie hält die Backe beim Schmoren zusammen und lässt sich
 gegart in Sekunden abziehen. Trockentupfen, rundum mit knapp 1 TL Salz (\~4–5 g,
-für alle Backen zusammen) würzen — gern schon am T-2 als Dry-Brine unabgedeckt im
-Kühlschrank. **Bewusst wenig:** Das Salz wandert beim Schmoren in die Flüssigkeit
+für alle Backen zusammen, auf der Feinwaage abgewogen) würzen — am besten schon
+am T-2 als Dry-Brine (s. Kasten unten), dann am T-1 **nicht nachsalzen**.
+**Bewusst wenig:** Das Salz wandert beim Schmoren in die Flüssigkeit
 und konzentriert sich beim Reduzieren am nächsten Tag (s. Profi-Tipps). Bräter auf der gekoppelten
 Bräterzone, 1 EL Öl, bei hoher Hitze **in 2 Chargen** rundum tief braun anbraten
 (\~3–4 Min. pro Seite), herausnehmen. Den Bratsatz mit 100 ml Wasser loskratzen
 und im Bräter lassen. *Zeitlich liegt dieser Schritt im Fenster des
 Schnellkochtopfs (letzte halbe Stunde Druckgaren bzw. Druckabbau) — der Fond ist
 dann noch nicht verfügbar, deshalb Wasser.*
+
+> **Dry-Brine am T-2 (optional, spart am T-1 das Parieren):** Backen wie oben
+> parieren und trockentupfen, das abgewogene Salz aus etwas Höhe gleichmäßig über
+> alle Seiten streuen — es sieht nach sehr wenig aus, das stimmt so. Einlagig, ohne
+> dass sich die Stücke berühren, auf ein Gitter über einem Blech legen und
+> **unabgedeckt auf die unterste Kühlschrankebene** stellen (≤ 4 °C; nichts
+> Offenes darunter oder direkt daneben, vor allem nicht das abtropfende
+> Tomatenwasser, das roh serviert wird — das gehört eine Ebene höher). Am T-1
+> nicht abwaschen und nicht nachsalzen, nur bei Bedarf kurz abtupfen und direkt
+> anbraten. Die Oberfläche wird dunkler und leicht ledrig: normal und gewollt,
+> sie bräunt dadurch schneller und tiefer. Bei dieser kleinen Salzmenge ist die
+> trockene Oberfläche der Hauptgewinn, nicht die Würzung im Inneren.
 
 **7. Schmoren (3,5–4 Std., passiv)**
 *nach Fond passieren und abschöpfen, Backen parieren und anbraten · Ofen 140 °C · fertig wenn die Gabel sich ohne Widerstand dreht*
@@ -1013,7 +1026,7 @@ Gang 2 (fällt reichlich an) + Kugel Vanilleeis (gekauft).
 **Vortage:**
 - Saison-Teil (erledigt 09/2026): Tomaten salzen · Kurz mixen · Weg A: Püree einfrieren · Weg B: abtropfen und einfrieren
 - T-2: Auftauen und klären: Tomaten-Püree-Block (Weg A) aus dem Gefrierfach ins Passiertuch
-  (Drip-Thaw braucht 24–48 h!) · Metzger-Abholung, falls möglich · Ochsenbacken salzen (Dry-Brine, optional)
+  (Drip-Thaw braucht 24–48 h!) · Metzger-Abholung, falls möglich · Ochsenbacken parieren und salzen (Dry-Brine, optional: offen auf dem Gitter, unterste Kühlschrankebene)
 - T-1: Einkauf früh (Metzger, REWE Center) · Brauner Fond (Knochen rösten, Röstgemüse, Reduktion, 2,5 Std. Schnellkochtopf,
   heiß grob abschöpfen) · Ochsenbacken (anbraten, im heißen Fond schmoren 3,5–4 h, in der Flüssigkeit abkühlen lassen, über Nacht kalt stellen) ·
   Kaffee-Crumble · Parfait (herstellen, einfrieren) · Mango-Gel · Kräuteröl · Weg B: Tomatenwasser in den Kühlschrank zum Auftauen

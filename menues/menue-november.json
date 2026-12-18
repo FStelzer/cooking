@@ -2671,13 +2671,13 @@
                         "source": "ca. 25 Min.",
                         "estimated": true
                       },
-                      "text": "1,6–2 kg Ochsenbacken (5–6 Stück) von groben Fett- und Sehnenauflagen befreien. Die feine Silberhaut bleibt dran: Sie hält die Backe beim Schmoren zusammen und lässt sich gegart in Sekunden abziehen. Trockentupfen, rundum mit knapp 1 TL Salz (\\~4–5 g, für alle Backen zusammen) würzen — gern schon am T-2 als Dry-Brine unabgedeckt im Kühlschrank. **Bewusst wenig:** Das Salz wandert beim Schmoren in die Flüssigkeit und konzentriert sich beim Reduzieren am nächsten Tag (s. Profi-Tipps). Bräter auf der gekoppelten Bräterzone, 1 EL Öl, bei hoher Hitze **in 2 Chargen** rundum tief braun anbraten (\\~3–4 Min. pro Seite), herausnehmen. Den Bratsatz mit 100 ml Wasser loskratzen und im Bräter lassen. *Zeitlich liegt dieser Schritt im Fenster des Schnellkochtopfs (letzte halbe Stunde Druckgaren bzw. Druckabbau) — der Fond ist dann noch nicht verfügbar, deshalb Wasser.*",
+                      "text": "1,6–2 kg Ochsenbacken (5–6 Stück) von groben Fett- und Sehnenauflagen befreien. Die feine Silberhaut bleibt dran: Sie hält die Backe beim Schmoren zusammen und lässt sich gegart in Sekunden abziehen. Trockentupfen, rundum mit knapp 1 TL Salz (\\~4–5 g, für alle Backen zusammen, auf der Feinwaage abgewogen) würzen — am besten schon am T-2 als Dry-Brine (s. Kasten unten), dann am T-1 **nicht nachsalzen**.\n**Bewusst wenig:** Das Salz wandert beim Schmoren in die Flüssigkeit und konzentriert sich beim Reduzieren am nächsten Tag (s. Profi-Tipps). Bräter auf der gekoppelten Bräterzone, 1 EL Öl, bei hoher Hitze **in 2 Chargen** rundum tief braun anbraten (\\~3–4 Min. pro Seite), herausnehmen. Den Bratsatz mit 100 ml Wasser loskratzen und im Bräter lassen. *Zeitlich liegt dieser Schritt im Fenster des Schnellkochtopfs (letzte halbe Stunde Druckgaren bzw. Druckabbau) — der Fond ist dann noch nicht verfügbar, deshalb Wasser.*\n\n> **Dry-Brine am T-2 (optional, spart am T-1 das Parieren):** Backen wie oben\n> parieren und trockentupfen, das abgewogene Salz aus etwas Höhe gleichmäßig über\n> alle Seiten streuen — es sieht nach sehr wenig aus, das stimmt so. Einlagig, ohne\n> dass sich die Stücke berühren, auf ein Gitter über einem Blech legen und\n> **unabgedeckt auf die unterste Kühlschrankebene** stellen (≤ 4 °C; nichts\n> Offenes darunter oder direkt daneben, vor allem nicht das abtropfende\n> Tomatenwasser, das roh serviert wird — das gehört eine Ebene höher). Am T-1\n> nicht abwaschen und nicht nachsalzen, nur bei Bedarf kurz abtupfen und direkt\n> anbraten. Die Oberfläche wird dunkler und leicht ledrig: normal und gewollt,\n> sie bräunt dadurch schneller und tiefer. Bei dieser kleinen Salzmenge ist die\n> trockene Oberfläche der Hauptgewinn, nicht die Würzung im Inneren.",
                       "action": "1,6–2 kg Ochsenbacken (5–6 Stück) von groben Fett- und Sehnenauflagen befreien.",
                       "limits": [
-                        "in 2 Chargen"
+                        "nicht nachsalzen",
+                        "in 2 Chargen",
+                        "unabgedeckt auf die unterste Kühlschrankebene"
                       ],
-                      "why": "Zeitlich liegt dieser Schritt im Fenster des Schnellkochtopfs (letzte halbe Stunde Druckgaren bzw.",
-                      "rescue": "Druckabbau) — der Fond ist dann noch nicht verfügbar, deshalb Wasser.",
                       "timers": [
                         {
                           "label": "Backen parieren und anbraten",
@@ -2687,6 +2687,13 @@
                             "estimated": true
                           },
                           "text": "\\~3–4 Min."
+                        }
+                      ],
+                      "temps": [
+                        {
+                          "kind": "ziel",
+                          "text": "≤ 4 °C",
+                          "value": 4
                         }
                       ],
                       "ingredients": [
@@ -4509,7 +4516,7 @@
           },
           {
             "phase": "t-2",
-            "text": "Ochsenbacken salzen (Dry-Brine, optional)"
+            "text": "Ochsenbacken parieren und salzen (Dry-Brine, optional: offen auf dem Gitter, unterste Kühlschrankebene)"
           },
           {
             "phase": "t-1",
@@ -5015,8 +5022,8 @@
     }
   ],
   "derived": {
-    "generatedAt": "2026-12-18T14:56:56Z",
-    "sourceHash": "d778e7b8f92a847c",
+    "generatedAt": "2026-12-18T14:59:53Z",
+    "sourceHash": "821f4fd6dd6a5327",
     "quantities": [
       {
         "ingredient": "verjus",
