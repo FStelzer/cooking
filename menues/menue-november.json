@@ -4,8 +4,8 @@
   "id": "menues/menue-november",
   "kind": "menu",
   "title": "Menü November — Tomatenwasser / Kaisergranat / Ochsenbacke / Espresso-Parfait",
-  "status": "wip",
-  "statusNote": "> [!NOTE]\n> **Status: In Arbeit** — alle vier Rezepte sind vollständig ausgearbeitet\n> (Stand 08/2026, recherchiert; **Umbau 09/2026 für Schwangerschaft + GDM**,\n> s. Box unten), aber Testläufe stehen aus: Gang 2 (Kaisergranat-Garpunkt +\n> Verjus-Beurre-blanc), Parfait (alkoholfrei, Decaf, Textur), Tomatenwasser\n> (Weg A gegen Weg B verkosten). Der Zeitplan hat seit 11/2026 Uhrzeiten (Vorgabe\n> 19:00 Uhr, im Kochmodus verstellbar), die Abstände sind gerechnet — Feinschliff\n> nach den Testläufen. 4–5 Personen (2 Erw. + Gäste + Kind 3 J.).\n> Tomatenwasser liegt seit 09/2026 in beiden Klärwegen im Gefrierfach.\n> **Review 11/2026:** Gang 2 auf drei Bausteine reduziert (Praline und Crumble\n> gestrichen, Karkassen-Reduktion in der Beurre blanc, neuer Auftau-Weg), Gang 3\n> mit braunem Fond aus dem Schnellkochtopf, Meerrettich und nur noch\n> Rosenkohl-Chips, Glasieren auf dem Herd; Brot und Butter am Tisch.\n> **Ablauf-Review 11/2026:** Köpfe schon am Vorabend zur Karkassen-Reduktion\n> verkocht, Schwänze erst nachmittags ausgelöst; Rosenkohl-Chips lange vor den\n> Gästen frittiert; Backen ziehen während Gang 2 im Ofen durch, auf dem Herd wird\n> nur noch glasiert; Backen deutlich schwächer gesalzen (Jus-Salz); Parfait mit\n> 60 ml Ristretto, Espresso aus der Kapselmaschine; Abend-Takt mit Puffer.\n\n> [!NOTE]\n> **Schwangerschaft + Gestationsdiabetes (Umbau 09/2026):** Die Frau isst mit,\n> deshalb ist das ganze Menü umgebaut statt Sonderportionen — geprüft gegen den\n> [Leitfaden](/schwangerschaft/leitfaden.md), keine Kopie in `schwangerschaft/`.\n> **Gang 1:** Sherry gestrichen; Worcestershire (fermentierte, pasteurisierte\n> Fertigsauce, 6–8 Tropfen) unkritisch. **Gang 2:** Kaisergranat statt glasiger\n> Jakobsmuschel — wird ohnehin durchgegart serviert (63–65 °C Kern), Beurre\n> blanc für alle auf Verjus statt Wein/Noilly.\n> **Gang 3:** geschmorte Ochsenbacke statt rosa Karree (11/2026 statt der\n> zwischenzeitlich geplanten Lammschulter) — am Abend in der Jus auf ≥ 70 °C Kern\n> glasiert; Jus **ohne Alkohol** (Verjus + roter Traubensaft statt Rotwein, auch\n> kein verkochter Wein). **Gang 4:** kein Alkohol in der Parfait-Masse, die Pâte à\n> bombe wird auf 75–80 °C gezogen (pasteurisiert, kein rohes Ei), durchgehend\n> Decaf; Schuss am Tisch als Espresso-Shakerato (alkoholfrei) oder\n> Espresso-Martini. **GDM:** Menü ist praktisch stärkefrei; KH nur in den\n> Mango-Gel-Punkten, im Dessert (kleine Scheibe + Crumble \\~20 g KH) und im\n> Brot am Tisch (für sie eine dünne Scheibe Sauerteigbrot oder ein halbes\n> Vollkornbrötchen, \\~15 g KH, immer mit Butter) → nach dem Essen messen.",
+  "status": "done",
+  "statusNote": "> [!NOTE]\n> **Schwangerschaft + Gestationsdiabetes (Umbau 09/2026):** Die Frau isst mit,\n> deshalb ist das ganze Menü umgebaut statt Sonderportionen — geprüft gegen den\n> [Leitfaden](/schwangerschaft/leitfaden.md), keine Kopie in `schwangerschaft/`.\n> **Gang 1:** Sherry gestrichen; Worcestershire (fermentierte, pasteurisierte\n> Fertigsauce, 6–8 Tropfen) unkritisch. **Gang 2:** Kaisergranat statt glasiger\n> Jakobsmuschel — wird ohnehin durchgegart serviert (63–65 °C Kern), Beurre\n> blanc für alle auf Verjus statt Wein/Noilly.\n> **Gang 3:** geschmorte Ochsenbacke statt rosa Karree (11/2026 statt der\n> zwischenzeitlich geplanten Lammschulter) — am Abend in der Jus auf ≥ 70 °C Kern\n> glasiert; Jus **ohne Alkohol** (Verjus + roter Traubensaft statt Rotwein, auch\n> kein verkochter Wein). **Gang 4:** kein Alkohol in der Parfait-Masse, die Pâte à\n> bombe wird auf 75–80 °C gezogen (pasteurisiert, kein rohes Ei), durchgehend\n> Decaf; am Tisch Espresso-Sirup — alkoholfrei oder für die Trinker mit Wodka und\n> Kahlúa kalt verrührt (seit 12/2026 statt des geshakten Schusses). **GDM:** Menü ist praktisch stärkefrei; KH nur in den\n> Mango-Gel-Punkten, im Dessert (kleine Scheibe + Crumble + 1 TL Sirup \\~25 g KH) und im\n> Brot am Tisch (für sie eine dünne Scheibe Sauerteigbrot oder ein halbes\n> Vollkornbrötchen, \\~15 g KH, immer mit Butter) → nach dem Essen messen.",
   "yields": {
     "text": "?"
   },
@@ -28,12 +28,12 @@
       "name": "Decaf-Kapseln für die Kapselmaschine",
       "store": "Online",
       "buy": {
-        "text": "20 Stück"
+        "text": "10 Stück"
       },
       "courses": [
         "gang-4"
       ],
-      "note": "2 Stangen; z. B. Nespresso Arpeggio Decaffeinato oder Specialty-Decaf-Kapseln; reicht für Parfait, Abend und einen Testlauf. Alternative Mokka-Kanne: 250 g Specialty-Decaf-Bohnen, Swiss-Water- oder CO2-Verfahren, dunklere Röstung — billiger Decaf schmeckt flach/sauer, das zeigt sich vor allem im Shakerato"
+      "note": "1 Stange; z. B. Nespresso Arpeggio Decaffeinato oder Specialty-Decaf-Kapseln; 3 Kapseln Reserve. Alternative Mokka-Kanne: 250 g Specialty-Decaf-Bohnen, Swiss-Water- oder CO2-Verfahren, dunklere Röstung — billiger Decaf schmeckt flach/sauer, das zeigt sich vor allem im Sirup"
     },
     {
       "id": "instant-espressopulver",
@@ -439,7 +439,7 @@
       "courses": [
         "gang-4"
       ],
-      "note": "neutraler 40%er reicht; **nur Espresso-Martini-Schuss** Gang 4 (\\~15 ml pro Trinker)"
+      "note": "neutraler 40%er reicht; **nur Martini-Sirup** Gang 4 (20 ml für 3 Trinker)"
     },
     {
       "id": "kahlua",
@@ -449,7 +449,7 @@
       "courses": [
         "gang-4"
       ],
-      "note": "**nur Schuss** Gang 4 (\\~10 ml pro Trinker)"
+      "note": "**nur Martini-Sirup** Gang 4 (20 ml für 3 Trinker)"
     },
     {
       "id": "frittieroel",
@@ -488,7 +488,7 @@
     },
     {
       "id": "tomaten",
-      "name": "Tomaten",
+      "name": "Tomaten, vollreif",
       "store": "Vorrat",
       "buy": {
         "text": "2 kg"
@@ -496,19 +496,8 @@
       "courses": [
         "gang-1"
       ],
-      "inStock": true,
       "pantry": true,
-      "note": "für das Tomatenwasser, erledigt 09/2026"
-    },
-    {
-      "id": "tomatenwasser",
-      "name": "Tomatenwasser",
-      "store": "Vorrat",
-      "courses": [
-        "gang-1"
-      ],
-      "inStock": true,
-      "pantry": true
+      "note": "Saison-Teil Aug/Sep: als gesalzenes Püree einfrieren; im Winter prüfen, ob noch Püree-Blöcke im Gefrierfach liegen"
     },
     {
       "id": "worcestershire-sauce",
@@ -591,13 +580,10 @@
       "name": "Eiswürfel",
       "store": "Vorrat",
       "buy": {
-        "text": "3–4 Formen voll oder 1 Beutel"
+        "text": "3 Formen voll oder 1 Beutel"
       },
-      "courses": [
-        "gang-4"
-      ],
       "pantry": true,
-      "note": "2 kg; rechtzeitig vorfrieren; Eiswasser für Kräuteröl, Concassé und Rosenkohlblätter + \\~12 feste Würfel zum Shaken (Gang 4)"
+      "note": "2 kg; rechtzeitig vorfrieren; Eiswasser für Kräuteröl, Concassé und Rosenkohlblätter"
     },
     {
       "id": "passiertuecher",
@@ -614,8 +600,8 @@
       "note": "das Kräuteröl-Tuch nicht für Jus oder Tomatenwasser wiederverwenden; Drip-Thaw (Gang 1), Kräuteröl (Gang 1), Jus (Gang 3)"
     },
     {
-      "id": "shaker",
-      "name": "Shaker oder dickwandige Schraubgläser",
+      "id": "kaennchen",
+      "name": "kleine Kännchen oder Gießer",
       "store": "Vorrat",
       "buy": {
         "text": "2"
@@ -624,7 +610,20 @@
         "gang-4"
       ],
       "pantry": true,
-      "note": "ein Gefäß pro Shake"
+      "note": "Sirup alkoholfrei / Martini-Sirup getrennt"
+    },
+    {
+      "id": "schraubglas",
+      "name": "Schraubglas",
+      "store": "Vorrat",
+      "buy": {
+        "text": "1"
+      },
+      "courses": [
+        "gang-4"
+      ],
+      "pantry": true,
+      "note": "Sirup alkoholfrei / Martini-Sirup getrennt"
     },
     {
       "id": "thermoskanne",
@@ -640,6 +639,13 @@
       "id": "zucker",
       "name": "Zucker",
       "store": "Vorrat",
+      "buy": {
+        "text": "200 g"
+      },
+      "courses": [
+        "gang-2",
+        "gang-4"
+      ],
       "pantry": true
     },
     {
@@ -710,7 +716,7 @@
     {
       "ref": "gang-4",
       "n": 4,
-      "name": "Espresso-Parfait (Decaf) mit Schuss am Tisch — Espresso-Martini oder Shakerato",
+      "name": "Espresso-Parfait (Decaf) mit Espresso-Sirup am Tisch — Martini-Version oder alkoholfrei",
       "serve": "+PT2H20M",
       "source": "21:20 Uhr — Gang 4"
     }
@@ -738,7 +744,7 @@
       "type": "markdown",
       "title": "Menüfolge & Dramaturgie",
       "level": 2,
-      "markdown": "| # | Gang | Charakter |\n|---|------|-----------|\n| 1 | **Amuse: Klares Tomatenwasser „feine Bloody Mary“** — Concassé-Einlage, kurze präzise Schärfe | Statement-Einstieg: klar, kalt, kurzer Kick |\n| 2 | **Kaisergranat, Krustentier-Beurre-blanc (Verjus, Limette), Mango-Gel** | Sanfte Pause nach dem Statement: süß, cremig, säure-balanciert — drei Bausteine, sonst nichts |\n| 3 | **Geschmorte Ochsenbacke, Selleriepüree, Rosenkohl zweierlei, Jus ohne Alkohol, frischer Meerrettich** | Erdig, herzhaft, Jus statt Sahne — glänzend glasierte, löffelzarte Backe, Crunch von den Rosenkohl-Chips, Schärfe vom Meerrettich |\n| 4 | **Espresso-Parfait (Decaf) mit Schuss am Tisch** — Espresso-Martini oder Shakerato | Kräftiges Finale + Show-Moment |\n\n**Brot & Butter:** Ab Gang 2 steht ein Sauerteigbrot mit kräftiger Kruste\n(Bäcker, am Tag gekauft, dick geschnitten) und zimmerwarme Butter mit Salzflocken\nauf dem Tisch. Das Menü ist sonst stärkefrei und knapp portioniert, und beide\nSaucen wollen aufgetunkt werden. Selbst backen lohnt nur mit den bewährten\n[Vollkornbrötchen](/backen/vollkornbroetchen.md) aus dem Vorrat (aufgebacken,\nzugleich die GDM-Portion) — kein neues Brotprojekt in der Menüwoche.\n\n**Bögen & Balance-Checks:**\n- Selleriesalz im Amuse ↔ Selleriepüree im Hauptgang (bewusster Bogen)\n- Schärfe nur in Gang 1, **kurz und präzise** (Tropfen Chiliöl) — kein lingerndes\n  Brennen vor dem feinen Kaisergranat\n- Fett-Verteilung: Beurre blanc (2) und Parfait (4) sind reich → Ochsenbacke (3)\n  ist mager (Kollagen statt Fett), Amuse klar/fettfrei, Püree mit Milch, Jus\n  entfettet und nur montiert\n- Gegenpol in Gang 3: Meerrettich (Schärfe) und Essig in der Jus (Säure) gegen\n  weich-süßlich-braun; Rosenkohl-Chips für Crunch und Bitternote\n- Kräuteröl nur in Gang 1 (grüne Tropfen neben roten Chiliöl-Perlen)\n- Säure-Führung in Gang 2: die **Beurre blanc führt die Limette**, das Mango-Gel\n  bleibt fruchtig-mild — nicht beide Komponenten sauer abschmecken\n- Keine Frucht-/Exotik-Doppelung: Mango nur in Gang 2, Dessert Kaffee\n- Alkohol nur noch im optionalen Espresso-Martini-Schuss (Gang 4) — Menü ist\n  sonst komplett alkoholfrei, auch die Jus (kein verkochter Wein)\n- Farbe: Knallgrüne Rosenkohlblätter brechen den sonst beigen Hauptgang"
+      "markdown": "| # | Gang | Charakter |\n|---|------|-----------|\n| 1 | **Amuse: Klares Tomatenwasser „feine Bloody Mary“** — Concassé-Einlage, kurze präzise Schärfe | Statement-Einstieg: klar, kalt, kurzer Kick |\n| 2 | **Kaisergranat, Krustentier-Beurre-blanc (Verjus, Limette), Mango-Gel** | Sanfte Pause nach dem Statement: süß, cremig, säure-balanciert — drei Bausteine, sonst nichts |\n| 3 | **Geschmorte Ochsenbacke, Selleriepüree, Rosenkohl zweierlei, Jus ohne Alkohol, frischer Meerrettich** | Erdig, herzhaft, Jus statt Sahne — glänzend glasierte, löffelzarte Backe, Crunch von den Rosenkohl-Chips, Schärfe vom Meerrettich |\n| 4 | **Espresso-Parfait (Decaf) mit Espresso-Sirup am Tisch** — Martini-Version oder alkoholfrei, Kaffee-Crumble | Kräftiges Finale + Show-Moment |\n\n**Brot & Butter:** Ab Gang 2 steht ein Sauerteigbrot mit kräftiger Kruste\n(Bäcker, am Tag gekauft, dick geschnitten) und zimmerwarme Butter mit Salzflocken\nauf dem Tisch. Das Menü ist sonst stärkefrei und knapp portioniert, und beide\nSaucen wollen aufgetunkt werden. Selbst backen lohnt nur mit den bewährten\n[Vollkornbrötchen](/backen/vollkornbroetchen.md) aus dem Vorrat (aufgebacken,\nzugleich die GDM-Portion) — kein neues Brotprojekt in der Menüwoche.\n\n**Bögen & Balance-Checks:**\n- Selleriesalz im Amuse ↔ Selleriepüree im Hauptgang (bewusster Bogen)\n- Schärfe nur in Gang 1, **kurz und präzise** (Tropfen Chiliöl) — kein lingerndes\n  Brennen vor dem feinen Kaisergranat\n- Fett-Verteilung: Beurre blanc (2) und Parfait (4) sind reich → Ochsenbacke (3)\n  ist mager (Kollagen statt Fett), Amuse klar/fettfrei, Püree mit Milch, Jus\n  entfettet und nur montiert\n- Gegenpol in Gang 3: Meerrettich (Schärfe) und Essig in der Jus (Säure) gegen\n  weich-süßlich-braun; Rosenkohl-Chips für Crunch und Bitternote\n- Kräuteröl nur in Gang 1 (grüne Tropfen neben roten Chiliöl-Perlen)\n- Säure-Führung in Gang 2: die **Beurre blanc führt die Limette**, das Mango-Gel\n  bleibt fruchtig-mild — nicht beide Komponenten sauer abschmecken\n- Keine Frucht-/Exotik-Doppelung: Mango nur in Gang 2, Dessert Kaffee\n- Alkohol nur noch im optionalen Martini-Sirup (Gang 4) — Menü ist\n  sonst komplett alkoholfrei, auch die Jus (kein verkochter Wein)\n- Farbe: Knallgrüne Rosenkohlblätter brechen den sonst beigen Hauptgang"
     },
     {
       "type": "shopping",
@@ -823,52 +829,25 @@
                       "attention": "active"
                     },
                     {
-                      "id": "gang-1-weg-a-pueree-einfrieren",
+                      "id": "gang-1-pueree-einfrieren",
                       "label": "3",
-                      "heading": "**3. Weg A: Püree einfrieren (ca. 5 Min.)**",
-                      "title": "Weg A: Püree einfrieren",
+                      "heading": "**3. Püree einfrieren (ca. 5 Min.)**",
+                      "title": "Püree einfrieren",
                       "duration": {
                         "typical": "PT5M",
                         "source": "ca. 5 Min.",
                         "estimated": true
                       },
-                      "text": "**Weg A — Gefrierklärung (Empfehlung, im Testlauf bestätigen):** Die Hälfte des gesalzenen Rohpürees (\\~1 kg) direkt flach im Gefrierbeutel einfrieren. Klärung passiert erst im November beim Auftauen (Schritt 5) — Eiskristalle schließen die Zellen auf: kristallklarer + höhere Ausbeute.",
-                      "action": "**Weg A — Gefrierklärung (Empfehlung, im Testlauf bestätigen):** Die Hälfte des gesalzenen Rohpürees (\\~1 kg) direkt flach im Gefrierbeutel einfrieren.",
+                      "text": "Das gesalzene Rohpüree (\\~2 kg) flach in 2 Gefrierbeuteln einfrieren. Die Klärung passiert erst beim Auftauen (Schritt 4) — Eiskristalle schließen die Zellen auf: kristallklar, höhere Ausbeute und **deutlich aromatischer** als das klassisch abgetropfte Wasser (Vergleich 12/2026, s. Learnings).\n\n> **Alternative ohne Gefrierfach-Vorlauf (klassisch):** Püree 12 h im doppelten\n> Passiertuch über einer Schüssel im Kühlschrank abtropfen lassen, nicht pressen,\n> nicht rühren; Ausbeute \\~300–400 ml/kg. Funktioniert und wird klar, schmeckt aber\n> merklich flacher — nur wenn die 2 Tage zum Auftauen fehlen.",
+                      "action": "Das gesalzene Rohpüree (\\~2 kg) flach in 2 Gefrierbeuteln einfrieren.",
+                      "limits": [
+                        "deutlich aromatischer"
+                      ],
                       "ingredients": [],
                       "attention": "active"
-                    },
-                    {
-                      "id": "gang-1-weg-b-abtropfen-und-einfrieren",
-                      "label": "4",
-                      "heading": "**4. Weg B: abtropfen und einfrieren (12 h, passiv)**",
-                      "title": "Weg B: abtropfen und einfrieren",
-                      "duration": {
-                        "typical": "PT12H",
-                        "source": "12 h"
-                      },
-                      "attention": "passive",
-                      "text": "**Weg B — klassisch:** Die andere Hälfte über Nacht (12 h) im doppelten Passiertuch über einer Schüssel im Kühlschrank abtropfen lassen — **nicht pressen, nicht rühren** (wird trüb). Ausbeute \\~300–400 ml/kg. Das klare Wasser randvoll (Oxidation) einfrieren.",
-                      "action": "**Weg B — klassisch:** Die andere Hälfte über Nacht (12 h) im doppelten Passiertuch über einer Schüssel im Kühlschrank abtropfen lassen — **nicht pressen, nicht rühren** (wird trüb).",
-                      "limits": [
-                        "nicht pressen, nicht rühren"
-                      ],
-                      "timers": [
-                        {
-                          "label": "Weg B: abtropfen und einfrieren",
-                          "duration": {
-                            "typical": "PT12H"
-                          },
-                          "text": "12 h"
-                        }
-                      ],
-                      "ingredients": [],
-                      "meta": "*nach Kurz mixen*",
-                      "after": [
-                        "step:gang-1-kurz-mixen"
-                      ]
                     }
                   ],
-                  "heading": "**Tomatenwasser-Basis (Saison-Teil, erledigt 09/2026, Gefrierfach):**",
+                  "heading": "**Tomatenwasser-Basis (Saison-Teil, Gefrierfach):**",
                   "phaseHint": "Saison-Teil",
                   "produces": [
                     {
@@ -886,8 +865,8 @@
                   "steps": [
                     {
                       "id": "gang-1-auftauen-und-klaeren",
-                      "label": "5",
-                      "heading": "**5. Auftauen und klären (24–48 h, passiv)**",
+                      "label": "4",
+                      "heading": "**4. Auftauen und klären (24–48 h, passiv)**",
                       "title": "Auftauen und klären",
                       "duration": {
                         "min": "PT24H",
@@ -895,11 +874,10 @@
                         "source": "24–48 h"
                       },
                       "attention": "passive",
-                      "text": "**Weg A:** Gefrorenen Püree-Block **2 Tage vor dem Abend** ins doppelte Passiertuch über ein Sieb legen und im Kühlschrank 24–48 h auftauen lassen — es tropft kristallklares Tomatenwasser ab (Drip-Thaw). Nicht drücken. **Weg B:** Beutel am Vortag langsam im Kühlschrank auftauen, **nicht schütteln**; vorsichtig vom Sediment dekantieren, notfalls durch Kaffeefilter nachfiltern.",
-                      "action": "**Weg A:** Gefrorenen Püree-Block **2 Tage vor dem Abend** ins doppelte Passiertuch über ein Sieb legen und im Kühlschrank 24–48 h auftauen lassen — es tropft kristallklares Tomatenwasser ab (Drip-Thaw).",
+                      "text": "Gefrorene Püree-Blöcke **2 Tage vor dem Abend** ins doppelte Passiertuch über ein Sieb legen und im Kühlschrank 24–48 h auftauen lassen — es tropft kristallklares Tomatenwasser ab (Drip-Thaw). Nicht drücken. Für den Abend reicht \\~1 kg Püree (\\~350 ml gebraucht); der zweite Beutel ist Reserve oder Vinaigrette-Basis.",
+                      "action": "Gefrorene Püree-Blöcke **2 Tage vor dem Abend** ins doppelte Passiertuch über ein Sieb legen und im Kühlschrank 24–48 h auftauen lassen — es tropft kristallklares Tomatenwasser ab (Drip-Thaw).",
                       "limits": [
-                        "2 Tage vor dem Abend",
-                        "nicht schütteln"
+                        "2 Tage vor dem Abend"
                       ],
                       "timers": [
                         {
@@ -941,8 +919,8 @@
                   "steps": [
                     {
                       "id": "gang-1-kraeuteroel-mixen",
-                      "label": "6",
-                      "heading": "**6. Kräuteröl mixen (ca. 20 Min. + 1 Std. passiv)**",
+                      "label": "5",
+                      "heading": "**5. Kräuteröl mixen (ca. 20 Min. + 1 Std. passiv)**",
                       "title": "Kräuteröl mixen",
                       "duration": {
                         "typical": "PT1H20M",
@@ -1046,8 +1024,8 @@
                   "steps": [
                     {
                       "id": "gang-1-concasse",
-                      "label": "7",
-                      "heading": "**7. Concassé (ca. 15 Min.)**",
+                      "label": "6",
+                      "heading": "**6. Concassé (ca. 15 Min.)**",
                       "title": "Concassé",
                       "duration": {
                         "typical": "PT15M",
@@ -1099,8 +1077,8 @@
                     },
                     {
                       "id": "gang-1-grundwuerzung",
-                      "label": "8",
-                      "heading": "**8. Grundwürzung (ca. 5 Min.)**",
+                      "label": "7",
+                      "heading": "**7. Grundwürzung (ca. 5 Min.)**",
                       "title": "Grundwürzung",
                       "duration": {
                         "typical": "PT5M",
@@ -1116,7 +1094,7 @@
                       ],
                       "ingredients": [
                         {
-                          "ref": "tomatenwasser",
+                          "ref": "tomaten",
                           "amount": {
                             "text": "350 ml Tomatenwasser",
                             "value": 350.0,
@@ -1153,8 +1131,8 @@
                     },
                     {
                       "id": "gang-1-kalt-abschmecken",
-                      "label": "9",
-                      "heading": "**9. Kalt abschmecken (ca. 3 Min.)**",
+                      "label": "8",
+                      "heading": "**8. Kalt abschmecken (ca. 3 Min.)**",
                       "title": "Kalt abschmecken",
                       "duration": {
                         "typical": "PT3M",
@@ -1168,15 +1146,15 @@
                     },
                     {
                       "id": "gang-1-filtern",
-                      "label": "10",
-                      "heading": "**10. Filtern (ca. 5 Min.)**",
+                      "label": "9",
+                      "heading": "**9. Filtern (ca. 5 Min.)**",
                       "title": "Filtern",
                       "duration": {
                         "typical": "PT5M",
                         "source": "ca. 5 Min.",
                         "estimated": true
                       },
-                      "text": "Das gewürzte, kalte Tomatenwasser durch einen mit kaltem Wasser gespülten Kaffeefilter in ein gekühltes Kännchen laufen lassen — hält Worcestershire- Schwebstoffe und Pfeffer zurück, das Wasser ist wieder kristallklar. Zurück in den Kühlschrank. Parallel 15 ml Limettensaft durch einen zweiten, kleinen Kaffeefilter tropfen lassen und kalt stellen (für Schritt 11 — falls der Testlauf gezeigt hat, dass ungefilterter Saft trübt). *Einmal filtern ersetzt das heikle Ausgießen „vom Sediment weg“ aus fünf Gläsern.*",
+                      "text": "Das gewürzte, kalte Tomatenwasser durch einen mit kaltem Wasser gespülten Kaffeefilter in ein gekühltes Kännchen laufen lassen — hält Worcestershire- Schwebstoffe und Pfeffer zurück, das Wasser ist wieder kristallklar. Zurück in den Kühlschrank. Parallel 15 ml Limettensaft durch einen zweiten, kleinen Kaffeefilter tropfen lassen und kalt stellen (für Schritt 10). *Einmal filtern ersetzt das heikle Ausgießen „vom Sediment weg“ aus fünf Gläsern.*",
                       "action": "Das gewürzte, kalte Tomatenwasser durch einen mit kaltem Wasser gespülten Kaffeefilter in ein gekühltes Kännchen laufen lassen — hält Worcestershire- Schwebstoffe und Pfeffer zurück, das Wasser ist wieder kristallklar.",
                       "why": "Einmal filtern ersetzt das heikle Ausgießen „vom Sediment weg“ aus fünf Gläsern.",
                       "ingredients": [
@@ -1193,15 +1171,15 @@
                     },
                     {
                       "id": "gang-1-limette-einruehren",
-                      "label": "11",
-                      "heading": "**11. Limette einrühren (ca. 2 Min.)**",
+                      "label": "10",
+                      "heading": "**10. Limette einrühren (ca. 2 Min.)**",
                       "title": "Limette einrühren",
                       "duration": {
                         "typical": "PT2M",
                         "source": "ca. 2 Min.",
                         "estimated": true
                       },
-                      "text": "Kurz vor dem Ausgießen: 10 ml Limettensaft (durch das feine Sieb, ohne Fruchtfleisch) ins Kännchen rühren, abschmecken, ggf. auf max. 15 ml erhöhen (Bún-chả-Learning: Säure dominiert schnell — vorsichtig).\n\n> **Klarheit:** Frischer Limettensaft ist von Natur aus trüb, auch nach dem\n> Sieb — er kann das kristallklare Wasser leicht opalisieren lassen. Empfehlung:\n> den Saft vorher durch einen kleinen Kaffeefilter tropfen lassen (dauert ein\n> paar Minuten und passiert deshalb schon in Schritt 10). Im Testlauf prüfen;\n> Alternativen: die leichte Trübung bewusst akzeptieren oder gegen klaren Verjus\n> plus einen Hauch Limetten-Zeste testen.",
+                      "text": "Kurz vor dem Ausgießen: 10 ml Limettensaft (durch das feine Sieb, ohne Fruchtfleisch) ins Kännchen rühren, abschmecken, ggf. auf max. 15 ml erhöhen (Bún-chả-Learning: Säure dominiert schnell — vorsichtig).\n\n> **Klarheit:** Frischer Limettensaft ist von Natur aus trüb, auch nach dem\n> Sieb — er kann das kristallklare Wasser leicht opalisieren lassen. Empfehlung:\n> den Saft vorher durch einen kleinen Kaffeefilter tropfen lassen (dauert ein\n> paar Minuten und passiert deshalb schon in Schritt 9). Beim nächsten Mal prüfen;\n> Alternativen: die leichte Trübung bewusst akzeptieren oder gegen klaren Verjus\n> plus einen Hauch Limetten-Zeste testen.",
                       "action": "Kurz vor dem Ausgießen: 10 ml Limettensaft (durch das feine Sieb, ohne Fruchtfleisch) ins Kännchen rühren, abschmecken, ggf. auf max.",
                       "ingredients": [
                         {
@@ -1221,8 +1199,8 @@
                     },
                     {
                       "id": "gang-1-tomatenwasser-anrichten",
-                      "label": "12",
-                      "heading": "**12. Tomatenwasser anrichten (ca. 5 Min.)**",
+                      "label": "11",
+                      "heading": "**11. Tomatenwasser anrichten (ca. 5 Min.)**",
                       "title": "Tomatenwasser anrichten",
                       "duration": {
                         "typical": "PT5M",
@@ -1234,7 +1212,7 @@
                       "why": "Der früher optionale Fino-Sherry ist gestrichen — Schwangerschaft, und das Dritt-Feedback votierte ohnehin für „rein“.",
                       "ingredients": [
                         {
-                          "ref": "tomatenwasser",
+                          "ref": "tomaten",
                           "amount": {
                             "text": "60–70 ml Tomatenwasser",
                             "value": 60.0,
@@ -1279,7 +1257,7 @@
               "type": "markdown",
               "title": "Kind (3 J.)",
               "level": "bold",
-              "markdown": "**Kind (3 J.):** eigenes Glas aus der Abzweigung (Schritt 8) — ohne Chiliöl\nund Worcestershire, mit Concassé und Kräuteröl-Tropfen. Oder auslassen.",
+              "markdown": "**Kind (3 J.):** eigenes Glas aus der Abzweigung (Schritt 7) — ohne Chiliöl\nund Worcestershire, mit Concassé und Kräuteröl-Tropfen. Oder auslassen.",
               "tags": [
                 "kind"
               ]
@@ -1288,20 +1266,16 @@
               "type": "markdown",
               "title": "Profi-Tipps",
               "level": "bold",
-              "markdown": "> **Profi-Tipps:**\n> - Pressen/Quetschen des Tuchs ist Trübungs-Fehler Nr. 1 — Geduld schlägt Druck.\n> - Trüb geworden? Bester Rettungsweg ist die Gefrierklärung: einfrieren und\n>   per Drip-Thaw (Schritt 5, Weg A) neu klären.\n> - Tabasco wäre stilecht, trübt aber und bringt Essig-Säure — Chiliöl-Tropfen\n>   liefern die Schärfe klarer und sind fürs Kind einfach weglassbar.\n> - Ausbeute schwankt stark mit Sorte/Reife (240–400 ml/kg) — 2 kg geben Puffer;\n>   Rest-Tomatenwasser ist eine Top-Vinaigrette-Basis.",
+              "markdown": "> **Profi-Tipps:**\n> - Pressen/Quetschen des Tuchs ist Trübungs-Fehler Nr. 1 — Geduld schlägt Druck.\n> - Trüb geworden? Bester Rettungsweg ist die Gefrierklärung: einfrieren und\n>   per Drip-Thaw (Schritt 4) neu klären.\n> - Tabasco wäre stilecht, trübt aber und bringt Essig-Säure — Chiliöl-Tropfen\n>   liefern die Schärfe klarer und sind fürs Kind einfach weglassbar.\n> - Ausbeute schwankt stark mit Sorte/Reife (240–400 ml/kg) — 2 kg geben Puffer;\n>   Rest-Tomatenwasser ist eine Top-Vinaigrette-Basis.\n> - Erwartung am Tisch: Der Gang erinnert Gäste an einen „Mexikaner“ (Shot aus\n>   Tomatensaft, Tabasco und Schnaps) — kam 12/2026 gut an, ist aber eher\n>   vertraut-witzig als fremd-elegant.",
               "tags": [
                 "profi-tipps"
               ]
             },
             {
               "type": "todo",
-              "title": "Offen (Testlauf)",
-              "intro": "**Offen (Testlauf):**",
+              "title": "Offen",
+              "intro": "**Offen:**",
               "items": [
-                {
-                  "text": "Klarheit + Aroma nach dem Auftauen: Weg A (Drip-Thaw) gegen Weg B (klassisch) verkosten — Gewinner wird Standard",
-                  "checked": false
-                },
                 {
                   "text": "Chiliöl: gekauft (mild) oder selbst angesetzt (Drill)?",
                   "checked": false
@@ -1313,13 +1287,19 @@
               ]
             }
           ],
-          "intro": "*Saison-Teil (Aug/Sep): \\~30 Min. aktiv + Abtropf-/Gefrierzeit — **erledigt\n09/2026** | Vortag: \\~20 Min. Kräuteröl | Am Abend: \\~15 Min. | Pro Portion:\n60–70 ml | Equipment: Passiertuch (doppelt), feines Sieb, Gefrierbeutel,\nKaffeefilter, Stabmixer, Kännchen zum Ausgießen*"
+          "intro": "*Saison-Teil (Aug/Sep): \\~25 Min. aktiv + Gefrierzeit | Vortag: \\~20 Min. Kräuteröl | Am Abend: \\~15 Min. | Pro Portion:\n60–70 ml | Equipment: Passiertuch (doppelt), feines Sieb, Gefrierbeutel,\nKaffeefilter, Stabmixer, Kännchen zum Ausgießen*"
         },
         {
           "id": "gang-2",
           "kind": "course",
           "title": "2. Kaisergranat, Krustentier-Beurre-blanc & Mango-Gel",
           "sections": [
+            {
+              "type": "markdown",
+              "title": "> [!NOTE]",
+              "level": "bold",
+              "markdown": "> [!NOTE]\n> **Ungetestet:** Am Abend 12/2026 aus Zeitmangel weggelassen — dieser Gang ist\n> bisher nie gekocht worden, alle Testlauf-Punkte unten sind offen."
+            },
             {
               "type": "markdown",
               "title": "Teller-Logik",
@@ -2914,9 +2894,10 @@
                         "source": "ca. 40 Min.",
                         "estimated": true
                       },
-                      "text": "Die passierte Flüssigkeit (\\~1,2–1,5 L) **sanft** auf \\~350 ml reduzieren — zu heftiges Reduzieren macht bitter und trüb. Ziel ist die Konsistenz, nicht die Zahl: Die Jus überzieht den Löffelrücken, leicht sirupös. **Jetzt kein Salz zugeben** — gesalzen wird erst am Abend beim Abschmecken (Schritt 23). Mit nur 4–5 g Salz an den Backen lässt sich frei bis zur Konsistenz reduzieren; zur Kontrolle bei \\~450 ml einmal probieren (soll deutlich untersalzen schmecken). 150 ml zum Glasieren abnehmen, den Rest (\\~200 ml) für den Teller beiseitestellen.",
+                      "text": "Die passierte Flüssigkeit (\\~1,2–1,5 L) **sanft** auf \\~350 ml reduzieren — zu heftiges Reduzieren macht bitter und trüb. Ziel ist die Konsistenz, nicht die Zahl: Die Jus überzieht den Löffelrücken, leicht sirupös. **Nicht vorher aufhören, weil sie schon kräftig schmeckt** — das tut sie lange vor dem Ziel (12/2026 deshalb zu früh gestoppt, die Jus blieb zu dünn). Kräftig ist richtig: Auf dem Teller sind es 2–3 EL zu mildem Fleisch und Püree. Stoppsignal wäre nur Salzigkeit oder Bitterkeit, und salzig wird sie mit dieser Salzmenge nicht.\n**Jetzt kein Salz zugeben** — gesalzen wird erst am Abend beim Abschmecken (Schritt 23). Mit nur 4–5 g Salz an den Backen lässt sich frei bis zur Konsistenz reduzieren; zur Kontrolle bei \\~450 ml einmal probieren (soll deutlich untersalzen schmecken). 150 ml zum Glasieren abnehmen, den Rest (\\~200 ml) für den Teller beiseitestellen.",
                       "action": "Die passierte Flüssigkeit (\\~1,2–1,5 L) **sanft** auf \\~350 ml reduzieren — zu heftiges Reduzieren macht bitter und trüb.",
                       "limits": [
+                        "Nicht vorher aufhören, weil sie schon kräftig schmeckt",
                         "Jetzt kein Salz zugeben"
                       ],
                       "cues": [
@@ -2976,8 +2957,14 @@
                         "source": "20–25 Min."
                       },
                       "parallel": true,
-                      "text": "600 g Knollensellerie **großzügig** schälen (Außenschicht und grünliche Stellen sind die Bitter-Quelle), 2-cm-Würfel. Mit 500 ml Vollmilch und ½ TL Salz 20–25 Min. sanft köcheln bis sehr weich — gelegentlich rühren, Milch brennt gern an.",
+                      "text": "600 g Knollensellerie **großzügig** schälen (Außenschicht und grünliche Stellen sind die Bitter-Quelle), 2-cm-Würfel. Mit 500 ml Vollmilch und ½ TL Salz 20–25 Min. sanft köcheln, bis die Würfel **am Topfrand widerstandslos zerdrückbar** sind — lieber 5 Min. länger: Was hier noch Biss hat, wird später nicht glatt. Gelegentlich rühren, Milch brennt gern an.",
                       "action": "600 g Knollensellerie **großzügig** schälen (Außenschicht und grünliche Stellen sind die Bitter-Quelle), 2-cm-Würfel.",
+                      "limits": [
+                        "am Topfrand widerstandslos zerdrückbar"
+                      ],
+                      "cues": [
+                        "bis die Würfel"
+                      ],
                       "timers": [
                         {
                           "label": "Sellerie kochen",
@@ -2986,6 +2973,13 @@
                             "max": "PT25M"
                           },
                           "text": "20–25 Min."
+                        },
+                        {
+                          "label": "Sellerie kochen",
+                          "duration": {
+                            "typical": "PT5M"
+                          },
+                          "text": "5 Min."
                         }
                       ],
                       "ingredients": [
@@ -3034,11 +3028,13 @@
                         "source": "ca. 10 Min.",
                         "estimated": true
                       },
-                      "text": "45 g Butter in einem kleinen Topf bei mittlerer Hitze bräunen, bis das Knistern aufhört und sie nach Haselnuss riecht; sofort vom Herd. Sellerie abgießen und die **Garmilch auffangen**. Sellerie 2 Min. ausdampfen lassen (gegen Wässrigkeit), dann mit der Nussbutter (samt braunem Bodensatz) und nur schluckweise 100–150 ml Garmilch glatt mixen (Stabmixer — bei Sellerie darf man aggressiv mixen, er kleistert nicht wie Kartoffel).",
+                      "text": "45 g Butter in einem kleinen Topf bei mittlerer Hitze bräunen, bis das Knistern aufhört und sie nach Haselnuss riecht; sofort vom Herd. Sellerie abgießen und die **Garmilch auffangen**. Sellerie 2 Min. ausdampfen lassen (gegen Wässrigkeit), dann **heiß im Mixer-Aufsatz der Küchenmaschine** (1,25 l) mit der Nussbutter (samt braunem Bodensatz) und nur schluckweise 100–150 ml heißer Garmilch 2–3 Min. auf höchster Stufe mixen, zwischendurch die Wand herunterschaben — bei Sellerie darf man aggressiv mixen, er kleistert nicht wie Kartoffel. Deckel mit einem Tuch festhalten (heiße Masse drückt). *Der Stabmixer allein reicht nicht: 12/2026 blieb das Püree damit trotz Sieb leicht körnig.*",
                       "action": "45 g Butter in einem kleinen Topf bei mittlerer Hitze bräunen, bis das Knistern aufhört und sie nach Haselnuss riecht; sofort vom Herd.",
                       "limits": [
-                        "Garmilch auffangen"
+                        "Garmilch auffangen",
+                        "heiß im Mixer-Aufsatz der Küchenmaschine"
                       ],
+                      "why": "Der Stabmixer allein reicht nicht: 12/2026 blieb das Püree damit trotz Sieb leicht körnig.",
                       "cues": [
                         "bis das Knistern aufhört und sie nach Haselnuss riecht"
                       ],
@@ -3049,6 +3045,14 @@
                             "typical": "PT2M"
                           },
                           "text": "2 Min."
+                        },
+                        {
+                          "label": "Püree mixen",
+                          "duration": {
+                            "min": "PT2M",
+                            "max": "PT3M"
+                          },
+                          "text": "2–3 Min."
                         }
                       ],
                       "ingredients": [
@@ -3075,8 +3079,8 @@
                         "source": "ca. 8 Min.",
                         "estimated": true
                       },
-                      "text": "Durch das feine Sieb streichen — **der** Schritt für seidige Sterne-Textur. Mit Salz, 1 kleinen Prise Muskat und 1 TL Zitronensaft abschmecken. Flach in eine Schale füllen, Folie direkt auf die Oberfläche (keine Haut) und **schnell herunterkühlen**: im Eisbad oder draußen auf dem November-Balkon, erst kalt in den Kühlschrank — ein heißes Püree heizt ihn auf, und dort liegen die rohen Kaisergranat-Schwänze. 50 ml Garmilch daneben aufheben. *Nicht stundenlang warmhalten: Püree wird am Herd grau und zäh, und lauwarm ist es über Stunden der falsche Bereich — kalt stellen und zu Gang 3 durcherhitzen.*",
-                      "action": "Durch das feine Sieb streichen — **der** Schritt für seidige Sterne-Textur.",
+                      "text": "Durch das feine Sieb streichen — der letzte Schliff; die Glätte selbst kommt aus Garpunkt und Standmixer (Schritte 12–13), das Sieb fängt nur noch Fasern. Mit Salz, 1 kleinen Prise Muskat und 1 TL Zitronensaft abschmecken. Flach in eine Schale füllen, Folie direkt auf die Oberfläche (keine Haut) und **schnell herunterkühlen**: im Eisbad oder draußen auf dem November-Balkon, erst kalt in den Kühlschrank — ein heißes Püree heizt ihn auf, und dort liegen die rohen Kaisergranat-Schwänze. 50 ml Garmilch daneben aufheben. *Nicht stundenlang warmhalten: Püree wird am Herd grau und zäh, und lauwarm ist es über Stunden der falsche Bereich — kalt stellen und zu Gang 3 durcherhitzen.*",
+                      "action": "Durch das feine Sieb streichen — der letzte Schliff; die Glätte selbst kommt aus Garpunkt und Standmixer (Schritte 12–13), das Sieb fängt nur noch Fasern.",
                       "limits": [
                         "schnell herunterkühlen"
                       ],
@@ -3163,8 +3167,8 @@
                         "source": "ca. 10 Min.",
                         "estimated": true
                       },
-                      "text": "Dasselbe kochende Wasser wie fürs Concassé (Gang 1, Schritt 7) — **erst jetzt salzen** (12 g Salz/L). Hälfte der Blätter 30–60 Sek. blanchieren, sofort in Eiswasser, gut abtropfen — fixiert das Knallgrün, kann Stunden vorher passieren.",
-                      "action": "Dasselbe kochende Wasser wie fürs Concassé (Gang 1, Schritt 7) — **erst jetzt salzen** (12 g Salz/L).",
+                      "text": "Dasselbe kochende Wasser wie fürs Concassé (Gang 1, Schritt 6) — **erst jetzt salzen** (12 g Salz/L). Hälfte der Blätter 30–60 Sek. blanchieren, sofort in Eiswasser, gut abtropfen — fixiert das Knallgrün, kann Stunden vorher passieren.",
+                      "action": "Dasselbe kochende Wasser wie fürs Concassé (Gang 1, Schritt 6) — **erst jetzt salzen** (12 g Salz/L).",
                       "limits": [
                         "erst jetzt salzen"
                       ],
@@ -3659,19 +3663,23 @@
             },
             {
               "type": "todo",
-              "title": "Offen (Testlauf / Beschaffung)",
-              "intro": "**Offen (Testlauf / Beschaffung):**",
+              "title": "Offen (Beschaffung / nächstes Mal)",
+              "intro": "**Offen (Beschaffung / nächstes Mal):**",
               "items": [
+                {
+                  "text": "Jus wirklich bis zur Löffelrücken-Konsistenz reduzieren (12/2026 zu früh gestoppt); Püree aus dem Mixer-Aufsatz: ganz glatt?",
+                  "checked": false
+                },
+                {
+                  "text": "Rosenkohl zweierlei (Blätter + Chips) ist ungetestet — 12/2026 gab es einfach gekochten Rosenkohl.",
+                  "checked": false
+                },
                 {
                   "text": "**Metzger-Bestellung aufgeben** (s. Einkaufsliste): Backen, Kalbsknochen (walnussgroß gesägt), Ochsenschwanz — Abholung am T-2 oder am T-1 früh. Stückgröße der Backen schwankt stark (250–600 g); TK-Ware 24 h im Kühlschrank auftauen.",
                   "checked": false
                 },
                 {
                   "text": "Jus-Balance: Verjus/Traubensaft 1:1 zu fruchtig-süß? Lässt sich am T-1 am fertigen Fond schon schmecken; Korrektur am Tag über Verjus und Essig.",
-                  "checked": false
-                },
-                {
-                  "text": "Salz: Mit 4–5 g an den Backen die Jus bei 350 ml noch untersalzen (Schritt 11)? Backe innen nicht zu fad?",
                   "checked": false
                 },
                 {
@@ -3689,18 +3697,18 @@
               ]
             }
           ],
-          "intro": "*T-2: nur Backen salzen (optional) | T-1: \\~45 Min. aktiv + \\~2,5 Std.\nSchnellkochtopf (passiv) — brauner Fond, direkt danach \\~40 Min. aktiv + 3,5–4 h\nSchmoren (passiv) + über Nacht in der Schmorflüssigkeit kalt; von Knochenrösten bis\nBräter im Kühlschrank \\~9,5 Std. | Am Tag: \\~2 Std. verteilt (Entfetten, Jus, Püree, Rosenkohl), 25–30 Min.\nOfen während Gang 2 (passiv) + \\~15 Min. à la minute | Pro Portion: \\~150 g gegarte Backe (Kind ½) | Equipment:\nSchnellkochtopf (6 L), Bräter mit Deckel, Fleischthermometer, Passiertuch, Topf\nzum Frittieren, feine Reibe (Meerrettich)*"
+          "intro": "*T-2: nur Backen salzen (optional) | T-1: \\~45 Min. aktiv + \\~2,5 Std.\nSchnellkochtopf (passiv) — brauner Fond, direkt danach \\~40 Min. aktiv + 3,5–4 h\nSchmoren (passiv) + über Nacht in der Schmorflüssigkeit kalt; von Knochenrösten bis\nBräter im Kühlschrank \\~9,5 Std. | Am Tag: \\~2 Std. verteilt (Entfetten, Jus, Püree, Rosenkohl), 25–30 Min.\nOfen während Gang 2 (passiv) + \\~15 Min. à la minute | Pro Portion: \\~150 g gegarte Backe (Kind ½) | Equipment:\nSchnellkochtopf (6 L), Bräter mit Deckel, Fleischthermometer, Passiertuch,\nMixer-Aufsatz der Küchenmaschine (Püree), Topf zum Frittieren, feine Reibe\n(Meerrettich)*"
         },
         {
           "id": "gang-4",
           "kind": "course",
-          "title": "4. Espresso-Parfait (Decaf) mit Schuss am Tisch — Espresso-Martini oder Shakerato",
+          "title": "4. Espresso-Parfait (Decaf) mit Espresso-Sirup am Tisch — Martini-Version oder alkoholfrei",
           "sections": [
             {
               "type": "markdown",
               "title": "Konzept",
               "level": "bold",
-              "markdown": "**Konzept:** Kälte unterdrückt Aroma- und Alkoholwahrnehmung — Alkohol in der\nParfait-Masse macht sie vor allem weicher, aber kaum „martiniger“. Deshalb\nwar das Konzept von Anfang an zweistufig: kräftige Espresso-Masse **plus**\nfrisch geshakter, eiskalter Schuss am Tisch. Der Umbau zieht die Konsequenz:\n**die Masse ist komplett alkoholfrei** (Schwangerschaft), die Weichheit kommt\nstattdessen von etwas Dextrose und kurzem Temperieren, und der Schuss gibt es\nin zwei Versionen aus demselben Espresso-Brühgang — **Espresso-Martini** für\ndie Trinker, **Espresso-Shakerato** (Espresso + Zuckersirup, hart geshakt) für\ndie Schwangere und alle, die wollen. Beide schäumen beim Shaken → Crema-Schicht\nohne Siphon, gleicher Show-Moment.",
+              "markdown": "**Konzept:** Kälte unterdrückt Aroma- und Alkoholwahrnehmung — Alkohol in der\nParfait-Masse macht sie vor allem weicher, aber kaum „martiniger“. Deshalb ist\ndas Dessert zweistufig: kräftige, **komplett alkoholfreie** Espresso-Masse\n(Schwangerschaft; die Weichheit kommt von etwas Dextrose und kurzem Temperieren)\n**plus** ein Guss am Tisch. Bis 12/2026 war das ein frisch geshakter Schuss\n(Espresso-Martini bzw. Shakerato): geschmacklich gut, der Alkohol-Kick auf dem\nkalten Parfait hat funktioniert — aber er war dünn wie Kaffee, lief sofort von\nder Scheibe und stand als Pfütze auf dem Teller. Deshalb jetzt ein **kalter\nEspresso-Sirup**, der auf der Scheibe haften bleibt, in zwei Versionen aus\ndemselben Topf: pur (alkoholfrei, für die Schwangere und alle, die wollen) und\nals **Martini-Sirup**, in den Wodka und Kahlúa kalt eingerührt werden. Das\nShaken am Tisch entfällt, der Guss am Tisch bleibt. *Sirup-Mengen und\nMartini-Verhältnis sind gerechnet, nicht gekocht — beim nächsten Mal zu prüfen.*",
               "tags": [
                 "teller-logik"
               ]
@@ -3709,13 +3717,13 @@
               "type": "markdown",
               "title": "Decaf für alle",
               "level": "bold",
-              "markdown": "**Decaf für alle:** Masse, Crumble und beide Shakes laufen auf entkoffeiniertem\nEspresso — passt zur späten Stunde und nimmt der Schwangeren die\nKoffein-Rechnung ab (koffeinhaltig wären \\~90–100 mg pro Portion, also ein\nhalbes Tagesbudget). Geschmacks-Bedingung: **guter Decaf**. In der Masse (Zucker,\nSahne, Nibs) ist der Unterschied kaum wahrnehmbar; im Shakerato zeigt sich\nbilliger Decaf als flach und sauer. Im Testlauf den Decaf solo probieren, Sorte\nggf. wechseln."
+              "markdown": "**Decaf für alle:** Masse, Crumble und Sirup laufen auf entkoffeiniertem\nEspresso — passt zur späten Stunde und nimmt der Schwangeren die\nKoffein-Rechnung ab. Geschmacks-Bedingung: **guter Decaf** — im Sirup steht der\nKaffee fast allein, billiger Decaf zeigt sich dort als flach und sauer."
             },
             {
               "type": "markdown",
               "title": "Espresso — Standard Kapselmaschine, Alternative Mokka-Kanne",
               "level": "bold",
-              "markdown": "**Espresso — Standard Kapselmaschine, Alternative Mokka-Kanne:** Standard ist\ndie **Kapselmaschine** mit hochwertigen Decaf-Kapseln (z. B. Nespresso\n*Arpeggio Decaffeinato* oder Specialty-Decaf-Kapseln): Sie liefert echte Crema\n— das Schaummittel der Shakes — und am Abend 3–4 kurze Bezüge in \\~90 Sek. Die\n**Mokka-Kanne** ist die Alternative (Specialty-Decaf, Swiss-Water- oder\nCO2-Verfahren, dunklere Röstung): 3-Tassen-Kanne mit vorgeheiztem Wasser\nfüllen und **vor** dem Schneiden aufsetzen, den Kaffee 3–4 Min. kurz abkühlen\nlassen, damit das Eis im Shaker nicht wegschmilzt. Mokka hat keine Crema — beim\nShakerato deshalb ggf. 7–8 ml Sirup für den Schaum. Im Testlauf beide Wege\ngegeneinander probieren."
+              "markdown": "**Espresso — Standard Kapselmaschine, Alternative Mokka-Kanne:** Standard ist\ndie **Kapselmaschine** mit hochwertigen Decaf-Kapseln (z. B. Nespresso\n*Arpeggio Decaffeinato* oder Specialty-Decaf-Kapseln). Die **Mokka-Kanne** ist\ndie Alternative (Specialty-Decaf, Swiss-Water- oder CO2-Verfahren, dunklere\nRöstung). Seit der Schuss nicht mehr geshakt wird, spielt die Crema keine Rolle\nmehr — beide Wege sind gleichwertig, und der Espresso wird nur noch an den\nVortagen gebraucht, nicht mehr am Abend."
             },
             {
               "type": "markdown",
@@ -3727,7 +3735,7 @@
               "type": "markdown",
               "title": "Textur-Check (ersetzt die alte Ethanol-Rechnung)",
               "level": "bold",
-              "markdown": "**Textur-Check (ersetzt die alte Ethanol-Rechnung):** Ohne Alkohol friert das\nParfait fester als die Martini-Version. Masse \\~530 g, Zucker 70 g + 25 g\nDextrose ≈ 18 % Gesamtzucker (Dextrose bringt \\~1,9× die Gefrierpunkt-\nSenkung von Haushaltszucker bei \\~70 % Süße — sie ersetzt den Kahlúa-Zucker\nund federt die Härte ab). Standard-Parfaits ohne Alkohol sind so gebaut und\nschnittfest-cremig, wenn man sie **20–30 Min. im Kühlschrank temperiert** (ein\nganzer Block braucht länger als eine Einzelportion; im Kühlschrank, nicht bei\nRaumtemperatur — sonst schmilzt der Rand, während der Kern noch hart ist) oder\ngefroren schneidet und 3–4 Min. auf dem Teller wartet, bevor der Schuss kommt. Zu hart im Testlauf → **eine** Stellschraube: Dextrose 25 → 40 g\n(Schokoladeneis-Learning), nicht gleichzeitig Zucker oder Espresso ändern."
+              "markdown": "**Textur-Check (ersetzt die alte Ethanol-Rechnung):** Ohne Alkohol friert das\nParfait fester als die Martini-Version. Masse \\~530 g, Zucker 70 g + 25 g\nDextrose ≈ 18 % Gesamtzucker (Dextrose bringt \\~1,9× die Gefrierpunkt-\nSenkung von Haushaltszucker bei \\~70 % Süße — sie ersetzt den Kahlúa-Zucker\nund federt die Härte ab). Standard-Parfaits ohne Alkohol sind so gebaut und\nschnittfest-cremig, wenn man sie **20–30 Min. im Kühlschrank temperiert** (ein\nganzer Block braucht länger als eine Einzelportion; im Kühlschrank, nicht bei\nRaumtemperatur — sonst schmilzt der Rand, während der Kern noch hart ist) oder\ngefroren schneidet und 3–4 Min. auf dem Teller wartet, bevor der Sirup kommt. Zu hart → **eine** Stellschraube: Dextrose 25 → 40 g\n(Schokoladeneis-Learning), nicht gleichzeitig Zucker oder Espresso ändern."
             },
             {
               "type": "tasks",
@@ -4071,26 +4079,115 @@
                   ]
                 },
                 {
+                  "id": "espresso-sirup",
+                  "name": "Espresso-Sirup",
+                  "steps": [
+                    {
+                      "id": "gang-4-espresso-sirup",
+                      "label": "7",
+                      "heading": "**7. Espresso-Sirup (ca. 15 Min. + Abkühlen)**",
+                      "title": "Espresso-Sirup",
+                      "duration": {
+                        "typical": "PT15M",
+                        "source": "ca. 15 Min.",
+                        "estimated": true
+                      },
+                      "text": "Den leeren kleinen Topf wiegen und das Gewicht notieren. 150 ml frischen Decaf-Espresso (4 Kapsel-Bezüge à \\~40 ml), 100 g Zucker und 1 Prise Salz darin aufkochen, rühren, bis der Zucker gelöst ist, dann **sanft** offen einkochen, bis noch **150 g Sirup** im Topf sind (Topf auf die Waage; \\~8–10 Min., entspricht \\~104–105 °C) — nicht sprudelnd: verkochter Kaffee wird bitter. Heiß wirkt der Sirup noch dünn, er dickt beim Abkühlen stark nach. In ein Schraubglas füllen, kalt stellen. Kalt soll er wie flüssiger Honig vom Löffel laufen; ist er zu fest, teelöffelweise Espresso oder Wasser einrühren. *Bewusst dick gekocht (2 Teile Zucker auf 1 Teil Flüssigkeit): Die Martini-Version wird mit Alkohol wieder verdünnt, und auf dem gefrorenen Parfait soll nichts weglaufen.*",
+                      "action": "Den leeren kleinen Topf wiegen und das Gewicht notieren.",
+                      "limits": [
+                        "150 g Sirup"
+                      ],
+                      "why": "Bewusst dick gekocht (2 Teile Zucker auf 1 Teil Flüssigkeit): Die Martini-Version wird mit Alkohol wieder verdünnt, und auf dem gefrorenen Parfait soll nichts weglaufen.",
+                      "cues": [
+                        "bis der Zucker gelöst ist"
+                      ],
+                      "timers": [
+                        {
+                          "label": "Espresso-Sirup",
+                          "duration": {
+                            "min": "PT8M",
+                            "max": "PT10M",
+                            "estimated": true
+                          },
+                          "text": "\\~8–10 Min."
+                        }
+                      ],
+                      "temps": [
+                        {
+                          "kind": "ziel",
+                          "text": "104–105 °C",
+                          "min": 104,
+                          "max": 105
+                        }
+                      ],
+                      "ingredients": [
+                        {
+                          "ref": "zucker",
+                          "amount": {
+                            "text": "100 g Zucker",
+                            "value": 100.0,
+                            "unit": "g"
+                          }
+                        },
+                        {
+                          "ref": "salz",
+                          "amount": {
+                            "text": "1 Prise Salz",
+                            "value": 1.0,
+                            "unit": "Prise"
+                          }
+                        }
+                      ],
+                      "meta": "*jederzeit · Herd · fertig bei 150 g Sirup im Topf*",
+                      "claims": [
+                        {
+                          "resource": "hob",
+                          "units": 1
+                        }
+                      ],
+                      "endCondition": {
+                        "type": "visual",
+                        "text": "bei 150 g Sirup im Topf"
+                      },
+                      "attention": "attended",
+                      "after": []
+                    }
+                  ],
+                  "heading": "**Espresso-Sirup (Vortag, Kühlschrank, ergibt \\~115 ml):**",
+                  "phaseHint": "Vortag",
+                  "produces": [
+                    {
+                      "id": "espresso-sirup",
+                      "name": "Espresso-Sirup",
+                      "storage": {
+                        "place": "fridge"
+                      }
+                    }
+                  ],
+                  "consumes": [
+                    "product:parfait"
+                  ]
+                },
+                {
                   "id": "dessert-service",
                   "name": "Dessert-Service",
                   "steps": [
                     {
                       "id": "gang-4-temperieren-und-teller-frosten",
-                      "label": "7",
-                      "heading": "**7. Temperieren und Teller frosten (20–30 Min.)**",
+                      "label": "8",
+                      "heading": "**8. Temperieren und Teller frosten (20–30 Min.)**",
                       "title": "Temperieren und Teller frosten",
                       "duration": {
                         "min": "PT20M",
                         "max": "PT30M",
                         "source": "20–30 Min."
                       },
-                      "text": "Parfait **20–30 Min. vor dem Dessert** vom Gefrierfach in den **Kühlschrank** umsetzen (temperieren — nicht auf die Arbeitsfläche). Dessertteller ins Gefrierfach (15 Min. reichen; **vorher testen, ob 5 tiefe Teller hineinpassen**) — **Teller mit leichter Vertiefung** (Coup-Teller / tiefer Teller mit breitem Rand): auf komplett flachem Teller läuft der Schuss sofort an den Rand. Kleine Gläser für den Rest-Schuss mit kalt stellen. **Mise en place für die Shakes:** 2 separate Shaker/Schraubgläser bereitstellen, Wodka und Kahlúa abmessen (Shaker 2), Zuckersirup (1:1, Zucker in gleich viel heißem Wasser gelöst, abgekühlt) abmessen (Shaker 1), Eiswürfel griffbereit im Gefrierfach, Kapseln neben die Maschine. **Espresso noch nicht beziehen** — die Crema ist das Schaummittel, abgestandener Espresso schäumt nicht.",
+                      "text": "Parfait **20–30 Min. vor dem Dessert** vom Gefrierfach in den **Kühlschrank** umsetzen (temperieren — nicht auf die Arbeitsfläche). Dessertteller ins Gefrierfach (15 Min. reichen; **vorher testen, ob 5 tiefe Teller hineinpassen**) — **Teller mit leichter Vertiefung** (Coup-Teller / tiefer Teller mit breitem Rand) bleiben sinnvoll, auch wenn der Sirup kaum noch läuft.",
                       "action": "Parfait **20–30 Min. vor dem Dessert** vom Gefrierfach in den **Kühlschrank** umsetzen (temperieren — nicht auf die Arbeitsfläche).",
                       "limits": [
                         "20–30 Min. vor dem Dessert",
                         "vorher testen, ob 5 tiefe Teller hineinpassen",
-                        "Teller mit leichter Vertiefung",
-                        "Espresso noch nicht beziehen"
+                        "Teller mit leichter Vertiefung"
                       ],
                       "timers": [
                         {
@@ -4101,16 +4198,7 @@
                           "text": "15 Min."
                         }
                       ],
-                      "ingredients": [
-                        {
-                          "ref": "shaker",
-                          "amount": {
-                            "text": "2 separate Shaker/Schraubgläser",
-                            "value": 2.0,
-                            "unit": "Stück"
-                          }
-                        }
-                      ],
+                      "ingredients": [],
                       "meta": "*jederzeit · 20–30 Min. vor dem Gang*",
                       "attention": "active",
                       "after": [],
@@ -4124,119 +4212,107 @@
                       }
                     },
                     {
-                      "id": "gang-4-schneiden",
-                      "label": "8",
-                      "heading": "**8. Schneiden (ca. 5 Min.)**",
-                      "title": "Schneiden",
-                      "duration": {
-                        "typical": "PT5M",
-                        "source": "ca. 5 Min.",
-                        "estimated": true
-                      },
-                      "text": "Die gefrosteten Teller **zuerst** bestücken: Crumble als Streifen, 3 Kaffeebohnen (nur wenn Decaf-Bohnen im Haus sind — mit Kapseln sonst ein paar Kakaonibs). Dann erst das Parfait an der Folie aus der Form heben, Messer in heißem Wasser erwärmen, abwischen, 2,5–3-cm-Scheiben schneiden, nach jedem Schnitt Messer neu erwärmen, Scheiben auf die Teller legen. *(GDM-Portion: Scheibe \\~2 cm, das sind \\~15 g Zucker + \\~5 g aus dem Crumble. Mit Mokka-Kanne: die Kanne vor dem Schneiden aufsetzen.)*",
-                      "action": "Die gefrosteten Teller **zuerst** bestücken: Crumble als Streifen, 3 Kaffeebohnen (nur wenn Decaf-Bohnen im Haus sind — mit Kapseln sonst ein paar Kakaonibs).",
-                      "why": "GDM-Portion: Scheibe \\~2 cm, das sind \\~15 g Zucker + \\~5 g aus dem Crumble. Mit Mokka-Kanne: die Kanne vor dem Schneiden aufsetzen.",
-                      "ingredients": [],
-                      "attention": "active"
-                    },
-                    {
-                      "id": "gang-4-shaken",
+                      "id": "gang-4-martini-sirup-anruehren",
                       "label": "9",
-                      "heading": "**9. Shaken (ca. 4 Min.)**",
-                      "title": "Shaken",
+                      "heading": "**9. Martini-Sirup anrühren (ca. 3 Min.)**",
+                      "title": "Martini-Sirup anrühren",
                       "duration": {
-                        "typical": "PT4M",
-                        "source": "ca. 4 Min.",
+                        "typical": "PT3M",
+                        "source": "ca. 3 Min.",
                         "estimated": true
                       },
-                      "text": "Direkt nach dem Schneiden frischen Decaf-Espresso beziehen (Kapsel: 3–4 kurze Bezüge, \\~90 Sek.) und **beide Shakes unmittelbar hintereinander in den 2 getrennten Gefäßen** shaken — kein Ausspülen, beide Schäume sind frisch, das Parfait wartet nur kurz.\n**Shake 1 — Espresso-Shakerato (alkoholfrei), pro Person:** 30 ml frischer Decaf-Espresso + 5 ml Zuckersirup auf 3–4 Eiswürfel, 15–20 Sek. **hart** shaken, bis der Shaker beschlägt, durch das feine Sieb abseihen — dichter, heller Schaum. *Bewusst nur 5 ml Sirup: Der Schuss ist der bittere Gegenpol zur süßen, sahnigen Scheibe; schäumt er im Testlauf zu schwach, auf 8 ml gehen.* **Shake 2 — Espresso-Martini, pro Trinker:** 15 ml Wodka + 10 ml Kahlúa + 15 ml frischer Decaf-Espresso (optional 2 ml Zuckersirup — IBA-klassisch, hilft dem Schaum), gleiche Technik. Für 3 Trinker also 45/30/45 ml in einem Shake. **Shakerato nur für 1 Person:** 40 ml Espresso + 6–7 ml Sirup auf höchstens 3 feste Eiswürfel — von der kleinen Menge bleiben sonst 10–15 ml an Eis und Shakerwand, und es reicht nicht für Guss plus Glas (kostet dieselbe eine Kapsel).",
-                      "action": "Direkt nach dem Schneiden frischen Decaf-Espresso beziehen (Kapsel: 3–4 kurze Bezüge, \\~90 Sek.) und **beide Shakes unmittelbar hintereinander in den 2 getrennten Gefäßen** shaken — kein Ausspülen, beide Schäume sind frisch, das Parfait wartet nur kurz.",
+                      "text": "Zwei Kännchen bereitstellen und **eindeutig auseinanderhalten** (verschiedene Gefäße; das alkoholfreie zuerst füllen). **Kännchen 1 — alkoholfrei:** 40 ml kalten Espresso-Sirup pur (für 2 Personen à 15–20 ml; die GDM-Portion ist 1 TL).\n**Kännchen 2 — Martini-Sirup, für 3 Trinker:** 45 ml kalten Espresso-Sirup mit 20 ml Wodka und 20 ml Kahlúa glatt verrühren (pro Trinker 15 ml Sirup + \\~7 ml Wodka + \\~7 ml Kahlúa). **Kalt rühren, nicht erwärmen** — sonst ist der Kick weg. Beide Kännchen bis zum Servieren in den Kühlschrank. *Der Alkohol verdünnt den Sirup etwa auf Ahornsirup-Konsistenz; läuft er beim nächsten Mal noch zu schnell, den Sirup in Schritt 7 auf 140 g einkochen — nicht am Alkohol sparen.*",
+                      "action": "Zwei Kännchen bereitstellen und **eindeutig auseinanderhalten** (verschiedene Gefäße; das alkoholfreie zuerst füllen).",
                       "limits": [
-                        "beide Shakes unmittelbar hintereinander in den 2 getrennten Gefäßen"
+                        "eindeutig auseinanderhalten",
+                        "Kalt rühren, nicht erwärmen"
                       ],
+                      "why": "Der Alkohol verdünnt den Sirup etwa auf Ahornsirup-Konsistenz; läuft er beim nächsten Mal noch zu schnell, den Sirup in Schritt 7 auf 140 g einkochen — nicht am Alkohol sparen.",
                       "cues": [
-                        "bis der Shaker beschlägt"
-                      ],
-                      "timers": [
-                        {
-                          "label": "Shaken",
-                          "duration": {
-                            "typical": "PT90S",
-                            "estimated": true
-                          },
-                          "text": "\\~90 Sek."
-                        }
+                        "bis zum Servieren in den Kühlschrank"
                       ],
                       "ingredients": [
                         {
-                          "ref": "zucker",
-                          "amount": {
-                            "text": "5 ml Zuckersirup",
-                            "value": 5.0,
-                            "unit": "ml"
-                          }
-                        },
-                        {
-                          "ref": "eiswuerfel",
-                          "amount": {
-                            "text": "3–4 Eiswürfel",
-                            "value": 3.0,
-                            "unit": "Stück",
-                            "max": 4.0
-                          }
-                        },
-                        {
                           "ref": "wodka",
                           "amount": {
-                            "text": "15 ml Wodka",
-                            "value": 15.0,
+                            "text": "20 ml Wodka",
+                            "value": 20.0,
                             "unit": "ml"
                           }
                         },
                         {
                           "ref": "kahlua",
                           "amount": {
-                            "text": "10 ml Kahlúa",
-                            "value": 10.0,
+                            "text": "20 ml Kahlúa",
+                            "value": 20.0,
                             "unit": "ml"
                           }
                         },
                         {
-                          "ref": "zucker",
+                          "ref": "wodka",
                           "amount": {
-                            "text": "2 ml Zuckersirup",
-                            "value": 2.0,
+                            "text": "7 ml Wodka",
+                            "value": 7.0,
                             "unit": "ml"
                           }
                         },
                         {
-                          "ref": "eiswuerfel",
+                          "ref": "kahlua",
                           "amount": {
-                            "text": "3 feste Eiswürfel",
-                            "value": 3.0,
-                            "unit": "Stück"
+                            "text": "7 ml Kahlúa",
+                            "value": 7.0,
+                            "unit": "ml"
                           }
                         }
                       ],
-                      "attention": "active"
+                      "meta": "*nach Espresso-Sirup*",
+                      "attention": "active",
+                      "after": [
+                        "step:gang-4-espresso-sirup"
+                      ]
+                    },
+                    {
+                      "id": "gang-4-schneiden",
+                      "label": "10",
+                      "heading": "**10. Schneiden (ca. 5 Min.)**",
+                      "title": "Schneiden",
+                      "duration": {
+                        "typical": "PT5M",
+                        "source": "ca. 5 Min.",
+                        "estimated": true
+                      },
+                      "text": "Die gefrosteten Teller **zuerst** bestücken: 50 g Kaffee-Crumble als Streifen auf die 5 Teller verteilen (der Rest kommt in einem Schälchen auf den Tisch — er war 12/2026 der Hit), 3 Kaffeebohnen (nur wenn Decaf-Bohnen im Haus sind — mit Kapseln sonst ein paar Kakaonibs). Dann erst das Parfait an der Folie aus der Form heben, Messer in heißem Wasser erwärmen, abwischen, 2,5–3-cm-Scheiben schneiden, nach jedem Schnitt Messer neu erwärmen, Scheiben auf die Teller legen. *(GDM-Portion: Scheibe \\~2 cm, das sind \\~15 g Zucker + \\~5 g aus dem Crumble + \\~4 g aus 1 TL Sirup.)*",
+                      "action": "Die gefrosteten Teller **zuerst** bestücken: 50 g Kaffee-Crumble als Streifen auf die 5 Teller verteilen (der Rest kommt in einem Schälchen auf den Tisch — er war 12/2026 der Hit), 3 Kaffeebohnen (nur wenn Decaf-Bohnen im Haus sind — mit Kapseln sonst ein paar Kakaonibs).",
+                      "why": "GDM-Portion: Scheibe \\~2 cm, das sind \\~15 g Zucker + \\~5 g aus dem Crumble + \\~4 g aus 1 TL Sirup.",
+                      "ingredients": [],
+                      "meta": "*nach Temperieren und Teller frosten*",
+                      "attention": "active",
+                      "after": [
+                        "step:gang-4-temperieren-und-teller-frosten"
+                      ]
                     },
                     {
                       "id": "gang-4-am-tisch",
-                      "label": "10",
-                      "heading": "**10. Am Tisch (ca. 2 Min.)**",
+                      "label": "11",
+                      "heading": "**11. Am Tisch (ca. 2 Min.)**",
                       "title": "Am Tisch",
                       "duration": {
                         "typical": "PT2M",
                         "source": "ca. 2 Min.",
                         "estimated": true
                       },
-                      "text": "**Am Tisch** je 20–25 ml über die Scheibe gießen — aus leichter Höhe, das fördert den Schaum obendrauf („Crema“). Ein Shake ergibt mit Schmelzwasser \\~45–50 ml pro Person: die übrigen \\~20–25 ml kommen in das kleine vorgekühlte Glas und stehen als Mini-Digestif neben dem Teller. Sofort essen: der Rand schmilzt bewusst cremig an, aber nicht trödeln.",
-                      "action": "**Am Tisch** je 20–25 ml über die Scheibe gießen — aus leichter Höhe, das fördert den Schaum obendrauf („Crema“).",
+                      "text": "**Am Tisch** über jede Scheibe gießen: 15–20 ml alkoholfreien Sirup oder \\~25 ml Martini-Sirup — langsam, in einem Streifen quer über die Scheibe, sodass er an den Seiten herunterläuft und dort stehen bleibt. Sofort essen: Der Rand schmilzt bewusst cremig an, aber nicht trödeln.",
+                      "action": "**Am Tisch** über jede Scheibe gießen: 15–20 ml alkoholfreien Sirup oder \\~25 ml Martini-Sirup — langsam, in einem Streifen quer über die Scheibe, sodass er an den Seiten herunterläuft und dort stehen bleibt.",
                       "limits": [
                         "Am Tisch"
                       ],
                       "ingredients": [],
-                      "attention": "active"
+                      "meta": "*nach Schneiden, Martini-Sirup anrühren*",
+                      "attention": "active",
+                      "after": [
+                        "step:gang-4-schneiden",
+                        "step:gang-4-martini-sirup-anruehren"
+                      ]
                     }
                   ],
                   "heading": "**Dessert-Service (à la minute):**",
@@ -4248,6 +4324,8 @@
                     }
                   ],
                   "consumes": [
+                    "product:espresso-sirup",
+                    "product:kaffee-crumble",
                     "product:parfait"
                   ]
                 }
@@ -4266,60 +4344,40 @@
               "type": "markdown",
               "title": "Profi-Tipps",
               "level": "bold",
-              "markdown": "> **Profi-Tipps:**\n> - Schraubglas als Shaker funktioniert: dickwandiges Glas (dünnes kann beim\n>   Temperaturschock springen), 3–4 Eiswürfel, 30 Sek. shaken, Deckel mit\n>   Spalt als Vorsieb + feines Sieb.\n> - Zwei Shakes, zwei Gefäße: erst den Shakerato, direkt danach den Martini —\n>   kein Ausspülen, kein Alkohol-Rest im Glas der Schwangeren, und kein Schaum\n>   wartet auf den anderen. Wer eine helfende Hand hat, lässt parallel zum\n>   Schneiden shaken.\n> - Eiweiß-Verwertung: 4 Eiweiß → Financiers (Beurre-noisette-Drill in\n>   `technik/mini-projekte.md`) oder einfrieren.",
+              "markdown": "> **Profi-Tipps:**\n> - Sirup nach Gewicht, nicht nach Zeit einkochen: Die Verdunstung hängt vom Topf\n>   ab, die Waage nicht. 150 g aus 250 g Ansatz sind rund 67 % Zucker.\n> - Der Martini-Sirup lässt sich schon am Nachmittag anrühren (verschlossen im\n>   Kühlschrank) — der Alkohol verfliegt kalt nicht.\n> - Eiweiß-Verwertung: 4 Eiweiß → Financiers (Beurre-noisette-Drill in\n>   `technik/mini-projekte.md`) oder einfrieren.",
               "tags": [
                 "profi-tipps"
               ]
             },
             {
               "type": "todo",
-              "title": "Offen (Testlauf)",
-              "intro": "**Offen (Testlauf):**",
+              "title": "Offen (nächstes Mal)",
+              "intro": "**Offen (nächstes Mal):**",
               "items": [
+                {
+                  "text": "Espresso-Sirup: Konsistenz kalt (flüssiger Honig)? Bitterkeit in Ordnung, nicht verkocht?",
+                  "checked": false
+                },
+                {
+                  "text": "Martini-Sirup: bleibt er auf der Scheibe, ist der Kick so deutlich wie im geshakten Schuss 12/2026? Sonst Sirup auf 140 g einkochen",
+                  "checked": false
+                },
+                {
+                  "text": "Süße: Parfait + Sirup zusammen zu süß? (Der alte Schuss war der bittere Gegenpol — ggf. Zucker im Sirup auf 80 g senken und entsprechend weiter einkochen)",
+                  "checked": false
+                },
                 {
                   "text": "Textur ohne Alkohol bei −18 °C nach 20–30 Min. Temperieren im Kühlschrank: schnittfest und cremig? Sonst Dextrose 40 g",
                   "checked": false
                 },
                 {
-                  "text": "Salz 1 g: Masse rund oder fehlt etwas? (höchstens auf 1,5 g)",
-                  "checked": false
-                },
-                {
-                  "text": "Shakerato mit 5 ml Sirup: Schaum dicht genug, Bitterkeit angenehm?",
-                  "checked": false
-                },
-                {
-                  "text": "Decaf-Qualität: Shakerato solo probieren — flach/sauer = Sorte wechseln; Kapsel gegen Mokka-Kanne vergleichen (Schaum, Geschmack)",
-                  "checked": false
-                },
-                {
-                  "text": "Pâte à bombe mit 60 ml Ristretto: Kaffee kräftig genug, Textur cremiger?",
-                  "checked": false
-                },
-                {
-                  "text": "Schuss-Menge 20 vs. 25 ml pro Teller (zu viel ertränkt die Scheibe); Rest im Glas daneben — stimmig?",
-                  "checked": false
-                },
-                {
-                  "text": "Gefrierfach: passen 5 tiefe Teller (+ kleine Gläser) hinein?",
-                  "checked": false
-                },
-                {
-                  "text": "Kakaonibs im REWE Center beschaffbar oder Schoko-Fallback?",
-                  "checked": false
-                },
-                {
-                  "text": "Dessertteller mit Vertiefung (Coup) vorhanden? Sonst besorgen oder tiefe Teller mit breitem Rand nehmen — flacher Teller geht nicht",
-                  "checked": false
-                },
-                {
-                  "text": "2 Shaker anschaffen oder 2 Schraubgläser? (Shaker ist billig und vielseitig — Kandidat für die Equipment-Liste)",
+                  "text": "Gefrierfach: passen 5 tiefe Teller hinein?",
                   "checked": false
                 }
               ]
             }
           ],
-          "intro": "*Parfait: 1–2 Tage vorher, \\~30 Min. aktiv + über Nacht TK | Crumble: Vortag |\nAm Abend: \\~10 Min. à la minute | 4–5 Erwachsenen-Portionen (Kastenform 20 cm) |\nEquipment: Küchenthermometer, Handrührer, Kapselmaschine (Alternative:\nMokka-Kanne), 2 Shaker (Fallback: dickwandige Schraubgläser), feines Sieb,\nkleine Gläser für den Rest-Schuss*"
+          "intro": "*Parfait: 1–2 Tage vorher, \\~30 Min. aktiv + über Nacht TK | Crumble und Sirup:\nVortag, \\~45 Min. | Am Abend: \\~10 Min. à la minute | 4–5 Erwachsenen-Portionen\n(Kastenform 20 cm) | Equipment: Küchenthermometer, Handrührer, Kapselmaschine\n(Alternative: Mokka-Kanne), kleiner Topf, Küchenwaage, 2 kleine Kännchen oder\nGießer*"
         }
       ]
     },
@@ -4331,8 +4389,8 @@
         "label": "Zeitplan",
         "phases": [
           {
-            "id": "saison-teil-erledigt-09-2026",
-            "label": "Saison-Teil (erledigt 09/2026)",
+            "id": "saison-teil-aug-sep",
+            "label": "Saison-Teil (Aug/Sep)",
             "day": -60
           },
           {
@@ -4471,7 +4529,7 @@
         ],
         "entries": [
           {
-            "phase": "saison-teil-erledigt-09-2026",
+            "phase": "saison-teil-aug-sep",
             "text": "Tomaten salzen",
             "steps": [
               "gang-1-tomaten-salzen"
@@ -4479,7 +4537,7 @@
             "course": "gang-1"
           },
           {
-            "phase": "saison-teil-erledigt-09-2026",
+            "phase": "saison-teil-aug-sep",
             "text": "Kurz mixen",
             "steps": [
               "gang-1-kurz-mixen"
@@ -4487,24 +4545,16 @@
             "course": "gang-1"
           },
           {
-            "phase": "saison-teil-erledigt-09-2026",
-            "text": "Weg A: Püree einfrieren",
+            "phase": "saison-teil-aug-sep",
+            "text": "Püree einfrieren",
             "steps": [
-              "gang-1-weg-a-pueree-einfrieren"
-            ],
-            "course": "gang-1"
-          },
-          {
-            "phase": "saison-teil-erledigt-09-2026",
-            "text": "Weg B: abtropfen und einfrieren",
-            "steps": [
-              "gang-1-weg-b-abtropfen-und-einfrieren"
+              "gang-1-pueree-einfrieren"
             ],
             "course": "gang-1"
           },
           {
             "phase": "t-2",
-            "text": "Auftauen und klären: Tomaten-Püree-Block (Weg A) aus dem Gefrierfach ins Passiertuch (Drip-Thaw braucht 24–48 h!)",
+            "text": "Auftauen und klären: Tomaten-Püree-Block aus dem Gefrierfach ins Passiertuch (Drip-Thaw braucht 24–48 h!)",
             "steps": [
               "gang-1-auftauen-und-klaeren"
             ],
@@ -4563,6 +4613,17 @@
           },
           {
             "phase": "t-1",
+            "text": "Espresso-Sirup",
+            "steps": [
+              "gang-4-espresso-sirup"
+            ],
+            "tasks": [
+              "espresso-sirup"
+            ],
+            "course": "gang-4"
+          },
+          {
+            "phase": "t-1",
             "text": "Parfait (herstellen, einfrieren)",
             "tasks": [
               "parfait"
@@ -4600,10 +4661,6 @@
             "steps": [
               "gang-1-kraeuteroel-mixen"
             ]
-          },
-          {
-            "phase": "t-1",
-            "text": "Weg B: Tomatenwasser in den Kühlschrank zum Auftauen"
           },
           {
             "phase": "vorabend",
@@ -4736,6 +4793,14 @@
               "gang-1-grundwuerzung"
             ],
             "course": "gang-1"
+          },
+          {
+            "phase": "uhr-17-15",
+            "text": "Martini-Sirup anrühren (zwei Kännchen, kalt stellen)",
+            "steps": [
+              "gang-4-martini-sirup-anruehren"
+            ],
+            "course": "gang-4"
           },
           {
             "phase": "uhr-17-15",
@@ -4919,7 +4984,7 @@
           },
           {
             "phase": "uhr-20-55",
-            "text": "Temperieren und Teller frosten (Parfait in den Kühlschrank, Teller ins Gefrierfach, 2 Shaker und Zutaten bereitstellen)",
+            "text": "Temperieren und Teller frosten (Parfait in den Kühlschrank, Teller ins Gefrierfach)",
             "steps": [
               "gang-4-temperieren-und-teller-frosten"
             ],
@@ -4935,15 +5000,7 @@
           },
           {
             "phase": "uhr-21-20",
-            "text": "Shaken (Espresso frisch beziehen, beide Shakes in 2 Gefäßen)",
-            "steps": [
-              "gang-4-shaken"
-            ],
-            "course": "gang-4"
-          },
-          {
-            "phase": "uhr-21-20",
-            "text": "Am Tisch (gießen, Rest im Glas daneben)",
+            "text": "Am Tisch (Sirup aus dem richtigen Kännchen über die Scheibe)",
             "steps": [
               "gang-4-am-tisch"
             ],
@@ -4951,15 +5008,15 @@
           }
         ]
       },
-      "note": "*Die Uhrzeit ist nur die Vorgabe: Im Kochmodus lässt sich die Essenszeit verstellen, alle Zeiten wandern mit. Die Abstände sind aus den Schrittdauern gerechnet, noch nicht gekocht — Feinschliff nach den Testläufen.*\n\n**Takt am T-1:** Fond und Schmoren hängen hintereinander und bestimmen den Tag;\nalles andere passt in die passiven Fenster. Gerechnet mit Einkauf am Morgen\n(Metzger, REWE Center, zurück um 10:00 Uhr):\n**10:00** Ofen 220 °C, Knochen rösten (bis \\~10:55), daneben Röstgemüse und\nVerjus-Traubensaft-Reduktion →\n**11:00** Schnellkochtopf zu (Aufheizen + 2 Std. + Druckabbau, bis \\~13:45); in\ndiesem Fenster ab 11:15 Kaffee-Crumble (der Ofen fällt auf 160 °C), Parfait,\nMango-Gel kochen und Kräuteröl →\n**13:15** Backen parieren und anbraten, Ofen auf 140 °C →\n**13:45** Fond passieren, Fett grob abschöpfen →\n**14:15** Bräter in den Ofen (3,5–4 Std.); währenddessen Mango-Gel mixen,\naufräumen, Pause →\n**\\~17:00** Kaisergranat antauen, Köpfe ab, Karkassen-Reduktion auf dem Herd\n(\\~45 Min.) →\n**\\~18:15** Bräter aus dem Ofen, 1–1,5 Std. abkühlen →\n**\\~19:45** Bräter kalt stellen (Balkon oder Kühlschrank).\nAktiv sind das \\~3,5 Std., verteilt auf knapp 10 Std. **Spätester Start fürs\nKnochenrösten ist \\~12:00 Uhr** — danach steht der Bräter erst nach 22 Uhr kalt.\nVentile bei Verzug: Kräuteröl und Kaffee-Crumble auf den Vormittag des Tages\nschieben (der 10-Uhr-Block ist dünn), Trockenware und Verjus schon in der Woche\neinkaufen, sodass am Morgen nur Metzger und Frischware anstehen.\n\n**Takt am Abend:** Gerechnet mit realistischen Essenszeiten — Gang 1 steht\n\\~19:07 auf dem Tisch, Gang 2 \\~19:35 (mit Brot und Sauce wird 20–25 Min.\ngegessen), Gang 3 \\~20:15–20:20, Gang 4 \\~21:30. Zwischen Gang 2 und 3 liegen\nam Herd nur noch \\~15 Min. Arbeit.\n\n**Ofen-Plan:** Der Ofen hat am Abend drei Aufgaben nacheinander: ab 18:35 Uhr\n**50–55 °C** für die Teller von Gang 2 (nicht 80 °C, nicht stundenlang); sobald\ndie Teller draußen sind, vorheizen auf **135 °C** für den zugedeckten Bräter, der\nbeim Servieren von Gang 2 hineinkommt (Durchwärmen der Backen, 25–30 Min.), zu Beginn von Gang 3 herunter auf **65–70 °C** für die\nHauptgangteller (Tür kurz offen lassen) und bei Bedarf 2 Min. für die Chips.\nFrittiert wird nachmittags auf dem Herd. **Herd-Plan Gang 3:** Püree zuerst auf\ndem Mittelfeld erwärmen, aufmixen und parken; dann Bräter zum Glasieren auf die\ngekoppelte Bräterzone rechts, Jus und Rosenkohlblätter auf den kleinen Feldern\nlinks.\n\n**Logistik (November):** Balkon oder Keller taugen bei 2–7 °C als\nZweitkühlschrank — für den geschlossenen Bräter (T-1 über Nacht), das Püree\nzum Abkühlen und die Getränke. Thermometer hinlegen; über 7 °C\ngehört alles in den Kühlschrank. Der Kühlschrank selbst bleibt so frei für\nKaisergranat, Jus, Tomatenwasser und Parfait-Temperieren. Gefrierfach: vorab\nprüfen, ob 5 Coup-Teller hineinpassen (Gang 4), und rechtzeitig Eiswürfel\nvorfrieren."
+      "note": "*Die Uhrzeit ist nur die Vorgabe: Im Kochmodus lässt sich die Essenszeit verstellen, alle Zeiten wandern mit. Die Abstände sind aus den Schrittdauern gerechnet; gekocht wurde das Menü 12/2026 in verkürzter Form (ohne Gang 2, Rosenkohl einfach), der volle Takt ist also weiter ungeprüft.*\n\n**Takt am T-1:** Fond und Schmoren hängen hintereinander und bestimmen den Tag;\nalles andere passt in die passiven Fenster. Gerechnet mit Einkauf am Morgen\n(Metzger, REWE Center, zurück um 10:00 Uhr):\n**10:00** Ofen 220 °C, Knochen rösten (bis \\~10:55), daneben Röstgemüse und\nVerjus-Traubensaft-Reduktion →\n**11:00** Schnellkochtopf zu (Aufheizen + 2 Std. + Druckabbau, bis \\~13:45); in\ndiesem Fenster ab 11:15 Kaffee-Crumble (der Ofen fällt auf 160 °C), Parfait,\nEspresso-Sirup, Mango-Gel kochen und Kräuteröl →\n**13:15** Backen parieren und anbraten, Ofen auf 140 °C →\n**13:45** Fond passieren, Fett grob abschöpfen →\n**14:15** Bräter in den Ofen (3,5–4 Std.); währenddessen Mango-Gel mixen,\naufräumen, Pause →\n**\\~17:00** Kaisergranat antauen, Köpfe ab, Karkassen-Reduktion auf dem Herd\n(\\~45 Min.) →\n**\\~18:15** Bräter aus dem Ofen, 1–1,5 Std. abkühlen →\n**\\~19:45** Bräter kalt stellen (Balkon oder Kühlschrank).\nAktiv sind das \\~3,5 Std., verteilt auf knapp 10 Std. **Spätester Start fürs\nKnochenrösten ist \\~12:00 Uhr** — danach steht der Bräter erst nach 22 Uhr kalt.\nVentile bei Verzug: Kräuteröl und Kaffee-Crumble auf den Vormittag des Tages\nschieben (der 10-Uhr-Block ist dünn), Trockenware und Verjus schon in der Woche\neinkaufen, sodass am Morgen nur Metzger und Frischware anstehen.\n\n**Takt am Abend:** Gerechnet mit realistischen Essenszeiten — Gang 1 steht\n\\~19:07 auf dem Tisch, Gang 2 \\~19:35 (mit Brot und Sauce wird 20–25 Min.\ngegessen), Gang 3 \\~20:15–20:20, Gang 4 \\~21:30. Zwischen Gang 2 und 3 liegen\nam Herd nur noch \\~15 Min. Arbeit.\n\n**Ofen-Plan:** Der Ofen hat am Abend drei Aufgaben nacheinander: ab 18:35 Uhr\n**50–55 °C** für die Teller von Gang 2 (nicht 80 °C, nicht stundenlang); sobald\ndie Teller draußen sind, vorheizen auf **135 °C** für den zugedeckten Bräter, der\nbeim Servieren von Gang 2 hineinkommt (Durchwärmen der Backen, 25–30 Min.), zu Beginn von Gang 3 herunter auf **65–70 °C** für die\nHauptgangteller (Tür kurz offen lassen) und bei Bedarf 2 Min. für die Chips.\nFrittiert wird nachmittags auf dem Herd. **Herd-Plan Gang 3:** Püree zuerst auf\ndem Mittelfeld erwärmen, aufmixen und parken; dann Bräter zum Glasieren auf die\ngekoppelte Bräterzone rechts, Jus und Rosenkohlblätter auf den kleinen Feldern\nlinks.\n\n**Logistik (November):** Balkon oder Keller taugen bei 2–7 °C als\nZweitkühlschrank — für den geschlossenen Bräter (T-1 über Nacht), das Püree\nzum Abkühlen und die Getränke. Thermometer hinlegen; über 7 °C\ngehört alles in den Kühlschrank. Der Kühlschrank selbst bleibt so frei für\nKaisergranat, Jus, Tomatenwasser und Parfait-Temperieren. Gefrierfach: vorab\nprüfen, ob 5 Coup-Teller hineinpassen (Gang 4), und rechtzeitig Eiswürfel\nfürs Eiswasser vorfrieren."
     },
     {
       "type": "todo",
       "title": "To-do gesamt",
       "items": [
         {
-          "text": "2 kg Tomaten kaufen, beide Klärwege einfrieren (erledigt 09/2026)",
-          "checked": true
+          "text": "Saison (Aug/Sep): 2 kg Tomaten als gesalzenes Püree einfrieren",
+          "checked": false
         },
         {
           "text": "Verjus + Decaf (Kapseln + Instant; für die Mokka-Alternative Bohnen) bestellen",
@@ -4970,15 +5027,11 @@
           "checked": false
         },
         {
-          "text": "Testlauf Gang 2 (volle Portion — Auftau-Weg, Kaisergranat-Garpunkt mit Test-Schwanz, Beurre blanc mit Karkassen-Reduktion und Säure-Check, 1 Std. Thermoskanne, Gel-Süße) — **der wichtigste Testlauf, wenn nur einer möglich ist**",
+          "text": "Testlauf Gang 2 (volle Portion — Auftau-Weg, Kaisergranat-Garpunkt mit Test-Schwanz, Beurre blanc mit Karkassen-Reduktion und Säure-Check, 1 Std. Thermoskanne, Gel-Süße) — **der Gang ist ungetestet** (12/2026 weggelassen)",
           "checked": false
         },
         {
-          "text": "Testlauf Parfait (alkoholfrei mit 25 g Dextrose und 60 ml Ristretto: Textur; Kapsel gegen Mokka-Kanne; Shakerato-Schaum; Schuss-Menge)",
-          "checked": false
-        },
-        {
-          "text": "Probelauf Tomatenwasser: Weg A vs. Weg B verkosten; Limetten-Trübung prüfen (Saft durch den Kaffeefilter)",
+          "text": "Espresso-Sirup und Martini-Sirup einmal vorab ansetzen (Konsistenz, Kick, Süße) — neu seit 12/2026, ungetestet",
           "checked": false
         },
         {
@@ -4986,11 +5039,7 @@
           "checked": false
         },
         {
-          "text": "Equipment prüfen: 3 saubere Passiertücher, 2 Shaker/Schraubgläser, kleine Thermoskanne (0,35–0,5 L), Eiswürfel-Vorrat, TK-Platz für 5 Coup-Teller, Balkon/Keller als Zweitkühlschrank",
-          "checked": false
-        },
-        {
-          "text": "Jus ohne Alkohol: Balance am fertigen Fond (T-1) und an der Jus (am Tag) abschmecken — kein eigener Testlauf mehr nötig",
+          "text": "Equipment prüfen: 3 saubere Passiertücher, 2 Kännchen, kleine Thermoskanne (0,35–0,5 L), Eiswürfel-Vorrat, TK-Platz für 5 Coup-Teller, Balkon/Keller als Zweitkühlschrank",
           "checked": false
         },
         {
@@ -5002,7 +5051,7 @@
           "checked": true
         },
         {
-          "text": "Nach den Testläufen: Zeitplan-Abstände gegen die gestoppten Zeiten prüfen (Uhrzeiten stehen seit 11/2026, bisher nur gerechnet)",
+          "text": "Zeitplan-Abstände gegen gestoppte Zeiten prüfen (der volle Takt mit Gang 2 ist bisher nur gerechnet)",
           "checked": false
         },
         {
@@ -5012,18 +5061,25 @@
       ]
     },
     {
+      "type": "learnings",
+      "title": "Learnings",
+      "cooked": "12/2026",
+      "summary": "**Gekocht 12/2026 (verkürzt: ohne Gang 2, Rosenkohl einfach gekocht).** Tomatenwasser, Ochsenbacke und Parfait kamen bei den Gästen gut an; der Kaisergranat-Gang entfiel aus Zeitmangel und bleibt ungetestet im Rezept. Tomatenwasser: Das als Püree eingefrorene und per Drip-Thaw geklärte Wasser war deutlich aromatischer als das vor dem Einfrieren abgetropfte → jetzt der einzige Weg. Ochsenbacken super zart und sehr lecker, aber die Jus wurde zu früh vom Herd genommen, weil sie schon kräftig (nicht salzig) schmeckte → nach Konsistenz reduzieren, nicht nach Geschmack. Selleriepüree schmeckte mir und den Gästen sehr gut, war trotz Sieb nicht ganz glatt (→ Mixer-Aufsatz statt Stabmixer) — Frau und Kind mochten es nicht, vermutlich zu strenger Selleriegeschmack. Dessert sehr lecker und kaffeeintensiv, der Crumble war der Hit, der Alkohol-Kick auf dem Parfait gut; der geshakte Schuss war aber zu flüssig und verlief sofort → ersetzt durch einen dicken Espresso-Sirup, alkoholfrei oder mit Wodka und Kahlúa kalt verrührt. Sirup, Mixer-Püree und die volle Fassung von Gang 2 und Rosenkohl sind beim nächsten Mal zu prüfen.",
+      "details": "### Gang 1 — Tomatenwasser\n- Komplett nach Rezept gekocht, kam gut an.\n- **Klärweg:** Püree einfrieren und beim Auftauen abtropfen lassen (früher „Weg\n  A“) ergab das deutlich aromatischere Wasser als das schon filtrierte Wasser\n  einzufrieren (früher „Weg B“). Weg B ist im Rezept nur noch eine Notiz.\n- Die Gäste fühlten sich stark an einen „Mexikaner“ erinnert (Shot aus\n  Tomatensaft, Tabasco und Schnaps). Kein Problem, aber gut zu wissen: Der Gang\n  wirkt vertraut, nicht exotisch.\n\n### Gang 2 — Kaisergranat\n- Aus Zeitmangel ganz weggelassen. Das Rezept bleibt unverändert und ungetestet.\n- Idee für später: auf dieser Basis ein eigenes Hauptgericht entwickeln (noch\n  kein Stub).\n\n### Gang 3 — Ochsenbacke\n- **Backen:** super zart und sehr lecker — Fond, Schmorführung und die knappe\n  Salzmenge (4–5 g) haben funktioniert, die Jus war nicht salzig.\n- **Jus:** nicht weit genug reduziert, weil sie geschmacklich schon stark wirkte.\n  Rückblickend hätte sie weiter einkochen müssen; Schritt 11 sagt das jetzt\n  ausdrücklich (Konsistenz ist der Maßstab, kräftiger Geschmack kein Stoppsignal).\n- **Selleriepüree:** mir und den Gästen sehr lecker, aber nicht perfekt glatt —\n  durchs Sieb gestrichen, ganz fein ging es nicht. Fix: weicher kochen und heiß\n  im Mixer-Aufsatz der Küchenmaschine mixen. Frau und Kind mochten es beide\n  nicht (Selleriegeschmack zu streng); fürs Kind gab es Kartoffelpüree.\n- **Rosenkohl:** einfach gekocht statt Blätter + Chips — die Rezeptfassung ist\n  ungetestet.\n\n### Gang 4 — Espresso-Parfait\n- Sehr lecker und kaffeeintensiv; der **Kaffee-Crumble war ein Hit**.\n- Der Alkohol-Kick des Martini-Schusses auf dem Parfait war gut und bleibt.\n- **Schuss zu flüssig:** lief sofort von der Scheibe und verteilte sich auf dem\n  Teller. Fix im Rezept: kalter Espresso-Sirup (150 ml Espresso + 100 g Zucker,\n  auf 150 g eingekocht), pur oder mit Wodka und Kahlúa kalt verrührt; das Shaken\n  entfällt. Ungetestet — vor allem, ob der Martini-Sirup dick genug bleibt."
+    },
+    {
       "type": "markdown",
       "title": "Quellen & Entscheidungen",
       "level": 2,
-      "markdown": "**Gang 1 — Tomatenwasser:**\n- Drip-Thaw-Klärung: [Chef's Garden — Tomato Water](https://chefs-garden.com/recipes/tomato-water-drip-thaw-clarification/)\n- Klassische Klärung, Salz/kg: [LCBO — Tomato Water](https://www.lcbo.com/en/recipe/tomato-water/200705069), [7hauben — Tomatenwasser (Jens Rittmeyer)](https://www.7hauben.com/rezept/tomatenwasser/)\n- Klare Bloody-Mary-Würzung: [Looye — „Ghost of Mary“](https://www.looye.com/en/recipes/clear-bloody-mary), [Cocktails Distilled — Clarified Bloody Mary](https://cocktailsdistilled.com/clarify-bloody-mary/)\n- Kälte dämpft Umami: [Mashed — Ideal Soup Temperature (Chemical Senses 2016)](https://www.mashed.com/707361/science-says-this-is-the-ideal-temperature-for-soup/)\n\n**Gang 2 — Kaisergranat:**\n- Agar-Fluid-Gel (0,8 %, Säure nach dem Kochen): [Amazing Food Made Easy — Agar](https://www.amazingfoodmadeeasy.com/info/modernist-ingredients/more/agar-agar), [eathealthy365 — Fruit Fluid Gel](https://eathealthy365.com/how-to-make-a-basic-fruit-fluid-gel/)\n- Beurre blanc (Ratio, Ausbeute, Temperaturfenster): [Serious Eats — Beurre Blanc](https://www.seriouseats.com/beurre-blanc-recipe), [CooksInfo — Beurre Blanc](https://www.cooksinfo.com/beurre-blanc); Verjus als Wein-Ersatz ist Standard in der alkoholfreien Saucenküche (gleiche Säure/Frucht, kein Ethanol)\n- Garpunkt Schalentiere: [FDA — Safe Minimum Internal Temperatures](https://www.fda.gov/food/buy-store-serve-safe-food/safe-minimum-internal-temperatures) (63 °C / 145 °F für Fisch und Schalentiere, „opak“); Kaisergranat wird über \\~70 °C gummiartig — deshalb Ausstieg bei 60–62 °C mit Carryover\n- Auftauen ohne Kopf und Karkassen-Reduktion (Review 11/2026): Enzyme aus dem Kopf\n  (Hepatopankreas) bauen nach dem Tod das Schwanzfleisch ab — Küchenpraxis bei\n  Kaisergranat und Hummer, keine Einzelquelle; Sud nur kurz ziehen lassen wie in der\n  [Hummerbisque](/gerichte/hummerbisque.md). Aus demselben Grund werden die Köpfe\n  seit dem Ablauf-Review 11/2026 direkt am Vorabend verkocht statt aufgetaut über\n  Nacht gelagert, und nur leicht angeknackt statt ausgepresst (Bitterkeit)\n- Artbezeichnung: Kaisergranat = *Nephrops norvegicus* (auch „Langustine“, „Scampi“); argentinische Rotgarnele (*Pleoticus muelleri*) ist ein anderes Tier\n\n**Gang 3 — Ochsenbacke:**\n- Geschmorte Ochsenbacke (140 °C, \\~3,5 Std., in der Sauce auskühlen, am nächsten Tag entfetten und einkochen): [lecker.de — Geschmorte Ochsenbäcken](https://www.lecker.de/geschmorte-ochsenbaecken-131526.html); Silberhaut/Sehnen: [Grillfürst — Geschmorte Ochsenbäckchen](https://www.grillfuerst.de/magazin/grillrezepte/geschmorte-ochsenbaeckchen/)\n- Jus ohne Alkohol (Traubensaft + Säure, Verjus als 1:1-Ersatz): [Tasting Table — How To Braise Meat Without Wine](https://www.tastingtable.com/1889849/how-to-braise-without-wine/), [Chowhound — Alcohol-Free Substitutes For Red Wine](https://www.chowhound.com/1947125/best-alcohol-free-red-wine-susbtitutes-recipes); Röstgrad und Saucen-Grammatik intern aus `technik/dunkle-bratensauce.md`\n- Brauner Fond im Schnellkochtopf (Review 11/2026): Knochen mit Knorpel und\n  Ochsenschwanz statt Markknochen (Gelatine statt Fett), 2 Std. Hochdruck,\n  Anrösten separat (Geräte-Notiz in CLAUDE.md); Erfahrungswerte, keine Einzelquelle\n- Meerrettich zu geschmortem Rind: klassische Kombination der deutschen und\n  österreichischen Küche (vgl. Apfelkren im [Tafelspitz](/gerichte/tafelspitz.md))\n- Wechsel Lamm → Ochsenbacke (11/2026): Lamm gab es gerade erst ([Lamm-Kleftiko](/gerichte/lamm-kleftiko.md), 10/2026); Backe ist magerer als Lammschulter oder Short Ribs und entlastet die Fett-Bilanz des Menüs\n- Selleriepüree in Milch: [küchegemacht — Selleriepüree](https://kuechegemacht.de/rezepte/selleriepueree-rezept/)\n- Nussbutter im Püree: Baustein „Beurre noisette“ in `technik/mini-projekte.md`\n- Rosenkohl-Chips frittiert: [Saveur — Fried Brussels Sprout Chips](https://www.saveur.com/article/Recipes/Fried-Brussel-Sprout-Chips-with-Sweet-Chili-Sauce)\n- Schwangerschaft: Kerntemperatur ≥ 70 °C, kein Alkohol in der Jus → [Leitfaden](/schwangerschaft/leitfaden.md)\n\n**Gang 4 — Parfait:**\n- Pâte à bombe & Falttechnik: [Kitchen Projects #34 — All About Parfait (Nicola Lamb)](https://kitchenprojects.substack.com/p/kitchen-project-34-all-about-parfait)\n- PAC/Gefrierpunkt (Dextrose \\~190 vs. Saccharose 100): [Eisfunke — Freezing Point Depression](https://www.eisfunke.com/notes/freezing-point-depression); Dextrose-Stellschraube intern aus [Schokoladeneis](/eis/schokoladeneis-dunkel.md)\n- Espresso-Martini-Schaum: [The Double Strainer — Espresso Martini Guide](https://www.thedoublestrainer.com/post/espresso-martini-the-complete-recipe-technique-and-foam-troubleshooting-guide)\n- Caffè shakerato: italienischer Standard (Espresso + Zuckersirup auf Eis, hart geshakt, ohne Eis serviert) — keine Einzelquelle nötig\n- Kakaonib-Streusel: [Videri Chocolate Factory — Cocoa Nib Streusel](https://viderichocolatefactory.com/blog/recipie-cocoa-nib-streusel)\n\n**Zentrale Entscheidungen:**\n- **Umbau statt Sonderportionen (09/2026):** Schwangerschaft + GDM der Frau\n  → Kaisergranat statt Jakobsmuschel (durchgegart ohne Verlust), Schmorgericht\n  statt Karree (durch ≥ 70 °C, entlastet zugleich den Abend), Alkohol nur noch\n  im optionalen Schuss (das Konzept trug das schon), Verjus-Beurre-blanc und\n  Decaf durchgehend für alle.\n- **Review 11/2026 — weniger Bausteine, mehr Produkt:** Gang 2 ohne\n  Ziegenkäse-Praline und Walnusscrumble (lenkten vom Kaisergranat ab), dafür\n  Karkassen-Reduktion in der Beurre blanc; Gang 3 ohne Sellerie-Chips, dafür\n  Meerrettich, Essig in der Jus und Nussbutter im Püree; Brot und Butter am\n  Tisch. Leitlinie aus dem Hochzeitstagsmenü: Aufwand ≠ Wow.\n- **Fond und Schmoren beide am T-1 (12/2026, vorher Fond am T-2):** Die Backen\n  schmoren im braunen Fond aus dem Schnellkochtopf statt in Wasser;\n  Schmorflüssigkeit = Jus. Mehr Körper, der Bräter gehört den Backen allein. Am\n  T-2 ist keine Kochzeit, deshalb geht der Fond heiß direkt in den Bräter. Das\n  Abheben des Fettdeckels vom kalten Fond entfällt: heiß wird nur grob\n  abgeschöpft, gründlich entfettet wird am Tag vom kalten Gelee — dort landet\n  das Fett aus Fond und Backen ohnehin gemeinsam.\n- **Durchwärmen im Ofen während Gang 2, Glasieren auf dem Herd (Ablauf-Review\n  11/2026):** Der zugedeckte Bräter geht beim Servieren von Gang 2 bei 135 °C in\n  den Ofen und bringt den Kern ohne Aufsicht auf ≥ 70 °C; auf dem Herd wird nur\n  noch 4–5 Min. offen lackiert. Vorher lief beides auf dem Herd — zu lang\n  (real 20–30 Min.) und zeitgleich mit Püree, Jus und Rosenkohl der Stresspeak\n  des Abends.\n- **Backen nur mit 4–5 g Salz (Ablauf-Review 11/2026):** 12 g hätten die auf\n  350 ml reduzierte Jus auf rund 2 % Salz gebracht; gesalzen wird jetzt am Ende.\n- **Rosenkohl-Chips frittiert statt Ofen, und schon am Nachmittag:** krosser, der\n  Ofen bleibt frei; früh frittiert steht weder Geruch noch heißes Öl im Raum,\n  wenn die Gäste kommen.\n- **Karkassen-Reduktion am Vorabend, Schwänze erst nachmittags auslösen:** Die\n  Köpfe liegen nie aufgetaut herum, das ausgelöste Fleisch nur \\~3 Std.\n- **Espresso aus der Kapselmaschine:** echte Crema für den Schaum, 3–4 Bezüge in\n  \\~90 Sek.; Mokka-Kanne als Alternative dokumentiert.\n- **Zucker im Parfait 70 g + 25 g Dextrose:** Kälte dämpft Süße\n  überproportional; ohne Alkohol übernimmt die Dextrose die Gefrierpunkt-\n  Senkung des früheren Wodka/Kahlúa-Anteils — teilweise, nicht ganz, deshalb\n  temperieren.\n- **Ein kombinierter Einkauf statt Listen pro Gang:** Export-Buttons der Site\n  hängen an `## Einkaufsliste` + Laden-Gruppen; Gang-Zuordnung steht am Posten.",
+      "markdown": "**Gang 1 — Tomatenwasser:**\n- Drip-Thaw-Klärung: [Chef's Garden — Tomato Water](https://chefs-garden.com/recipes/tomato-water-drip-thaw-clarification/)\n- Klassische Klärung, Salz/kg: [LCBO — Tomato Water](https://www.lcbo.com/en/recipe/tomato-water/200705069), [7hauben — Tomatenwasser (Jens Rittmeyer)](https://www.7hauben.com/rezept/tomatenwasser/)\n- Klare Bloody-Mary-Würzung: [Looye — „Ghost of Mary“](https://www.looye.com/en/recipes/clear-bloody-mary), [Cocktails Distilled — Clarified Bloody Mary](https://cocktailsdistilled.com/clarify-bloody-mary/)\n- Kälte dämpft Umami: [Mashed — Ideal Soup Temperature (Chemical Senses 2016)](https://www.mashed.com/707361/science-says-this-is-the-ideal-temperature-for-soup/)\n\n**Gang 2 — Kaisergranat:**\n- Agar-Fluid-Gel (0,8 %, Säure nach dem Kochen): [Amazing Food Made Easy — Agar](https://www.amazingfoodmadeeasy.com/info/modernist-ingredients/more/agar-agar), [eathealthy365 — Fruit Fluid Gel](https://eathealthy365.com/how-to-make-a-basic-fruit-fluid-gel/)\n- Beurre blanc (Ratio, Ausbeute, Temperaturfenster): [Serious Eats — Beurre Blanc](https://www.seriouseats.com/beurre-blanc-recipe), [CooksInfo — Beurre Blanc](https://www.cooksinfo.com/beurre-blanc); Verjus als Wein-Ersatz ist Standard in der alkoholfreien Saucenküche (gleiche Säure/Frucht, kein Ethanol)\n- Garpunkt Schalentiere: [FDA — Safe Minimum Internal Temperatures](https://www.fda.gov/food/buy-store-serve-safe-food/safe-minimum-internal-temperatures) (63 °C / 145 °F für Fisch und Schalentiere, „opak“); Kaisergranat wird über \\~70 °C gummiartig — deshalb Ausstieg bei 60–62 °C mit Carryover\n- Auftauen ohne Kopf und Karkassen-Reduktion (Review 11/2026): Enzyme aus dem Kopf\n  (Hepatopankreas) bauen nach dem Tod das Schwanzfleisch ab — Küchenpraxis bei\n  Kaisergranat und Hummer, keine Einzelquelle; Sud nur kurz ziehen lassen wie in der\n  [Hummerbisque](/gerichte/hummerbisque.md). Aus demselben Grund werden die Köpfe\n  seit dem Ablauf-Review 11/2026 direkt am Vorabend verkocht statt aufgetaut über\n  Nacht gelagert, und nur leicht angeknackt statt ausgepresst (Bitterkeit)\n- Artbezeichnung: Kaisergranat = *Nephrops norvegicus* (auch „Langustine“, „Scampi“); argentinische Rotgarnele (*Pleoticus muelleri*) ist ein anderes Tier\n\n**Gang 3 — Ochsenbacke:**\n- Geschmorte Ochsenbacke (140 °C, \\~3,5 Std., in der Sauce auskühlen, am nächsten Tag entfetten und einkochen): [lecker.de — Geschmorte Ochsenbäcken](https://www.lecker.de/geschmorte-ochsenbaecken-131526.html); Silberhaut/Sehnen: [Grillfürst — Geschmorte Ochsenbäckchen](https://www.grillfuerst.de/magazin/grillrezepte/geschmorte-ochsenbaeckchen/)\n- Jus ohne Alkohol (Traubensaft + Säure, Verjus als 1:1-Ersatz): [Tasting Table — How To Braise Meat Without Wine](https://www.tastingtable.com/1889849/how-to-braise-without-wine/), [Chowhound — Alcohol-Free Substitutes For Red Wine](https://www.chowhound.com/1947125/best-alcohol-free-red-wine-susbtitutes-recipes); Röstgrad und Saucen-Grammatik intern aus `technik/dunkle-bratensauce.md`\n- Brauner Fond im Schnellkochtopf (Review 11/2026): Knochen mit Knorpel und\n  Ochsenschwanz statt Markknochen (Gelatine statt Fett), 2 Std. Hochdruck,\n  Anrösten separat (Geräte-Notiz in CLAUDE.md); Erfahrungswerte, keine Einzelquelle\n- Meerrettich zu geschmortem Rind: klassische Kombination der deutschen und\n  österreichischen Küche (vgl. Apfelkren im [Tafelspitz](/gerichte/tafelspitz.md))\n- Wechsel Lamm → Ochsenbacke (11/2026): Lamm gab es gerade erst ([Lamm-Kleftiko](/gerichte/lamm-kleftiko.md), 10/2026); Backe ist magerer als Lammschulter oder Short Ribs und entlastet die Fett-Bilanz des Menüs\n- Selleriepüree in Milch: [küchegemacht — Selleriepüree](https://kuechegemacht.de/rezepte/selleriepueree-rezept/)\n- Nussbutter im Püree: Baustein „Beurre noisette“ in `technik/mini-projekte.md`\n- Rosenkohl-Chips frittiert: [Saveur — Fried Brussels Sprout Chips](https://www.saveur.com/article/Recipes/Fried-Brussel-Sprout-Chips-with-Sweet-Chili-Sauce)\n- Schwangerschaft: Kerntemperatur ≥ 70 °C, kein Alkohol in der Jus → [Leitfaden](/schwangerschaft/leitfaden.md)\n\n**Gang 4 — Parfait:**\n- Pâte à bombe & Falttechnik: [Kitchen Projects #34 — All About Parfait (Nicola Lamb)](https://kitchenprojects.substack.com/p/kitchen-project-34-all-about-parfait)\n- PAC/Gefrierpunkt (Dextrose \\~190 vs. Saccharose 100): [Eisfunke — Freezing Point Depression](https://www.eisfunke.com/notes/freezing-point-depression); Dextrose-Stellschraube intern aus [Schokoladeneis](/eis/schokoladeneis-dunkel.md)\n- Espresso-Sirup: Rich Simple Syrup (2 Teile Zucker auf 1 Teil Flüssigkeit, \\~67 % Zucker) mit Espresso statt Wasser — Bar-Standard, keine Einzelquelle; Einkochen nach Gewicht und das Martini-Verhältnis sind eigene Rechnung, ungetestet\n- Kakaonib-Streusel: [Videri Chocolate Factory — Cocoa Nib Streusel](https://viderichocolatefactory.com/blog/recipie-cocoa-nib-streusel)\n\n**Zentrale Entscheidungen:**\n- **Umbau statt Sonderportionen (09/2026):** Schwangerschaft + GDM der Frau\n  → Kaisergranat statt Jakobsmuschel (durchgegart ohne Verlust), Schmorgericht\n  statt Karree (durch ≥ 70 °C, entlastet zugleich den Abend), Alkohol nur noch\n  im optionalen Schuss (das Konzept trug das schon), Verjus-Beurre-blanc und\n  Decaf durchgehend für alle.\n- **Review 11/2026 — weniger Bausteine, mehr Produkt:** Gang 2 ohne\n  Ziegenkäse-Praline und Walnusscrumble (lenkten vom Kaisergranat ab), dafür\n  Karkassen-Reduktion in der Beurre blanc; Gang 3 ohne Sellerie-Chips, dafür\n  Meerrettich, Essig in der Jus und Nussbutter im Püree; Brot und Butter am\n  Tisch. Leitlinie aus dem Hochzeitstagsmenü: Aufwand ≠ Wow.\n- **Fond und Schmoren beide am T-1 (12/2026, vorher Fond am T-2):** Die Backen\n  schmoren im braunen Fond aus dem Schnellkochtopf statt in Wasser;\n  Schmorflüssigkeit = Jus. Mehr Körper, der Bräter gehört den Backen allein. Am\n  T-2 ist keine Kochzeit, deshalb geht der Fond heiß direkt in den Bräter. Das\n  Abheben des Fettdeckels vom kalten Fond entfällt: heiß wird nur grob\n  abgeschöpft, gründlich entfettet wird am Tag vom kalten Gelee — dort landet\n  das Fett aus Fond und Backen ohnehin gemeinsam.\n- **Durchwärmen im Ofen während Gang 2, Glasieren auf dem Herd (Ablauf-Review\n  11/2026):** Der zugedeckte Bräter geht beim Servieren von Gang 2 bei 135 °C in\n  den Ofen und bringt den Kern ohne Aufsicht auf ≥ 70 °C; auf dem Herd wird nur\n  noch 4–5 Min. offen lackiert. Vorher lief beides auf dem Herd — zu lang\n  (real 20–30 Min.) und zeitgleich mit Püree, Jus und Rosenkohl der Stresspeak\n  des Abends.\n- **Backen nur mit 4–5 g Salz (Ablauf-Review 11/2026):** 12 g hätten die auf\n  350 ml reduzierte Jus auf rund 2 % Salz gebracht; gesalzen wird jetzt am Ende.\n- **Rosenkohl-Chips frittiert statt Ofen, und schon am Nachmittag:** krosser, der\n  Ofen bleibt frei; früh frittiert steht weder Geruch noch heißes Öl im Raum,\n  wenn die Gäste kommen.\n- **Karkassen-Reduktion am Vorabend, Schwänze erst nachmittags auslösen:** Die\n  Köpfe liegen nie aufgetaut herum, das ausgelöste Fleisch nur \\~3 Std.\n- **Sirup statt geshaktem Schuss, Alkohol kalt eingerührt (12/2026):** Der\n  Shakerato-/Martini-Schuss war am Abend zu flüssig und verlief auf dem Teller.\n  Ein dick gekochter Espresso-Sirup haftet auf der Scheibe und ist am Vortag\n  fertig; Wodka und Kahlúa werden kalt eingerührt, damit der Kick bleibt. Das\n  Shaken, die Shaker und der Espresso-Bezug am Abend entfallen.\n- **Tomatenwasser nur noch per Gefrierklärung (12/2026):** Im direkten Vergleich\n  deutlich aromatischer als das klassisch abgetropfte Wasser.\n- **Espresso aus der Kapselmaschine:** bequem und konstant; seit der Schuss nicht\n  mehr geshakt wird, ist die Crema egal und die Mokka-Kanne gleichwertig.\n- **Zucker im Parfait 70 g + 25 g Dextrose:** Kälte dämpft Süße\n  überproportional; ohne Alkohol übernimmt die Dextrose die Gefrierpunkt-\n  Senkung des früheren Wodka/Kahlúa-Anteils — teilweise, nicht ganz, deshalb\n  temperieren.\n- **Ein kombinierter Einkauf statt Listen pro Gang:** Export-Buttons der Site\n  hängen an `## Einkaufsliste` + Laden-Gruppen; Gang-Zuordnung steht am Posten.",
       "tags": [
         "quellen"
       ]
     }
   ],
   "derived": {
-    "generatedAt": "2026-12-18T14:59:53Z",
-    "sourceHash": "821f4fd6dd6a5327",
+    "generatedAt": "2026-12-21T15:30:38Z",
+    "sourceHash": "e7b1bea0dc195d66",
     "quantities": [
       {
         "ingredient": "verjus",
@@ -5772,20 +5828,20 @@
       {
         "ingredient": "wodka",
         "total": {
-          "text": "15 ml",
-          "value": 15.0,
-          "max": 15.0,
+          "text": "27 ml",
+          "value": 27.0,
+          "max": 27.0,
           "unit": "ml",
           "approx": false
         },
         "perTask": {
-          "dessert-service": "15 ml Wodka"
+          "dessert-service": "20 ml Wodka + 7 ml Wodka"
         },
         "perCourse": {
           "gang-4": {
-            "text": "15 ml",
-            "value": 15.0,
-            "max": 15.0,
+            "text": "27 ml",
+            "value": 27.0,
+            "max": 27.0,
             "unit": "ml"
           }
         }
@@ -5793,20 +5849,20 @@
       {
         "ingredient": "kahlua",
         "total": {
-          "text": "10 ml",
-          "value": 10.0,
-          "max": 10.0,
+          "text": "27 ml",
+          "value": 27.0,
+          "max": 27.0,
           "unit": "ml",
           "approx": false
         },
         "perTask": {
-          "dessert-service": "10 ml Kahlúa"
+          "dessert-service": "20 ml Kahlúa + 7 ml Kahlúa"
         },
         "perCourse": {
           "gang-4": {
-            "text": "10 ml",
-            "value": 10.0,
-            "max": 10.0,
+            "text": "27 ml",
+            "value": 27.0,
+            "max": 27.0,
             "unit": "ml"
           }
         }
@@ -5877,14 +5933,24 @@
       {
         "ingredient": "tomaten",
         "total": {
-          "text": "2000 g",
+          "text": "2000 g + 410–420 ml",
           "value": 2000.0,
           "max": 2000.0,
           "unit": "g",
-          "approx": false
+          "approx": false,
+          "plus": [
+            {
+              "text": "410–420 ml",
+              "value": 410.0,
+              "max": 420.0,
+              "unit": "ml",
+              "approx": false
+            }
+          ]
         },
         "perTask": {
-          "tomatenwasser-basis": "2 kg vollreife Tomaten"
+          "tomatenwasser-basis": "2 kg vollreife Tomaten",
+          "tomatenwasser-wuerzen-und-anrichten": "350 ml Tomatenwasser + 60–70 ml Tomatenwasser"
         },
         "perCourse": {
           "gang-1": {
@@ -5893,28 +5959,8 @@
             "max": 2000.0,
             "unit": "g"
           }
-        }
-      },
-      {
-        "ingredient": "tomatenwasser",
-        "total": {
-          "text": "410–420 ml",
-          "value": 410.0,
-          "max": 420.0,
-          "unit": "ml",
-          "approx": false
         },
-        "perTask": {
-          "tomatenwasser-wuerzen-und-anrichten": "350 ml Tomatenwasser + 60–70 ml Tomatenwasser"
-        },
-        "perCourse": {
-          "gang-1": {
-            "text": "410–420 ml",
-            "value": 410.0,
-            "max": 420.0,
-            "unit": "ml"
-          }
-        }
+        "unitMixed": true
       },
       {
         "ingredient": "worcestershire-sauce",
@@ -6031,23 +6077,9 @@
       {
         "ingredient": "eiswuerfel",
         "total": {
-          "text": "6–7",
-          "value": 6.0,
-          "max": 7.0,
-          "unit": "Stück",
-          "approx": false
+          "text": ""
         },
-        "perTask": {
-          "dessert-service": "3–4 Eiswürfel + 3 feste Eiswürfel"
-        },
-        "perCourse": {
-          "gang-4": {
-            "text": "6–7",
-            "value": 6.0,
-            "max": 7.0,
-            "unit": "Stück"
-          }
-        }
+        "perTask": {}
       },
       {
         "ingredient": "passiertuecher",
@@ -6057,25 +6089,18 @@
         "perTask": {}
       },
       {
-        "ingredient": "shaker",
+        "ingredient": "kaennchen",
         "total": {
-          "text": "2",
-          "value": 2.0,
-          "max": 2.0,
-          "unit": "Stück",
-          "approx": false
+          "text": ""
         },
-        "perTask": {
-          "dessert-service": "2 separate Shaker/Schraubgläser"
+        "perTask": {}
+      },
+      {
+        "ingredient": "schraubglas",
+        "total": {
+          "text": ""
         },
-        "perCourse": {
-          "gang-4": {
-            "text": "2",
-            "value": 2.0,
-            "max": 2.0,
-            "unit": "Stück"
-          }
-        }
+        "perTask": {}
       },
       {
         "ingredient": "thermoskanne",
@@ -6101,17 +6126,17 @@
       {
         "ingredient": "zucker",
         "total": {
-          "text": "70 g + 22 ml",
-          "value": 70.0,
-          "max": 70.0,
+          "text": "170 g + 1 EL",
+          "value": 170.0,
+          "max": 170.0,
           "unit": "g",
           "approx": false,
           "plus": [
             {
-              "text": "22 ml",
-              "value": 22.0,
-              "max": 22.0,
-              "unit": "ml",
+              "text": "1 EL",
+              "value": 1.0,
+              "max": 1.0,
+              "unit": "EL",
               "approx": false
             }
           ]
@@ -6119,13 +6144,13 @@
         "perTask": {
           "mango-gel": "1 EL Zucker",
           "parfait": "70 g Zucker",
-          "dessert-service": "5 ml Zuckersirup + 2 ml Zuckersirup"
+          "espresso-sirup": "100 g Zucker"
         },
         "perCourse": {
           "gang-4": {
-            "text": "70 g",
-            "value": 70.0,
-            "max": 70.0,
+            "text": "170 g",
+            "value": 170.0,
+            "max": 170.0,
             "unit": "g"
           }
         },
@@ -6229,7 +6254,7 @@
       {
         "ingredient": "salz",
         "total": {
-          "text": "24–25 g + 1½ TL + 4 Prise",
+          "text": "24–25 g + 1½ TL + 5 Prise",
           "value": 24.0,
           "max": 25.0,
           "unit": "g",
@@ -6243,9 +6268,9 @@
               "approx": false
             },
             {
-              "text": "4 Prise",
-              "value": 4.0,
-              "max": 4.0,
+              "text": "5 Prise",
+              "value": 5.0,
+              "max": 5.0,
               "unit": "Prise",
               "approx": false
             }
@@ -6261,7 +6286,8 @@
           "rosenkohl-zweierlei": "12 g Salz/L",
           "ochsenbacke-und-service": "1 Prise Salz",
           "parfait": "1 g Salz",
-          "kaffee-crumble": "1 Prise Salz"
+          "kaffee-crumble": "1 Prise Salz",
+          "espresso-sirup": "1 Prise Salz"
         },
         "perCourse": {
           "gang-1": {
@@ -6384,9 +6410,9 @@
             "display": "",
             "inStock": false,
             "buy": {
-              "text": "20 Stück"
+              "text": "10 Stück"
             },
-            "note": "2 Stangen; z. B. Nespresso Arpeggio Decaffeinato oder Specialty-Decaf-Kapseln; reicht für Parfait, Abend und einen Testlauf. Alternative Mokka-Kanne: 250 g Specialty-Decaf-Bohnen, Swiss-Water- oder CO2-Verfahren, dunklere Röstung — billiger Decaf schmeckt flach/sauer, das zeigt sich vor allem im Shakerato"
+            "note": "1 Stange; z. B. Nespresso Arpeggio Decaffeinato oder Specialty-Decaf-Kapseln; 3 Kapseln Reserve. Alternative Mokka-Kanne: 250 g Specialty-Decaf-Bohnen, Swiss-Water- oder CO2-Verfahren, dunklere Röstung — billiger Decaf schmeckt flach/sauer, das zeigt sich vor allem im Sirup"
           },
           {
             "ingredient": "instant-espressopulver",
@@ -6906,29 +6932,29 @@
             "ingredient": "wodka",
             "name": "Wodka, kleine Flasche",
             "need": {
-              "text": "15 ml",
-              "value": 15.0,
-              "max": 15.0,
+              "text": "27 ml",
+              "value": 27.0,
+              "max": 27.0,
               "unit": "ml",
               "approx": false
             },
-            "display": "15 ml",
+            "display": "27 ml",
             "inStock": false,
-            "note": "neutraler 40%er reicht; **nur Espresso-Martini-Schuss** Gang 4 (\\~15 ml pro Trinker)"
+            "note": "neutraler 40%er reicht; **nur Martini-Sirup** Gang 4 (20 ml für 3 Trinker)"
           },
           {
             "ingredient": "kahlua",
             "name": "Kahlúa o. ä. Kaffeelikör, klein",
             "need": {
-              "text": "10 ml",
-              "value": 10.0,
-              "max": 10.0,
+              "text": "27 ml",
+              "value": 27.0,
+              "max": 27.0,
               "unit": "ml",
               "approx": false
             },
-            "display": "10 ml",
+            "display": "27 ml",
             "inStock": false,
-            "note": "**nur Schuss** Gang 4 (\\~10 ml pro Trinker)"
+            "note": "**nur Martini-Sirup** Gang 4 (20 ml für 3 Trinker)"
           },
           {
             "ingredient": "frittieroel",
@@ -6997,35 +7023,30 @@
         "items": [
           {
             "ingredient": "tomaten",
-            "name": "Tomaten",
+            "name": "Tomaten, vollreif",
             "need": {
-              "text": "2000 g",
+              "text": "2000 g + 410–420 ml",
               "value": 2000.0,
               "max": 2000.0,
               "unit": "g",
-              "approx": false
+              "approx": false,
+              "plus": [
+                {
+                  "text": "410–420 ml",
+                  "value": 410.0,
+                  "max": 420.0,
+                  "unit": "ml",
+                  "approx": false
+                }
+              ]
             },
-            "display": "2000 g",
-            "inStock": true,
+            "display": "2000 g + 410–420 ml",
+            "inStock": false,
             "buy": {
               "text": "2 kg"
             },
             "pantry": true,
-            "note": "für das Tomatenwasser, erledigt 09/2026"
-          },
-          {
-            "ingredient": "tomatenwasser",
-            "name": "Tomatenwasser",
-            "need": {
-              "text": "410–420 ml",
-              "value": 410.0,
-              "max": 420.0,
-              "unit": "ml",
-              "approx": false
-            },
-            "display": "410–420 ml",
-            "inStock": true,
-            "pantry": true
+            "note": "Saison-Teil Aug/Sep: als gesalzenes Püree einfrieren; im Winter prüfen, ob noch Püree-Blöcke im Gefrierfach liegen"
           },
           {
             "ingredient": "worcestershire-sauce",
@@ -7131,19 +7152,15 @@
             "ingredient": "eiswuerfel",
             "name": "Eiswürfel",
             "need": {
-              "text": "6–7",
-              "value": 6.0,
-              "max": 7.0,
-              "unit": "Stück",
-              "approx": false
+              "text": ""
             },
-            "display": "6–7",
+            "display": "",
             "inStock": false,
             "buy": {
-              "text": "3–4 Formen voll oder 1 Beutel"
+              "text": "3 Formen voll oder 1 Beutel"
             },
             "pantry": true,
-            "note": "2 kg; rechtzeitig vorfrieren; Eiswasser für Kräuteröl, Concassé und Rosenkohlblätter + \\~12 feste Würfel zum Shaken (Gang 4)"
+            "note": "2 kg; rechtzeitig vorfrieren; Eiswasser für Kräuteröl, Concassé und Rosenkohlblätter"
           },
           {
             "ingredient": "passiertuecher",
@@ -7160,22 +7177,32 @@
             "note": "das Kräuteröl-Tuch nicht für Jus oder Tomatenwasser wiederverwenden; Drip-Thaw (Gang 1), Kräuteröl (Gang 1), Jus (Gang 3)"
           },
           {
-            "ingredient": "shaker",
-            "name": "Shaker oder dickwandige Schraubgläser",
+            "ingredient": "kaennchen",
+            "name": "kleine Kännchen oder Gießer",
             "need": {
-              "text": "2",
-              "value": 2.0,
-              "max": 2.0,
-              "unit": "Stück",
-              "approx": false
+              "text": ""
             },
-            "display": "2",
+            "display": "",
             "inStock": false,
             "buy": {
               "text": "2"
             },
             "pantry": true,
-            "note": "ein Gefäß pro Shake"
+            "note": "Sirup alkoholfrei / Martini-Sirup getrennt"
+          },
+          {
+            "ingredient": "schraubglas",
+            "name": "Schraubglas",
+            "need": {
+              "text": ""
+            },
+            "display": "",
+            "inStock": false,
+            "buy": {
+              "text": "1"
+            },
+            "pantry": true,
+            "note": "Sirup alkoholfrei / Martini-Sirup getrennt"
           },
           {
             "ingredient": "thermoskanne",
@@ -7196,23 +7223,26 @@
             "ingredient": "zucker",
             "name": "Zucker",
             "need": {
-              "text": "70 g + 22 ml",
-              "value": 70.0,
-              "max": 70.0,
+              "text": "170 g + 1 EL",
+              "value": 170.0,
+              "max": 170.0,
               "unit": "g",
               "approx": false,
               "plus": [
                 {
-                  "text": "22 ml",
-                  "value": 22.0,
-                  "max": 22.0,
-                  "unit": "ml",
+                  "text": "1 EL",
+                  "value": 1.0,
+                  "max": 1.0,
+                  "unit": "EL",
                   "approx": false
                 }
               ]
             },
-            "display": "70 g + 1½ EL (22 ml)",
+            "display": "170 g + 1 EL",
             "inStock": false,
+            "buy": {
+              "text": "200 g"
+            },
             "pantry": true
           },
           {
@@ -7284,7 +7314,7 @@
             "ingredient": "salz",
             "name": "Salz",
             "need": {
-              "text": "24–25 g + 1½ TL + 4 Prise",
+              "text": "24–25 g + 1½ TL + 5 Prise",
               "value": 24.0,
               "max": 25.0,
               "unit": "g",
@@ -7298,15 +7328,15 @@
                   "approx": false
                 },
                 {
-                  "text": "4 Prise",
-                  "value": 4.0,
-                  "max": 4.0,
+                  "text": "5 Prise",
+                  "value": 5.0,
+                  "max": 5.0,
                   "unit": "Prise",
                   "approx": false
                 }
               ]
             },
-            "display": "24–25 g + 1½ TL + 4 Prise",
+            "display": "24–25 g + 1½ TL + 5 Prise",
             "inStock": false,
             "pantry": true
           },

@@ -262,8 +262,8 @@
   "path": "../menues/menue-november.json",
   "title": "Menü November — Tomatenwasser / Kaisergranat / Ochsenbacke / Espresso-Parfait",
   "group": "menues",
-  "wip": true,
-  "cooked": false
+  "wip": false,
+  "cooked": true
  },
  {
   "path": "../schwangerschaft/bouillabaisse.json",

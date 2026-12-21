@@ -4,7 +4,6 @@
   - [Lachs-Confit — in Olivenöl pochierter Lachs mit warmem Linsensalat (4 Portionen)](/gerichte/lachs-confit-linsensalat.md)
   - [Vitello tonnato — rosa Kalbsnuss mit Thunfisch-Kapern-Sauce (4 Portionen als Hauptgang, 6–8 als Vorspeise)](/gerichte/vitello-tonnato.md)
   - [Burrito-Baukasten — drei Füllungen, als Burrito oder Bowl (3 Portionen)](/mealprep/burrito-baukasten.md)
-  - [Menü November — Tomatenwasser / Kaisergranat / Ochsenbacke / Espresso-Parfait](/menues/menue-november.md)
 - **backen**
   - [✅ Vollkornbrötchen auf Vorrat — Weizen als Leitrezept, Dinkel und Weizen-Roggen als Varianten (12 Stück)](/backen/vollkornbroetchen.md)
 - **desserts**
@@ -43,6 +42,7 @@
   - [✅ Zhēng Dàn — chinesischer gedämpfter Eier-Custard mit knusprigem Schweinehack (3 Portionen)](/gerichte/zheng-dan.md)
 - **menues**
   - [✅ Degustationsmenü — Hochzeitstag (4 Personen)](/menues/menue-hochzeitstag.md)
+  - [✅ Menü November — Tomatenwasser / Kaisergranat / Ochsenbacke / Espresso-Parfait](/menues/menue-november.md)
 - **schwangerschaft**
   - [Bouillabaisse mit Fenchel-Orange-Salat (Schwangerschafts-Version, 2 Erwachsene + Kind)](/schwangerschaft/bouillabaisse.md)
   - [Dal-Baukasten — Grundrezept Masoor/Toor Dal + vier Varianten (4 Portionen als Hauptgericht)](/schwangerschaft/dal-baukasten.md)
