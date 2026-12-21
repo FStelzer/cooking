@@ -4,349 +4,399 @@
   "title": "Vollkornbrötchen auf Vorrat — Weizen als Leitrezept, Dinkel und Weizen-Roggen als Varianten (12 Stück)",
   "group": "backen",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Weizenvollkornmehl, fein Weizenmehl Type 1050 Roggenvollkornmehl Dinkelvollkornmehl, fein Honig Sonnenblumenkerne zum Wälzen Frischhefe Flohsamenschalen Backmalz, inaktiv Brotgewürz, gemahlen Salz, fein Butter Wasser"
  },
  {
   "path": "../desserts/pistazien-himbeer-cheesecake.json",
   "title": "Pistazien-Himbeer-Cheesecake (no-bake, Ø 22 cm, \\~12 Stücke)",
   "group": "desserts",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Mascarpone Schlagsahne Butter Butterkekse oder Digestive weiße Schokolade Vanillezucker Zitrone frische Himbeeren rote Johannisbeeren Blaubeeren TK-Himbeeren Pistaziencreme Pistazienkerne, gesalzen-geröstet, gehackt Zucker Speisestärke Milch Salz Wasser"
  },
  {
   "path": "../eis/schokoladeneis-dunkel.json",
   "title": "Dunkles Schokoladeneis — Crème-anglaise-Basis (ca. 1 l, 8–10 Kugeln)",
   "group": "eis",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Vollmilch Schlagsahne Eier Zartbitterschokolade 70 % Kakaopulver, ungesüßt Dextrose Zucker Salz Wasser"
  },
  {
   "path": "../gerichte/amatriciana.json",
   "title": "Amatriciana — Guanciale, San-Marzano-Tomaten, Pecorino (3 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Guanciale, am Stück Pecorino Romano DOP, am Stück Tomaten, geschält: San Marzano DOP Pasta, bronzegezogen: Spaghetti, Bucatini oder Rigatoni Weißwein, trocken ** Olivenöl, nativ extra Chilischoten, getrocknet Salz Wasser"
  },
  {
   "path": "../gerichte/blanquette-de-veau.json",
   "title": "Blanquette de Veau — Kalbsragout in heller Samtsauce mit Perlzwiebeln und Champignons (4 Portionen + Reste)",
   "group": "gerichte",
   "wip": true,
-  "cooked": false
+  "cooked": false,
+  "search": "Karotten Lauch Staudensellerie Zwiebel Perlzwiebeln kleine weiße Champignons Petersilie Thymian Zitronen Kalbsschulter ohne Knochen Sahne Eier Butter Basmatireis Mehl Nelken Lorbeerblätter weiße Pfefferkörner Weißer Pfeffer, gemahlen Muskat Salz Prise Zucker Wasser"
  },
  {
   "path": "../gerichte/bo-luc-lac.json",
   "title": "Bò lúc lắc — vietnamesisches „Shaking Beef\" mit Brunnenkresse-Salat (4 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Rindfleisch, Entrecôte/Ribeye am Stück Brunnenkresse Tomaten, fest Zwiebel, rot, groß Frühlingszwiebeln Knoblauch Limetten Butter Austernsauce Fischsauce Sojasauce, hell Reisessig, ungewürzt Jasminreis Öl, neutral Zucker Salz Pfeffer, schwarz, aus der Mühle Wasser"
  },
  {
   "path": "../gerichte/bouillabaisse.json",
   "title": "Bouillabaisse mit Fenchel-Orange-Salat (2 Erwachsene + Kind)",
   "group": "gerichte",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Fischkarkassen von weißen Fischen Heilbutt oder Seeteufel Wolfsbarsch oder Petersfisch Gambas mit Schale Vongole oder Aquakultur-Miesmuscheln Fenchelknollen mittelgroße Zwiebeln kleine rote Zwiebel Lauchstange Knoblauchknolle Knoblauchzehen reife Tomaten frischer Thymian Petersilie Orangen, bio Zitrone Frische Minze kleine mehligkochende Kartoffel sehr frisches Ei Dosentomaten, stückig Oliven, entsteint Sardellenfilets Pistazien trockener Weißwein kleine Flasche Pastis/Pernod Safran Fenchelsamen Sternanis Olivenöl extra vergine Tomatenmark schwarze Pfefferkörner Lorbeerblätter Cayennepfeffer Salz Pfeffer Wasser"
  },
  {
   "path": "../gerichte/brothy-beans.json",
   "title": "Brothy Beans — weiße Bohnen in Parmesan-Kräuter-Brühe mit Blattgemüse (4 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Zwiebel Knoblauch Grünkohl, Wirsing oder frischer Blattspinat Rosmarin Bio-Zitrone frische Salsiccia oder grobe Bratwurst Parmigiano Reggiano DOP am Stück getrocknete weiße Bohnen Fenchelsamen Lorbeerblätter Gutes Olivenöl Salz Pfeffer, schwarz Chiliflocken Wasser"
  },
  {
   "path": "../gerichte/bulgogi.json",
   "title": "Bulgogi — koreanisches „Feuerfleisch\" mit Salat-Wraps (4 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Gochujang Doenjang Gochugaru Kurzkornreis Frühlingszwiebeln Kimchi Perilla-Blätter Rindfleisch, Entrecôte/Ribeye **am Stück** große Nashi-Birne Zwiebel Knoblauch Ingwer Karotte Kopfsalate Salatgurke Sojasauce Sesamöl, geröstet Sesam, geröstet Brauner Zucker Reisessig Honig Pfeffer, schwarz Öl, neutral Salz Wasser"
  },
  {
   "path": "../gerichte/bun-cha.json",
   "title": "Bún chả (Hanoi-Style) — gegrilltes Schweinefleisch in warmem Nước chấm (4 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Bún-Nudeln, getrocknet Fischsauce Reisessig Austernsauce Thai-Basilikum Frühlingszwiebeln Schweinehack, **20–25 % Fett** Schweinebauch ohne Knochen, ohne Schwarte, in **\\~5 mm dünnen Scheiben** Kohlrabi Karotten Salatgurke Kopfsalat Minze Koriander Limetten Schalotten Knoblauch frische rote Chilis Zucker Schwarzer Pfeffer, ganze Körner Neutrales Öl Salz Wasser"
  },
  {
   "path": "../gerichte/ca-kho-to.json",
   "title": "Cá kho tộ — vietnamesischer Karamell-Schmorfisch (4 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Lachssteaks à \\~330 g, quer mit Haut Fischsauce Kokoswasser, pur/ungesüßt Jasminreis Schalotten Knoblauchzehen Ingwer Frühlingszwiebeln Zitrone Karotten Radieschen Pak Choi oder 1 Kopf Brokkoli frische rote Chilis Zucker Pfeffer, schwarz, ganz Reisessig Küchengarn oder Zahnstocher Öl, neutral Salz Wasser"
  },
  {
   "path": "../gerichte/cacio-e-pepe.json",
   "title": "Cacio e Pepe — Pecorino, Pfeffer, Nudelwasser (3 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Pecorino Romano DOP, am Stück Pasta, bronzegezogen: Tonnarelli oder Spaghetti Pfeffer, schwarz, ganze Körner Salz Wasser"
  },
  {
   "path": "../gerichte/carbonara.json",
   "title": "Carbonara — Guanciale, Eigelb, Pecorino, Pfeffer (3 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Guanciale, am Stück Pecorino Romano DOP, am Stück Parmigiano Reggiano, am Stück Eier Pasta, bronzegezogen: Rigatoni oder Spaghetti Pfeffer, schwarz, ganze Körner Salz Wasser"
  },
  {
   "path": "../gerichte/char-siu.json",
   "title": "Char Siu — kantonesisches BBQ-Schwein mit kalten Sesamnudeln (4 Portionen + Reste)",
   "group": "gerichte",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Pak Choi Frühlingszwiebeln Ramen-Nudeln, getrocknet Tofu, rot fermentiert Maltose Sesampaste, chinesisch, geröstet Hoisinsauce Helle Sojasauce Dunkle Sojasauce Austernsauce Chinkiang-Essig Fünf-Gewürze-Pulver Chiliöl Schweinenacken ohne Knochen, **am Stück** Salatgurken Karotten Knoblauch Ingwer Koriander Zucker Sesamöl, geröstet Sesam, geröstet Weißer Pfeffer Paprikapulver, edelsüß Salz Wasser"
  },
  {
   "path": "../gerichte/chicken-adobo.json",
   "title": "Filipino Chicken Adobo — Hähnchenoberkeulen in Soja-Essig-Knoblauch-Sauce (4 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "große Knolle Knoblauch Tomaten Salatgurke kleine rote Zwiebel Pak Choi Limette Ingwer Frühlingszwiebeln Koriander Hähnchenoberkeulen mit Haut und Knochen Basmatireis Reisessig Sojasauce Lorbeerblätter schwarze Pfefferkörner neutrales Öl Fischsauce Sesamöl Salz Wasser"
  },
  {
   "path": "../gerichte/cochinita-pibil.json",
   "title": "Cochinita Pibil — Schweineschulter in Achiote-Orangen-Marinade (4 Portionen + Reste)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Achiote-Paste Masa harina, nixtamalisiert Tortillapresse Habanero-Backup TK-Bananenblätter, 450–500 g Schweineschulter ohne Knochen, ohne Schwarte Orangen Limetten Grapefruit rote Zwiebeln weiße Zwiebel Roma-Tomaten, reif orange Spitzpaprika Koriander Knoblauch frische Habaneros Einweg-Handschuhe Kreuzkümmel, ganz Pimentkörner Schwarze Pfefferkörner Oregano, getrocknet Salz, grob Schweineschmalz Wasser"
  },
  {
   "path": "../gerichte/hummerbisque.json",
   "title": "Hummerbisque (4 Portionen als Vorspeise)",
   "group": "gerichte",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "lebender oder roher Hummer rohe Garnelen **mit Schale** Schalotten Karotte kleine Fenchelknolle Staudensellerie Knoblauchzehen Thymian Estragon Zitrone Butter Sahne Cognac oder Brandy trockener Weißwein Olivenöl Tomatenmark Langkornreis Lorbeerblatt Wasser oder heller Hühnerfond Cayennepfeffer Salz"
  },
  {
   "path": "../gerichte/imam-bayildi.json",
   "title": "İmam bayıldı — in Olivenöl geschmorte gefüllte Auberginen (4 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "kleine/mittlere Auberginen große Zwiebeln Knoblauchzehen reife Tomaten grüne Spitzpaprika glatte Petersilie Zitrone frische Minze Joghurt Fladenbrot oder Baguette grober Bulgur gutes Olivenöl Tomatenmark Zucker Getrockneter Oregano Salz Pfeffer Pul Biber / Chiliflocken Wasser"
  },
  {
   "path": "../gerichte/karottensuppe-druckkaramellisiert.json",
   "title": "Druck-karamellisierte Karottensuppe — Natron-Maillard im Schnellkochtopf mit knusprigen Kichererbsen (4 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Karotten Zwiebel Ingwer Zitronen glatte Petersilie oder Koriander Hähnchenbrustfilet Butter griechischer Joghurt Kichererbsen kräftige Hühnerbrühe oder Gemüsebrühe Natron Kreuzkümmel, gemahlen Paprika edelsüß Olivenöl Neutrales Öl Salz Schwarzer Pfeffer Mildes Chiliöl Wasser"
  },
  {
   "path": "../gerichte/korean-fried-chicken.json",
   "title": "Korean Fried Chicken — doppelt frittierte Flügel & Oberschenkel mit zwei Saucen (4 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Gochujang Reissirup Gochugaru Frühlingszwiebeln Kurzkornreis Hähnchenflügel Hähnchen-Oberkeulen mit Knochen Rettich, weiß kleiner Spitzkohl große Knolle Knoblauch Ingwer Kartoffelstärke Rapsöl, raffiniert Mineralwasser, stark sprudelnd Sojasauce Honig Ketchup Reisessig Sesamöl, geröstet Sesam, geröstet Weizenmehl Backpulver Zucker Salz Pfeffer, schwarz Wasser"
  },
  {
   "path": "../gerichte/lachs-confit-linsensalat.json",
   "title": "Lachs-Confit — in Olivenöl pochierter Lachs mit warmem Linsensalat (4 Portionen)",
   "group": "gerichte",
   "wip": true,
-  "cooked": false
+  "cooked": false,
+  "search": "Bio-Zitrone Fenchelknolle Schalotte Knoblauchzehen Thymian Petersilie Lachsfilet ohne Haut Belugalinsen Olivenöl Fenchelsamen Lorbeerblatt Rotweinessig Dijonsenf Salz Schwarzer Pfeffer Wasser"
  },
  {
   "path": "../gerichte/lamm-kleftiko.json",
   "title": "Lamm-Kleftiko — im Päckchen geschmortes Lamm mit Kartoffeln (4 Portionen + Reste)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Rigani Graviera oder Kefalotyri Lammschulter mit Knochen festkochende Kartoffeln große Knolle Knoblauch Zitronen rote Zwiebeln Tomaten, reif grüne Paprika Salatgurke frischer Rosmarin Feta Kalamata-Oliven Weißbrot / Fladenbrot trockener Weißwein gutes Olivenöl Rotweinessig Lorbeerblätter Salz Pfeffer Backpapier Küchengarn Wasser"
  },
  {
   "path": "../gerichte/massaman-curry.json",
   "title": "Massaman Curry — Hähnchenkeule, Kartoffeln, Erdnüsse, Paste von Grund auf (4 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Galgant, frisch Korianderwurzeln Chilis, groß und mild, getrocknet Vogelaugenchilis, getrocknet Tamarinde mit Kernen Erdnüsse, roh, ohne Haut Dosen Kokosmilch à 400 ml Jasminreis Röstschalotten Garnelenpaste Fischsauce Palmzucker Reisessig Hähnchenkeulen mit Knochen Schalotten Knoblauch Stängel Zitronengras Kartoffeln, festkochend Koriander im Topf Salatgurke Naturreis Koriandersaat Kreuzkümmel, ganz Kardamom, grün Nelken Zimtstangen Weiße Pfefferkörner Muskatnuss Macis Lorbeerblätter Öl, neutral Salz Zucker Wasser"
  },
  {
   "path": "../gerichte/mezze-libanesisch.json",
   "title": "Libanesische Mezze — Hummus, Moutabal, Muhammara, Labneh, Fatayer & Sambousek (4 Personen als Hauptmahlzeit)",
   "group": "gerichte",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Tahina Granatapfelsirup Za'atar Sumach Aleppo-Pfeffer oder Pul biber Akkawi in Salzlake große arabische/libanesische Fladenbrote Oliven, gemischt große Auberginen rote Spitzpaprika Zitronen Knoblauch Zwiebeln Spinat, frisch glatte Petersilie Salatgurke Karotten Radieschen Granatapfel griechischer Joghurt Mozzarella, niedrigfeucht Feta Butter Ei getrocknete Kichererbsen Mehl, Weizen Type 550 Trockenhefe Natron Walnusskerne Semmelbrösel neutrales Öl Pinienkerne Kreuzkümmel, gemahlen Gutes Olivenöl Zucker Salz Pfeffer Wasser"
  },
  {
   "path": "../gerichte/oktopus-geschmort.json",
   "title": "Geschmorter Oktopus, griechische Art (4 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Oktopus, \\~1,2–1,5 kg rote Zwiebeln Knoblauchzehen festkochende Kartoffeln Zitrone reife Tomaten Salatgurke Feta Kalamata-Oliven Frisches Weißbrot/Baguette Rotwein gutes Olivenöl Rotweinessig Lorbeerblätter schwarze Pfefferkörner Getrockneter Oregano Salz Chiliflocken Wasser"
  },
  {
   "path": "../gerichte/paneer-projekt.json",
   "title": "Paneer-Projekt — selbstgemachter Paneer mit Matar & Palak (4 Portionen, 2 Saucen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "frische Vollmilch 3,8 % Sahne Joghurt Butter Zitronen frischer Blattspinat mittlere Zwiebeln Knoblauch cm Ingwer reife Tomaten grüne Spitzpaprika Salatgurke Koriandergrün TK-Erbsen Cashews, natur Basmatireis Naan oder Fladenbrot Kasuri Methi Kreuzkümmel ganz Garam Masala Kurkuma Koriander gemahlen Paprika edelsüß grüne Kardamomkapseln kleine Zimtstange Nelken Salz Zucker Wasser"
  },
  {
   "path": "../gerichte/ramen-miso-tonkotsu.json",
   "title": "Sapporo-Style Miso-Tonkotsu-Ramen — Menü (6 Schüsseln)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Schweinehalsknochen Schweinefüße, gesägt Schweinehack Rückenspeck Shiro Miso Aka Miso Geröstetes Sesamöl Weiße Sesamsamen Rayu Doubanjiang Reisessig Yuzu-Saft Agar-Agar Pulver Ramen-Nudeln, frisch Panko Sojasprossen dicke Lauchstange Frühlingszwiebeln große Gemüsezwiebeln Knoblauch cm Ingwer Salatgurken frische Beeren Gute Butter Eier Sahne Vollmilch Zuckermais Gelatine Schweineschmalz Sojasauce Mirin Zucker Salz Zitrone Wasser"
  },
  {
   "path": "../gerichte/ramen-shoyu-chintan.json",
   "title": "Shoyu-Ramen mit Hähnchen-Chintan-Brühe (3 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "frische Ramen-Nudeln Kombu Katsuobushi Getrocknete Shiitake Nori Menma Mirin Sake japanische Sojasauce Frühlingszwiebeln Shimeji-Pilze Narutomaki/Kamaboko großes Suppenhuhn Hähnchenflügel Schweinebauch ohne Knochen, am Stück Eier große Zwiebel Lauch Knoblauch cm Ingwer Möhren Zucker Butter oder Öl Küchengarn Wasser"
  },
  {
   "path": "../gerichte/schweinebraten-dunkelbier.json",
   "title": "Schweinebraten mit Dunkelbiersauce — bayerischer Krustenbraten aus der Schulter mit Knödeln und warmem Speck-Krautsalat (4 Portionen + Reste)",
   "group": "gerichte",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Schweineschulter mit Schwarte, ohne Knochen Schweineknochen, gesägt, fleischig Kartoffeln, mehligkochend Weißkohl, klein Zwiebeln Karotte, groß Knollensellerie, klein Knoblauch Petersilie, glatt Speck, durchwachsen, geräuchert, am Stück Milch Eier Knödelbrot Scheibe Toastbrot Bier Mulde Fond-Reduktion Butterschmalz Butter Rapsöl Tomatenmark Weißweinessig Speisestärke Zucker Meersalz, grob Salz Pfeffer Kümmel, ganz Majoran, getrocknet Lorbeerblätter Muskatnuss Wasser"
  },
  {
   "path": "../gerichte/shawarma-libanesisch.json",
   "title": "Hähnchen-Shawarma, libanesisch — mit Toum, Tabbouleh und Batata harra (4 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Markook/Saj-Fladenbrot 7-Gewürz/Baharat Feiner Bulgur Nr. 1, kleinste Packung Salzige Essiggurken rosa eingelegte Rüben Tahina, libanesische/palästinensische Marke Shatta, falls vorhanden Aleppo-Pfeffer/Pul biber Hähnchenschenkel mit Knochen griechischer Joghurt Zitronen Knoblauch mehligkochende Kartoffeln glatte Petersilie Minze Koriander Frühlingszwiebeln feste Tomaten frische rote Chilis neutrales Öl Olivenöl Weißweinessig oder Apfelessig Edelsüßes Paprikapulver Kumin Koriandersaat, gemahlen Cayenne Salz Schwarzer Pfeffer Wasser"
  },
  {
   "path": "../gerichte/tafelspitz.json",
   "title": "Tafelspitz, sommerlich — mit Frittatensuppe und kalten Saucen (4 Portionen + Reste)",
   "group": "gerichte",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Tafelspitz, 1,4–1,5 kg, mit Fettdeckel Rinder-Markknochen, gesägt Zwiebeln Wurzelwerk Lauch Schnittlauch säuerliche Äpfel Zitrone frischer Kren Salatgurke frischer Dill festkochende Kartoffeln Petersilie Eier Milch Weißbrot, entrindet Dunkles Brot glattes Mehl neutrales Öl Dijon-Senf Weißweinessig Zucker Schwarze Pfefferkörner Lorbeer Salz Grobes Salz Wasser"
  },
  {
   "path": "../gerichte/thit-kho-trung.json",
   "title": "Thịt kho trứng — vietnamesisches Karamell-Schweinefleisch mit Eiern (4 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Schweinebauch am Stück Eier Schalotten Knoblauchzehen Salatgurke Karotten kleiner Rettich/Daikon frische rote Chilis Frühlingszwiebeln oder Koriander zum Servieren Fischsauce Kokoswasser Reisessig Jasminreis Zucker Schwarzer Pfeffer Salz Wasser"
  },
  {
   "path": "../gerichte/vitello-tonnato.json",
   "title": "Vitello tonnato — rosa Kalbsnuss mit Thunfisch-Kapern-Sauce (4 Portionen als Hauptgang, 6–8 als Vorspeise)",
   "group": "gerichte",
   "wip": true,
-  "cooked": false
+  "cooked": false,
+  "search": "Zitronen Rucola Kalbsnuss am Stück Eier Thunfisch in Olivenöl Sardellenfilets in Öl kleine Kapern in Lake Kapernäpfel Ciabatta mildes Olivenöl neutrales Öl Salz Weißer Pfeffer Pfeffer Wasser"
  },
  {
   "path": "../gerichte/wiener-saftgulasch.json",
   "title": "Wiener Saftgulasch — Rinderwade im Zwiebel-Paprika-Saft mit Spätzle, Rotkohl ohne Zucker und Blattsalat (10 Personen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Paprikapulver edelsüß Rinderwade ohne Knochen, am Stück Zwiebeln Knoblauch Zitrone, unbehandelt Rotkohl, klein Äpfel, säuerlich Feldsalat Kopfsalat Schweineschmalz à 250 g Eier Butter Mehl Vollkornnudeln Tube Tomatenmark Apfelessig Kümmel, ganz Majoran, getrocknet Lorbeerblätter Salz Pfeffer Senf, mittelscharf Rapsöl Nelken Wacholderbeeren Pimentkörner Zimtstange Muskatnuss Chiliflocken Wasser"
  },
  {
   "path": "../gerichte/zheng-dan.json",
   "title": "Zhēng Dàn — chinesischer gedämpfter Eier-Custard mit knusprigem Schweinehack (3 Portionen)",
   "group": "gerichte",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Eier Schweinehack Brokkoli Frühlingszwiebeln Ingwer Knoblauch Hühnerbrühe Sojasauce Austernsauce Geröstetes Sesamöl Speisestärke Neutrales Öl Salz Pfeffer, weiß oder schwarz Mildes Chiliöl Wasser"
  },
  {
   "path": "../mealprep/burrito-baukasten.json",
   "title": "Burrito-Baukasten — drei Füllungen, als Burrito oder Bowl (3 Portionen)",
   "group": "mealprep",
   "wip": true,
-  "cooked": false
+  "cooked": false,
+  "search": "Chipotles in Adobo Zwiebeln Rote Zwiebel Limetten Orange Grapefruit Rote Paprika Jalapeño Romana-Herzen Koriander Hähnchenkeule ohne Knochen und Haut Rinderhack Schweineschulter ohne Knochen Cheddar oder mittelalter Gouda, am Stück Griechischer Joghurt 10 % Schwarze Bohnen Tomaten, gehackt Salsa, mittelscharf Vollkorn-Wraps, groß Grüne Oliven ohne Stein Achiote-Paste Knoblauch Tomatenmark Kreuzkümmel, gemahlen Oregano, getrocknet Zimt, gemahlen Neutrales Öl Weißweinessig Salz Pfeffer Zucker Backpapier Wasser"
  },
  {
   "path": "../menues/menue-hochzeitstag.json",
   "title": "Degustationsmenü — Hochzeitstag (4 Personen)",
   "group": "menues",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Jakobsmuscheln, frisch, ohne Schale Entenbrüste Blumenkohl, groß Sellerieknolle, groß Kartoffeln, festkochend Bundmöhren Birnen Granny-Smith-Äpfel Sauerkirschen Schalotten Thymian, frisch Staudensellerie Zitronen Sahne Butter Eier Vollmilch Haselnüsse Pekannüsse Zucker, fein Vanilleschote Zimtstange oder 2 Sternanis Amarettini oder Spekulatius Fleur de Sel Geflügelfond Butterschmalz oder Ghee Portwein Salz, fein Pfeffer, schwarz Weißer Pfeffer Muskatnuss Olivenöl, gut Öl, neutral, zum Braten Wasser"
  },
  {
   "path": "../menues/menue-november.json",
   "title": "Menü November — Tomatenwasser / Kaisergranat / Ochsenbacke / Espresso-Parfait",
   "group": "menues",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Verjus Decaf-Kapseln für die Kapselmaschine Instant-Espressopulver **entkoffeiniert**, klein Kaisergranat Ochsenbacken Kalbsknochen Ochsenschwanz Sauerteigbrot mit kräftiger Kruste Kaisergranat TK Cherry-/Datteltomaten Limetten Zitrone Ingwer, kleines Stück Schalotten Zwiebel Karotte Knollensellerie Rosenkohl Meerrettich, frisch Knoblauch Petersilie Schnittlauch Thymian Basilikum TK-Mango Vanilleeis, kleine Packung Butter Sauerrahmbutter für den Tisch Sahne Vollmilch Eier Agar-Agar Kakaonibs, klein Dextrose Brauner Zucker Roter Traubensaft Wodka, kleine Flasche Kahlúa o. ä. Kaffeelikör, klein Frittieröl Selleriesalz Weißer Pfeffer, ganz Tomaten, vollreif Worcestershire-Sauce Mildes Chiliöl Weißweinessig Sherryessig oder Rotweinessig Butterschmalz Salzflocken Kaffeefilter Filterhalter oder Sieb Eiswürfel Passiertücher, sauber und geruchsneutral kleine Kännchen oder Gießer Schraubglas Thermoskanne, klein Zucker Mehl Muskat Tomatenmark Lorbeer Salz Öl Wasser"
  },
  {
   "path": "../schwangerschaft/bouillabaisse.json",
   "title": "Bouillabaisse mit Fenchel-Orange-Salat (Schwangerschafts-Version, 2 Erwachsene + Kind)",
   "group": "schwangerschaft",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Fischkarkassen von weißen Fischen Kabeljau-Rücken oder Dorade Wolfsbarsch oder Petersfisch Gambas mit Schale Vongole oder Aquakultur-Miesmuscheln Fenchelknollen mittelgroße Zwiebeln kleine rote Zwiebel Lauchstange Knoblauchknolle Knoblauchzehen reife Tomaten frischer Thymian Petersilie Orangen, bio Zitrone Frische Minze mehligkochende Kartoffeln Dosentomaten, stückig Oliven, entsteint Kapern Pistazien Scheiben Vollkorn-Sauerteigbrot Safran Fenchelsamen Sternanis Olivenöl extra vergine Tomatenmark Weißweinessig schwarze Pfefferkörner Lorbeerblätter Cayennepfeffer Salz Pfeffer Wasser"
  },
  {
   "path": "../schwangerschaft/dal-baukasten.json",
   "title": "Dal-Baukasten — Grundrezept Masoor/Toor Dal + vier Varianten (4 Portionen als Hauptgericht)",
   "group": "schwangerschaft",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Zwiebeln, groß Knoblauch Ingwer Tomaten, reif Salatgurke Rote Zwiebel Zitronen Koriandergrün Blattspinat, frisch Hokkaido, klein Schalotten Ghee Joghurt, griechisch 10 % Eier Butter Sahne Masoor Weizen-Vollkornmehl Kidneybohnen, getrocknet Passierte Tomaten Curryblätter Kokosnuss, frisch gerieben Moong Dal, gelb Kokosöl Senfsamen, kleine Packung Kashmiri-Chili Hing Chana Dal Amchur Urad Kurkuma Kreuzkümmel ganz Koriander gemahlen Garam Masala Paprika edelsüß Chilis, getrocknet, rot Kasuri Methi Salz Kardamomkapseln, grün Zimtstange Nelken Lorbeerblatt Muskat Holzkohle Wasser"
  },
  {
   "path": "../schwangerschaft/kofta-bil-tahini.json",
   "title": "Kofta bil tahini — Ofen-Kofta in Tahina-Zitronen-Sauce mit Blumenkohl und Gurken-Joghurt (4 Portionen, optional + 3 Meal-Prep-Boxen)",
   "group": "schwangerschaft",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "Blumenkohl Zwiebeln Tomaten Salatgurke glatte Petersilie Zitronen Knoblauch Lammhack oder Rinderhack griechischer Joghurt grober Bulgur Pinienkerne Tahina Sumach Baharat Kreuzkümmel, gemahlen Getrocknete Minze Olivenöl Butter Salz Schwarzer Pfeffer Wasser"
  },
  {
   "path": "../schwangerschaft/mezze-teller.json",
   "title": "Libanesischer Mezze-Teller — Hummus, Moutabal, Muhammara, Labneh & Kafta (Schwangerschafts-Version, 4 Personen)",
   "group": "schwangerschaft",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Tahina Granatapfelsirup Za'atar Baharat Aleppo-Pfeffer oder Pul biber Oliven, gemischt große Auberginen rote Spitzpaprika Zitronen Knoblauch Zwiebel glatte Petersilie Salatgurke Karotten Radieschen rote Paprika Kohlrabi Staudensellerie Granatapfel Tomaten Lammhack oder Rinderhack * griechischer Joghurt Vollkorn-Fladen getrocknete Kichererbsen Natron Walnusskerne Semmelbrösel Kreuzkümmel, gemahlen Piment, gemahlen Gutes Olivenöl Salz Schwarzer Pfeffer Wasser"
  },
  {
   "path": "../schwangerschaft/pescado-a-la-sal.json",
   "title": "Pescado a la sal — Wolfsbarsch in der Salzkruste mit Salsa verde, Grillgemüse und Linsensalat (2 Erwachsene + Kind)",
   "group": "schwangerschaft",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "ganzer Wolfsbarsch oder Dorade, 1,2–1,5 kg Zitronen Fenchelknolle mit Grün mittlere Zucchini rote Spitzpaprika rote Zwiebel Schalotten glatte Petersilie Thymian Knoblauchzehen Basilikum oder Minze Eier grobes Meersalz Linsen Kapern gutes Olivenöl Weißweinessig oder Sherryessig Dijon-Senf Lorbeerblatt Schwarzer Pfeffer Salz Wasser"
  },
  {
   "path": "../schwangerschaft/poulet-au-vinaigre.json",
   "title": "Poulet au vinaigre (Lyon) — Hähnchenschenkel in Essig-Tomaten-Sauce mit grünen Bohnen (4 Portionen)",
   "group": "schwangerschaft",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Hähnchenschenkel mit Knochen und Haut Crème fraîche Butter Schalotten Knoblauchzehen reife Tomaten grüne Bohnen Estragon Thymian Zitrone Vollkorn-Bandnudeln gereifter Weißweinessig Hühnerbrühe Tomatenmark Lorbeerblätter neutrales Öl Salz Schwarzer Pfeffer Wasser"
  },
  {
   "path": "../schwangerschaft/shakshuka.json",
   "title": "Shakshuka mit festen Eiern und Feta (2 Erwachsene + Kind)",
   "group": "schwangerschaft",
   "wip": false,
-  "cooked": true
+  "cooked": true,
+  "search": "rote Paprika Zwiebel Knoblauchzehen Strauchtomate glatte Petersilie Eier Feta gehackte Tomaten passierte Tomaten Tube Harissa Roggenvollkornbrot Vollkornbrötchen Schwarze Oliven Tomatenmark Kreuzkümmel, gemahlen Paprikapulver edelsüß Za'atar Olivenöl Butter Salz Schwarzer Pfeffer Wasser"
  },
  {
   "path": "../schwangerschaft/shawarma-teller.json",
   "title": "Hähnchen-Shawarma-Teller, libanesisch — mit Toum, Tabbouleh und Blumenkohl harra (Schwangerschafts-Version, 4 Portionen)",
   "group": "schwangerschaft",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "7-Gewürz/Baharat Feiner Bulgur Nr. 1, kleinste Packung Salzige Essiggurken rosa eingelegte Rüben Tahina, libanesische/palästinensische Marke Shatta, falls vorhanden Aleppo-Pfeffer/Pul biber Hähnchenschenkel mit Knochen griechischer Joghurt Zitronen Knoblauch großer Blumenkohl glatte Petersilie Minze Koriander Frühlingszwiebeln feste Tomaten frische rote Chilis Vollkorn-Fladen neutrales Öl Olivenöl Weißweinessig oder Apfelessig Edelsüßes Paprikapulver Kumin Koriandersaat, gemahlen Kurkuma Cayenne Salz Schwarzer Pfeffer Wasser"
  },
  {
   "path": "../schwangerschaft/tandoori-haehnchen.json",
   "title": "Tandoori-Hähnchen vom Gasgrill mit Dal tadka & Baingan bharta (4 Portionen)",
   "group": "schwangerschaft",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Hähnchenschenkel oder Keulen mit Knochen griechischer Joghurt 10 % Ghee große Auberginen reife Tomaten mittlere Zwiebeln Knoblauch cm Ingwer Zitronen Koriandergrün Salatgurke Weizen-Vollkornmehl Toor Dal Kashmiri-Chilipulver Atta Senföl Paprika edelsüß Garam Masala Koriander gemahlen Kreuzkümmel Kurkuma Kasuri Methi getrocknete rote Chilis Hing Salz Schwarzer Pfeffer Wasser"
  },
  {
   "path": "../technik/dunkle-bratensauce.json",
   "title": "Dunkle Bratensauce — Biergarten-Stil (ca. 400 ml)",
   "group": "technik",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Schweineknochen, gesägt, fleischig Schweinefuß, gespalten Schweineschwarte oder Bauchabschnitte Gebinde Bratenfond-Konzentrat Zwiebeln Karotten kleine Knolle Knollensellerie Liebstöckel Butter Dunkles Bier Tube Tomatenmark Butterschmalz Kümmel, ganz Majoran, getrocknet Lorbeerblätter Pfefferkörner Öl, neutral Zuckerrübensirup Senf, mittelscharf Apfelessig Sojasauce Salz Pfeffer Wasser"
  },
  {
   "path": "../technik/pfannkuchen-fluffig.json",
   "title": "Fluffige Eierpfannkuchen — Buttermilch + Eischnee (10–12 Stück)",
   "group": "technik",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Eier Buttermilch Butter Mehl, Weizen Type 405 Backpulver Zucker Salz Wasser"
  },
  {
   "path": "../technik/teriyaki-glasur.json",
   "title": "Teriyaki-Glasur für den Grill (1–2 Lachssteaks)",
   "group": "technik",
   "wip": false,
-  "cooked": false
+  "cooked": false,
+  "search": "Sojasauce Mirin Honig oder brauner Zucker Ingwer Knoblauch Sesamöl Fischsauce Wasser"
  }
 ]

@@ -1,4 +1,4 @@
-import { escapeTilde, plainTitle, fmtAmount, fmtClock, highlight, isActive, isoSeconds, moreCount, normalizeState, normalizeTimers,
+import { escapeTilde, plainTitle, matchesQuery, fmtAmount, fmtClock, highlight, isActive, isoSeconds, moreCount, normalizeState, normalizeTimers,
          noteMarkdown, phaseLabel, fmtSpan, resetState, shiftClock, shortTitle, timeline, timerOrigin,
          scaleAmount, scaleStepText, selection, selectionKey, textWithAction, timerChoices, variantText } from "./lib.js";
 
@@ -538,12 +538,24 @@ async function renderPicker() {
   let list = [];
   try { list = await (await fetch("rezepte.json")).json(); } catch {}
   if (!list.length) { main.innerHTML = `<p class="empty">Keine Rezeptliste gefunden (<code>task index</code>).</p>`; return; }
-  let html = "", group = null;
-  for (const r of list) {
-    if (r.group !== group) { group = r.group; html += `<h2>${esc(group)}</h2>`; }
-    html += `<a class="pick" href="?r=${encodeURIComponent(r.path)}">${r.cooked ? "✅ " : ""}${r.wip ? "🚧 " : ""}${esc(plainTitle(r.title))}</a>`;
-  }
-  main.innerHTML = html;
+  main.innerHTML = `<input class="picksearch" id="pickSearch" type="search" placeholder="Rezept suchen …" aria-label="Rezept suchen" autocomplete="off" enterkeyhint="search"><div id="picks"></div>`;
+  const box = $("#pickSearch"), picks = $("#picks");
+  // Nur die Treffer neu zeichnen, das Suchfeld behält Fokus und Eingabe
+  const draw = () => {
+    let html = "", group = null;
+    for (const r of list) {
+      if (!matchesQuery(r, box.value)) continue;
+      if (r.group !== group) { group = r.group; html += `<h2>${esc(group)}</h2>`; }
+      html += `<a class="pick" href="?r=${encodeURIComponent(r.path)}">${r.cooked ? "✅ " : ""}${r.wip ? "🚧 " : ""}${esc(plainTitle(r.title))}</a>`;
+    }
+    picks.innerHTML = html || `<p class="empty">Kein Rezept gefunden.</p>`;
+  };
+  box.addEventListener("input", draw);
+  box.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") { const first = picks.querySelector("a.pick"); if (first) location.href = first.href; }
+    else if (e.key === "Escape" && box.value) { box.value = ""; draw(); }
+  });
+  draw();
 }
 
 // ---- Start -------------------------------------------------------------------

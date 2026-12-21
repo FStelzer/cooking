@@ -106,8 +106,11 @@ def recipe_index() -> str:
             if not f.with_suffix(".json").exists():
                 continue
             title = title_of(f)
+            # Suchtext der Schnellsuche: Zutatennamen (Titel und Ordner nimmt die App selbst dazu)
+            names = [i.get("name", "") for i in json.loads(f.with_suffix(".json").read_text(encoding="utf-8")).get("ingredients") or []]
             items.append({"path": "../" + rel(f.with_suffix(".json")), "title": title.removeprefix("🚧").lstrip(" "),
-                          "group": d.name, "wip": is_wip(title), "cooked": is_cooked(f)})
+                          "group": d.name, "wip": is_wip(title), "cooked": is_cooked(f),
+                          "search": " ".join(dict.fromkeys(n for n in names if n))})
     return json.dumps(items, ensure_ascii=False, indent=1) + "\n"
 
 

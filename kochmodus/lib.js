@@ -224,6 +224,17 @@ export function normalizeTimers(raw) {
 export function plainTitle(title) {
   return String(title || "").replace(/\\~/g, "~");
 }
+// Schnellsuche der Rezeptliste: ohne Groß-/Kleinschreibung und Akzente („bo luc lac“ findet „Bò lúc lắc“)
+export function foldText(s) {
+  return String(s || "").toLowerCase().replace(/ß/g, "ss").replace(/đ/g, "d").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+// Alle Begriffe der Eingabe müssen in Titel, Ordner oder Zutaten (`search` aus rezepte.json) vorkommen
+export function matchesQuery(entry, query) {
+  const terms = foldText(query).split(/\s+/).filter(Boolean);
+  if (!terms.length) return true;
+  const hay = foldText(`${plainTitle(entry.title)} ${entry.group || ""} ${entry.search || ""}`);
+  return terms.every((t) => hay.includes(t));
+}
 // Kurzname fürs Dock: „Bò lúc lắc — vietnamesisches …“ → „Bò lúc lắc“. Die Schluss-Klammer fällt weg, wenn sie die
 // Ausbeute nennt („(4 Portionen)“); eine Fassung bleibt unterscheidbar: „Bouillabaisse … (Schwangerschafts-Version)“.
 export function shortTitle(title) {

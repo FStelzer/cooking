@@ -2,7 +2,7 @@
 import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { escapeTilde, fmtAmount, fmtClock, highlight, isoSeconds, noteMarkdown, normalizeState, remainderAfterAction, textWithAction,
-         scaleAmount, scaleStepText, timerChoices, moreCount, resetState, isActive, normalizeTimers, plainTitle, shortTitle, timerOrigin, selection, selectionKey, variantText,
+         scaleAmount, scaleStepText, timerChoices, moreCount, resetState, isActive, normalizeTimers, plainTitle, shortTitle, foldText, matchesQuery, timerOrigin, selection, selectionKey, variantText,
          fmtSpan, phaseLabel, shiftClock, stepSeconds, timeline } from "../kochmodus/lib.js";
 
 const r = JSON.parse(readFileSync(new URL("../schema/beispiele/thit-kho-trung.json", import.meta.url), "utf8"));
@@ -109,6 +109,17 @@ t("Mehr-Hinweis zählt Handgriffe nach der Kurzansicht, nicht den kursiven Schlu
 t("Neu kochen: Haken, Timer, Einkauf weg; Notiz, Faktor, Wahl bleiben", () => {
   const s = resetState({ done: { a: true }, shop: { x: true }, note: "n", factor: 2, order: "gang", variant: { mehl: "dinkel" } });
   assert.deepEqual(s, { done: {}, shop: {}, note: "n", factor: 2, order: "gang", variant: { mehl: "dinkel" } });
+});
+t("Schnellsuche: Akzente/ß egal, alle Begriffe, Titel + Ordner + Zutaten", () => {
+  assert.equal(foldText("Bò lúc lắc Brötchen Soße Đậu"), "bo luc lac brotchen sosse dau");
+  const e = { title: "Bò lúc lắc — „Shaking Beef“ (\\~4 Portionen)", group: "gerichte", search: "Rinderfilet Brunnenkresse Fischsauce" };
+  assert.ok(matchesQuery(e, ""), "leere Eingabe");
+  assert.ok(matchesQuery(e, "  "), "nur Leerzeichen");
+  assert.ok(matchesQuery(e, "luc LAC"), "Titel ohne Akzente");
+  assert.ok(matchesQuery(e, "kresse"), "Zutat, Teilwort");
+  assert.ok(matchesQuery(e, "gerichte beef fisch"), "Ordner + Titel + Zutat");
+  assert.ok(!matchesQuery(e, "beef linsen"), "ein Begriff fehlt");
+  assert.ok(matchesQuery({ title: "Dal" }, "dal") && !matchesQuery({ title: "Dal" }, "x"), "ohne search-Feld");
 });
 t("Timer rezeptübergreifend: Herkunft nur bei fremdem Rezept, Kurztitel", () => {
   assert.equal(shortTitle("🚧 Bò lúc lắc — vietnamesisches „Shaking Beef“ (4 Portionen)"), "Bò lúc lắc");

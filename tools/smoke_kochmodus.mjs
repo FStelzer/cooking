@@ -214,6 +214,15 @@ try {
   await page.waitForSelector("a.pick");
   const n = JSON.parse(await (await fetch(`http://127.0.0.1:${PORT}/kochmodus/rezepte.json`)).text()).length;
   assert.equal(await page.locator("a.pick").count(), n, "Rezeptliste = rezepte.json");
+  // Schnellsuche: filtert beim Tippen (ohne Akzente), leer = alles, kein Treffer = Hinweis
+  await page.fill("#pickSearch", "luc lac");
+  assert.equal(await page.locator("a.pick").count(), 1, "Suche „luc lac“ → ein Treffer");
+  assert.match(await page.locator("a.pick").innerText(), /Bò lúc lắc/);
+  await page.fill("#pickSearch", "xyzzy-gibt-es-nicht");
+  assert.equal(await page.locator("a.pick").count(), 0);
+  assert.match(await page.locator("#picks").innerText(), /Kein Rezept gefunden/);
+  await page.fill("#pickSearch", "");
+  assert.equal(await page.locator("a.pick").count(), n, "Suche geleert → wieder alle");
   await page.locator('a.pick:has-text("Bò lúc lắc")').click();
   await page.waitForSelector(".row[data-step]");
   // Schnell-Timer ohne Schrittbezug
