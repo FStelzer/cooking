@@ -3742,240 +3742,13 @@
               "title": "Zubereitung",
               "tasks": [
                 {
-                  "id": "parfait",
-                  "name": "Parfait",
-                  "steps": [
-                    {
-                      "id": "gang-4-pate-a-bombe",
-                      "label": "1",
-                      "heading": "**1. Pâte à bombe (ca. 12 Min.)**",
-                      "title": "Pâte à bombe",
-                      "duration": {
-                        "typical": "PT12M",
-                        "source": "ca. 12 Min.",
-                        "estimated": true
-                      },
-                      "text": "4 Eigelb, 70 g Zucker, 25 g Dextrose, 60 ml ausgekühlten, sehr starken Decaf-Espresso (Ristretto: 3 kurze Kapsel-Bezüge à \\~20 ml), 2 TL entkoffeiniertes Instant-Espressopulver und 1 g Salz (1 kräftige Prise) in einer Schüssel über dem Wasserbad „zur Rose“ dick-cremig aufschlagen: **75–80 °C** (Thermometer — ab 70 °C pasteurisiert, über 84 °C gerinnt es; bei 80 °C vom Wasserbad nehmen, die Schüssel zieht nach). Espresso von Anfang an mit: so bindet er ein, statt später Volumen zu kosten. *60 statt 90 ml: weniger Wasser heißt weniger Eiskristalle in einer Masse ohne Alkohol, und die Bombe schlägt sich leichter auf — das Kaffee-Aroma tragen Ristretto und Instant.*",
-                      "action": "4 Eigelb, 70 g Zucker, 25 g Dextrose, 60 ml ausgekühlten, sehr starken Decaf-Espresso (Ristretto: 3 kurze Kapsel-Bezüge à \\~20 ml), 2 TL entkoffeiniertes Instant-Espressopulver und 1 g Salz (1 kräftige Prise) in einer Schüssel über dem Wasserbad „zur Rose“ dick-cremig aufschlagen: **75–80 °C** (Thermometer — ab 70 °C pasteurisiert, über 84 °C gerinnt es; bei 80 °C vom Wasserbad nehmen, die Schüssel zieht nach).",
-                      "limits": [
-                        "75–80 °C"
-                      ],
-                      "why": "60 statt 90 ml: weniger Wasser heißt weniger Eiskristalle in einer Masse ohne Alkohol, und die Bombe schlägt sich leichter auf — das Kaffee-Aroma tragen Ristretto und Instant.",
-                      "temps": [
-                        {
-                          "kind": "ziel",
-                          "text": "75–80 °C",
-                          "min": 75,
-                          "max": 80
-                        },
-                        {
-                          "kind": "ziel",
-                          "text": "70 °C",
-                          "value": 70
-                        },
-                        {
-                          "kind": "max",
-                          "text": "84 °C",
-                          "value": 84
-                        },
-                        {
-                          "kind": "ziel",
-                          "text": "80 °C",
-                          "value": 80
-                        }
-                      ],
-                      "ingredients": [
-                        {
-                          "ref": "eier",
-                          "amount": {
-                            "text": "4 Eigelb",
-                            "value": 4.0,
-                            "unit": "Stück"
-                          }
-                        },
-                        {
-                          "ref": "zucker",
-                          "amount": {
-                            "text": "70 g Zucker",
-                            "value": 70.0,
-                            "unit": "g"
-                          }
-                        },
-                        {
-                          "ref": "dextrose",
-                          "amount": {
-                            "text": "25 g Dextrose",
-                            "value": 25.0,
-                            "unit": "g"
-                          }
-                        },
-                        {
-                          "ref": "instant-espressopulver",
-                          "amount": {
-                            "text": "2 TL entkoffeiniertes Instant-Espressopulver",
-                            "value": 2.0,
-                            "unit": "TL"
-                          }
-                        },
-                        {
-                          "ref": "salz",
-                          "amount": {
-                            "text": "1 g Salz",
-                            "value": 1.0,
-                            "unit": "g"
-                          }
-                        }
-                      ],
-                      "meta": "*jederzeit · Herd · fertig bei 75–80 °C*",
-                      "claims": [
-                        {
-                          "resource": "hob",
-                          "units": 1
-                        }
-                      ],
-                      "endCondition": {
-                        "type": "temperature",
-                        "text": "bei 75–80 °C",
-                        "value": 75
-                      },
-                      "attention": "active",
-                      "after": []
-                    },
-                    {
-                      "id": "gang-4-kaltschlagen",
-                      "label": "2",
-                      "heading": "**2. Kaltschlagen (5–8 Min.)**",
-                      "title": "Kaltschlagen",
-                      "duration": {
-                        "min": "PT5M",
-                        "max": "PT8M",
-                        "source": "5–8 Min."
-                      },
-                      "text": "Vom Wasserbad nehmen und kaltschlagen, bis die Masse unter \\~30 °C ist (Handrührer, 5–8 Min.) — warme Masse schmilzt gleich die Sahne.",
-                      "action": "Vom Wasserbad nehmen und kaltschlagen, bis die Masse unter \\~30 °C ist (Handrührer, 5–8 Min.) — warme Masse schmilzt gleich die Sahne.",
-                      "cues": [
-                        "bis die Masse unter \\~30 °C ist (Handrührer"
-                      ],
-                      "timers": [
-                        {
-                          "label": "Kaltschlagen",
-                          "duration": {
-                            "min": "PT5M",
-                            "max": "PT8M"
-                          },
-                          "text": "5–8 Min."
-                        }
-                      ],
-                      "temps": [
-                        {
-                          "kind": "ziel",
-                          "text": "30 °C",
-                          "value": 30
-                        }
-                      ],
-                      "ingredients": [],
-                      "attention": "active"
-                    },
-                    {
-                      "id": "gang-4-sahne-schlagen",
-                      "label": "3",
-                      "heading": "**3. Sahne schlagen (ca. 4 Min.)**",
-                      "title": "Sahne schlagen",
-                      "duration": {
-                        "typical": "PT4M",
-                        "source": "ca. 4 Min.",
-                        "estimated": true
-                      },
-                      "text": "300 ml Sahne zu **weichen Spitzen** schlagen — ausdrücklich nicht steif (beim Falten kommt Scherung dazu, übersteift wird’s buttrig-körnig).",
-                      "action": "300 ml Sahne zu **weichen Spitzen** schlagen — ausdrücklich nicht steif (beim Falten kommt Scherung dazu, übersteift wird’s buttrig-körnig).",
-                      "limits": [
-                        "weichen Spitzen"
-                      ],
-                      "ingredients": [
-                        {
-                          "ref": "sahne",
-                          "amount": {
-                            "text": "300 ml Sahne",
-                            "value": 300.0,
-                            "unit": "ml"
-                          }
-                        }
-                      ],
-                      "meta": "*jederzeit*",
-                      "attention": "active",
-                      "after": []
-                    },
-                    {
-                      "id": "gang-4-unterheben",
-                      "label": "4",
-                      "heading": "**4. Unterheben (ca. 3 Min.)**",
-                      "title": "Unterheben",
-                      "duration": {
-                        "typical": "PT3M",
-                        "source": "ca. 3 Min.",
-                        "estimated": true
-                      },
-                      "text": "⅓ der Eigelbmasse in die Sahne rühren (Konsistenzen angleichen), dann den Rest mit dem Teigschaber locker unterheben — zügig, nicht rühren.",
-                      "action": "⅓ der Eigelbmasse in die Sahne rühren (Konsistenzen angleichen), dann den Rest mit dem Teigschaber locker unterheben — zügig, nicht rühren.",
-                      "ingredients": [],
-                      "meta": "*nach Kaltschlagen, Sahne schlagen*",
-                      "attention": "active",
-                      "after": [
-                        "step:gang-4-kaltschlagen",
-                        "step:gang-4-sahne-schlagen"
-                      ]
-                    },
-                    {
-                      "id": "gang-4-einfrieren",
-                      "label": "5",
-                      "heading": "**5. Einfrieren (über Nacht, passiv)**",
-                      "title": "Einfrieren",
-                      "duration": {
-                        "min": "PT8H",
-                        "max": "PT14H",
-                        "source": "über Nacht"
-                      },
-                      "attention": "passive",
-                      "text": "In die mit Folie ausgelegte 20-cm-Kastenform, glattstreichen, Folie auflegen.\n**Mind. über Nacht** bei voller Gefrierleistung. Die ungefrorene Masse darf ruhig einen Tick zu süß/zu kräftig schmecken: Kälte dämpft beides — beim Salz aber nur probieren, nicht nachlegen (1 g ist bewusst knapp, das bewährte Schokoladeneis liegt bei \\~0,14 %).",
-                      "action": "In die mit Folie ausgelegte 20-cm-Kastenform, glattstreichen, Folie auflegen.",
-                      "limits": [
-                        "Mind. über Nacht"
-                      ],
-                      "ingredients": [],
-                      "meta": "*ergibt Parfait · mind. 8 h*",
-                      "timers": [
-                        {
-                          "label": "Einfrieren",
-                          "duration": {
-                            "min": "PT8H",
-                            "max": "PT14H"
-                          },
-                          "text": "über Nacht"
-                        }
-                      ]
-                    }
-                  ],
-                  "heading": "**Parfait (1–2 Tage vorher, Gefrierfach):**",
-                  "phaseHint": "1–2 Tage vorher",
-                  "produces": [
-                    {
-                      "id": "parfait",
-                      "name": "Parfait",
-                      "hold": {
-                        "min": "PT8H",
-                        "source": "mind. 8 h"
-                      }
-                    }
-                  ]
-                },
-                {
                   "id": "kaffee-crumble",
                   "name": "Kaffee-Crumble",
                   "steps": [
                     {
                       "id": "gang-4-kaffee-crumble",
-                      "label": "6",
-                      "heading": "**6. Kaffee-Crumble (ca. 20–25 Min.)**",
+                      "label": "1",
+                      "heading": "**1. Kaffee-Crumble (ca. 20–25 Min.)**",
                       "title": "Kaffee-Crumble",
                       "duration": {
                         "min": "PT20M",
@@ -4084,8 +3857,8 @@
                   "steps": [
                     {
                       "id": "gang-4-espresso-sirup",
-                      "label": "7",
-                      "heading": "**7. Espresso-Sirup (ca. 15 Min. + Abkühlen)**",
+                      "label": "2",
+                      "heading": "**2. Espresso-Sirup (ca. 15 Min. + Abkühlen)**",
                       "title": "Espresso-Sirup",
                       "duration": {
                         "typical": "PT15M",
@@ -4169,65 +3942,253 @@
                   ]
                 },
                 {
+                  "id": "parfait",
+                  "name": "Parfait",
+                  "steps": [
+                    {
+                      "id": "gang-4-pate-a-bombe",
+                      "label": "3",
+                      "heading": "**3. Pâte à bombe (ca. 12 Min.)**",
+                      "title": "Pâte à bombe",
+                      "duration": {
+                        "typical": "PT12M",
+                        "source": "ca. 12 Min.",
+                        "estimated": true
+                      },
+                      "text": "4 Eigelb, 70 g Zucker, 25 g Dextrose, 60 ml ausgekühlten, sehr starken Decaf-Espresso (Ristretto: 3 kurze Kapsel-Bezüge à \\~20 ml), 2 TL entkoffeiniertes Instant-Espressopulver und 1 g Salz (1 kräftige Prise) in einer Schüssel über dem Wasserbad „zur Rose“ dick-cremig aufschlagen: **75–80 °C** (Thermometer — ab 70 °C pasteurisiert, über 84 °C gerinnt es; bei 80 °C vom Wasserbad nehmen, die Schüssel zieht nach). Espresso von Anfang an mit: so bindet er ein, statt später Volumen zu kosten. *60 statt 90 ml: weniger Wasser heißt weniger Eiskristalle in einer Masse ohne Alkohol, und die Bombe schlägt sich leichter auf — das Kaffee-Aroma tragen Ristretto und Instant.*",
+                      "action": "4 Eigelb, 70 g Zucker, 25 g Dextrose, 60 ml ausgekühlten, sehr starken Decaf-Espresso (Ristretto: 3 kurze Kapsel-Bezüge à \\~20 ml), 2 TL entkoffeiniertes Instant-Espressopulver und 1 g Salz (1 kräftige Prise) in einer Schüssel über dem Wasserbad „zur Rose“ dick-cremig aufschlagen: **75–80 °C** (Thermometer — ab 70 °C pasteurisiert, über 84 °C gerinnt es; bei 80 °C vom Wasserbad nehmen, die Schüssel zieht nach).",
+                      "limits": [
+                        "75–80 °C"
+                      ],
+                      "why": "60 statt 90 ml: weniger Wasser heißt weniger Eiskristalle in einer Masse ohne Alkohol, und die Bombe schlägt sich leichter auf — das Kaffee-Aroma tragen Ristretto und Instant.",
+                      "temps": [
+                        {
+                          "kind": "ziel",
+                          "text": "75–80 °C",
+                          "min": 75,
+                          "max": 80
+                        },
+                        {
+                          "kind": "ziel",
+                          "text": "70 °C",
+                          "value": 70
+                        },
+                        {
+                          "kind": "max",
+                          "text": "84 °C",
+                          "value": 84
+                        },
+                        {
+                          "kind": "ziel",
+                          "text": "80 °C",
+                          "value": 80
+                        }
+                      ],
+                      "ingredients": [
+                        {
+                          "ref": "eier",
+                          "amount": {
+                            "text": "4 Eigelb",
+                            "value": 4.0,
+                            "unit": "Stück"
+                          }
+                        },
+                        {
+                          "ref": "zucker",
+                          "amount": {
+                            "text": "70 g Zucker",
+                            "value": 70.0,
+                            "unit": "g"
+                          }
+                        },
+                        {
+                          "ref": "dextrose",
+                          "amount": {
+                            "text": "25 g Dextrose",
+                            "value": 25.0,
+                            "unit": "g"
+                          }
+                        },
+                        {
+                          "ref": "instant-espressopulver",
+                          "amount": {
+                            "text": "2 TL entkoffeiniertes Instant-Espressopulver",
+                            "value": 2.0,
+                            "unit": "TL"
+                          }
+                        },
+                        {
+                          "ref": "salz",
+                          "amount": {
+                            "text": "1 g Salz",
+                            "value": 1.0,
+                            "unit": "g"
+                          }
+                        }
+                      ],
+                      "meta": "*jederzeit · Herd · fertig bei 75–80 °C*",
+                      "claims": [
+                        {
+                          "resource": "hob",
+                          "units": 1
+                        }
+                      ],
+                      "endCondition": {
+                        "type": "temperature",
+                        "text": "bei 75–80 °C",
+                        "value": 75
+                      },
+                      "attention": "active",
+                      "after": []
+                    },
+                    {
+                      "id": "gang-4-kaltschlagen",
+                      "label": "4",
+                      "heading": "**4. Kaltschlagen (5–8 Min.)**",
+                      "title": "Kaltschlagen",
+                      "duration": {
+                        "min": "PT5M",
+                        "max": "PT8M",
+                        "source": "5–8 Min."
+                      },
+                      "text": "Vom Wasserbad nehmen und kaltschlagen, bis die Masse unter \\~30 °C ist (Handrührer, 5–8 Min.) — warme Masse schmilzt gleich die Sahne.",
+                      "action": "Vom Wasserbad nehmen und kaltschlagen, bis die Masse unter \\~30 °C ist (Handrührer, 5–8 Min.) — warme Masse schmilzt gleich die Sahne.",
+                      "cues": [
+                        "bis die Masse unter \\~30 °C ist (Handrührer"
+                      ],
+                      "timers": [
+                        {
+                          "label": "Kaltschlagen",
+                          "duration": {
+                            "min": "PT5M",
+                            "max": "PT8M"
+                          },
+                          "text": "5–8 Min."
+                        }
+                      ],
+                      "temps": [
+                        {
+                          "kind": "ziel",
+                          "text": "30 °C",
+                          "value": 30
+                        }
+                      ],
+                      "ingredients": [],
+                      "attention": "active"
+                    },
+                    {
+                      "id": "gang-4-sahne-schlagen",
+                      "label": "5",
+                      "heading": "**5. Sahne schlagen (ca. 4 Min.)**",
+                      "title": "Sahne schlagen",
+                      "duration": {
+                        "typical": "PT4M",
+                        "source": "ca. 4 Min.",
+                        "estimated": true
+                      },
+                      "text": "300 ml Sahne zu **weichen Spitzen** schlagen — ausdrücklich nicht steif (beim Falten kommt Scherung dazu, übersteift wird’s buttrig-körnig).",
+                      "action": "300 ml Sahne zu **weichen Spitzen** schlagen — ausdrücklich nicht steif (beim Falten kommt Scherung dazu, übersteift wird’s buttrig-körnig).",
+                      "limits": [
+                        "weichen Spitzen"
+                      ],
+                      "ingredients": [
+                        {
+                          "ref": "sahne",
+                          "amount": {
+                            "text": "300 ml Sahne",
+                            "value": 300.0,
+                            "unit": "ml"
+                          }
+                        }
+                      ],
+                      "meta": "*jederzeit*",
+                      "attention": "active",
+                      "after": []
+                    },
+                    {
+                      "id": "gang-4-unterheben",
+                      "label": "6",
+                      "heading": "**6. Unterheben (ca. 3 Min.)**",
+                      "title": "Unterheben",
+                      "duration": {
+                        "typical": "PT3M",
+                        "source": "ca. 3 Min.",
+                        "estimated": true
+                      },
+                      "text": "⅓ der Eigelbmasse in die Sahne rühren (Konsistenzen angleichen), dann den Rest mit dem Teigschaber locker unterheben — zügig, nicht rühren.",
+                      "action": "⅓ der Eigelbmasse in die Sahne rühren (Konsistenzen angleichen), dann den Rest mit dem Teigschaber locker unterheben — zügig, nicht rühren.",
+                      "ingredients": [],
+                      "meta": "*nach Kaltschlagen, Sahne schlagen*",
+                      "attention": "active",
+                      "after": [
+                        "step:gang-4-kaltschlagen",
+                        "step:gang-4-sahne-schlagen"
+                      ]
+                    },
+                    {
+                      "id": "gang-4-einfrieren",
+                      "label": "7",
+                      "heading": "**7. Einfrieren (über Nacht, passiv)**",
+                      "title": "Einfrieren",
+                      "duration": {
+                        "min": "PT8H",
+                        "max": "PT14H",
+                        "source": "über Nacht"
+                      },
+                      "attention": "passive",
+                      "text": "In die mit Folie ausgelegte 20-cm-Kastenform, glattstreichen, Folie auflegen.\n**Mind. über Nacht** bei voller Gefrierleistung. Die ungefrorene Masse darf ruhig einen Tick zu süß/zu kräftig schmecken: Kälte dämpft beides — beim Salz aber nur probieren, nicht nachlegen (1 g ist bewusst knapp, das bewährte Schokoladeneis liegt bei \\~0,14 %).",
+                      "action": "In die mit Folie ausgelegte 20-cm-Kastenform, glattstreichen, Folie auflegen.",
+                      "limits": [
+                        "Mind. über Nacht"
+                      ],
+                      "ingredients": [],
+                      "meta": "*ergibt Parfait · mind. 8 h*",
+                      "timers": [
+                        {
+                          "label": "Einfrieren",
+                          "duration": {
+                            "min": "PT8H",
+                            "max": "PT14H"
+                          },
+                          "text": "über Nacht"
+                        }
+                      ]
+                    }
+                  ],
+                  "heading": "**Parfait (1–2 Tage vorher, Gefrierfach):**",
+                  "phaseHint": "1–2 Tage vorher",
+                  "produces": [
+                    {
+                      "id": "parfait",
+                      "name": "Parfait",
+                      "hold": {
+                        "min": "PT8H",
+                        "source": "mind. 8 h"
+                      }
+                    }
+                  ]
+                },
+                {
                   "id": "dessert-service",
                   "name": "Dessert-Service",
                   "steps": [
                     {
-                      "id": "gang-4-temperieren-und-teller-frosten",
-                      "label": "8",
-                      "heading": "**8. Temperieren und Teller frosten (20–30 Min.)**",
-                      "title": "Temperieren und Teller frosten",
-                      "duration": {
-                        "min": "PT20M",
-                        "max": "PT30M",
-                        "source": "20–30 Min."
-                      },
-                      "text": "Parfait **20–30 Min. vor dem Dessert** vom Gefrierfach in den **Kühlschrank** umsetzen (temperieren — nicht auf die Arbeitsfläche). Dessertteller ins Gefrierfach (15 Min. reichen; **vorher testen, ob 5 tiefe Teller hineinpassen**) — **Teller mit leichter Vertiefung** (Coup-Teller / tiefer Teller mit breitem Rand) bleiben sinnvoll, auch wenn der Sirup kaum noch läuft.",
-                      "action": "Parfait **20–30 Min. vor dem Dessert** vom Gefrierfach in den **Kühlschrank** umsetzen (temperieren — nicht auf die Arbeitsfläche).",
-                      "limits": [
-                        "20–30 Min. vor dem Dessert",
-                        "vorher testen, ob 5 tiefe Teller hineinpassen",
-                        "Teller mit leichter Vertiefung"
-                      ],
-                      "timers": [
-                        {
-                          "label": "Temperieren und Teller frosten",
-                          "duration": {
-                            "typical": "PT15M"
-                          },
-                          "text": "15 Min."
-                        }
-                      ],
-                      "ingredients": [],
-                      "meta": "*jederzeit · 20–30 Min. vor dem Gang*",
-                      "attention": "active",
-                      "after": [],
-                      "start": {
-                        "ref": "course:gang-4:serve",
-                        "offset": {
-                          "min": "-PT30M",
-                          "max": "-PT20M",
-                          "source": "20–30 Min. vor dem Gang"
-                        }
-                      }
-                    },
-                    {
                       "id": "gang-4-martini-sirup-anruehren",
-                      "label": "9",
-                      "heading": "**9. Martini-Sirup anrühren (ca. 3 Min.)**",
+                      "label": "8",
+                      "heading": "**8. Martini-Sirup anrühren (ca. 3 Min.)**",
                       "title": "Martini-Sirup anrühren",
                       "duration": {
                         "typical": "PT3M",
                         "source": "ca. 3 Min.",
                         "estimated": true
                       },
-                      "text": "Zwei Kännchen bereitstellen und **eindeutig auseinanderhalten** (verschiedene Gefäße; das alkoholfreie zuerst füllen). **Kännchen 1 — alkoholfrei:** 40 ml kalten Espresso-Sirup pur (für 2 Personen à 15–20 ml; die GDM-Portion ist 1 TL).\n**Kännchen 2 — Martini-Sirup, für 3 Trinker:** 45 ml kalten Espresso-Sirup mit 20 ml Wodka und 20 ml Kahlúa glatt verrühren (pro Trinker 15 ml Sirup + \\~7 ml Wodka + \\~7 ml Kahlúa). **Kalt rühren, nicht erwärmen** — sonst ist der Kick weg. Beide Kännchen bis zum Servieren in den Kühlschrank. *Der Alkohol verdünnt den Sirup etwa auf Ahornsirup-Konsistenz; läuft er beim nächsten Mal noch zu schnell, den Sirup in Schritt 7 auf 140 g einkochen — nicht am Alkohol sparen.*",
+                      "text": "Zwei Kännchen bereitstellen und **eindeutig auseinanderhalten** (verschiedene Gefäße; das alkoholfreie zuerst füllen). **Kännchen 1 — alkoholfrei:** 40 ml kalten Espresso-Sirup pur (für 2 Personen à 15–20 ml; die GDM-Portion ist 1 TL).\n**Kännchen 2 — Martini-Sirup, für 3 Trinker:** 45 ml kalten Espresso-Sirup mit 20 ml Wodka und 20 ml Kahlúa glatt verrühren (pro Trinker 15 ml Sirup + \\~7 ml Wodka + \\~7 ml Kahlúa). **Kalt rühren, nicht erwärmen** — sonst ist der Kick weg. Beide Kännchen bis zum Servieren in den Kühlschrank. *Der Alkohol verdünnt den Sirup etwa auf Ahornsirup-Konsistenz; läuft er beim nächsten Mal noch zu schnell, den Sirup in Schritt 2 auf 140 g einkochen — nicht am Alkohol sparen.*",
                       "action": "Zwei Kännchen bereitstellen und **eindeutig auseinanderhalten** (verschiedene Gefäße; das alkoholfreie zuerst füllen).",
                       "limits": [
                         "eindeutig auseinanderhalten",
                         "Kalt rühren, nicht erwärmen"
                       ],
-                      "why": "Der Alkohol verdünnt den Sirup etwa auf Ahornsirup-Konsistenz; läuft er beim nächsten Mal noch zu schnell, den Sirup in Schritt 7 auf 140 g einkochen — nicht am Alkohol sparen.",
+                      "why": "Der Alkohol verdünnt den Sirup etwa auf Ahornsirup-Konsistenz; läuft er beim nächsten Mal noch zu schnell, den Sirup in Schritt 2 auf 140 g einkochen — nicht am Alkohol sparen.",
                       "cues": [
                         "bis zum Servieren in den Kühlschrank"
                       ],
@@ -4270,6 +4231,45 @@
                       "after": [
                         "step:gang-4-espresso-sirup"
                       ]
+                    },
+                    {
+                      "id": "gang-4-temperieren-und-teller-frosten",
+                      "label": "9",
+                      "heading": "**9. Temperieren und Teller frosten (20–30 Min.)**",
+                      "title": "Temperieren und Teller frosten",
+                      "duration": {
+                        "min": "PT20M",
+                        "max": "PT30M",
+                        "source": "20–30 Min."
+                      },
+                      "text": "Parfait **20–30 Min. vor dem Dessert** vom Gefrierfach in den **Kühlschrank** umsetzen (temperieren — nicht auf die Arbeitsfläche). Dessertteller ins Gefrierfach (15 Min. reichen; **vorher testen, ob 5 tiefe Teller hineinpassen**) — **Teller mit leichter Vertiefung** (Coup-Teller / tiefer Teller mit breitem Rand) bleiben sinnvoll, auch wenn der Sirup kaum noch läuft.",
+                      "action": "Parfait **20–30 Min. vor dem Dessert** vom Gefrierfach in den **Kühlschrank** umsetzen (temperieren — nicht auf die Arbeitsfläche).",
+                      "limits": [
+                        "20–30 Min. vor dem Dessert",
+                        "vorher testen, ob 5 tiefe Teller hineinpassen",
+                        "Teller mit leichter Vertiefung"
+                      ],
+                      "timers": [
+                        {
+                          "label": "Temperieren und Teller frosten",
+                          "duration": {
+                            "typical": "PT15M"
+                          },
+                          "text": "15 Min."
+                        }
+                      ],
+                      "ingredients": [],
+                      "meta": "*jederzeit · 20–30 Min. vor dem Gang*",
+                      "attention": "active",
+                      "after": [],
+                      "start": {
+                        "ref": "course:gang-4:serve",
+                        "offset": {
+                          "min": "-PT30M",
+                          "max": "-PT20M",
+                          "source": "20–30 Min. vor dem Gang"
+                        }
+                      }
                     },
                     {
                       "id": "gang-4-schneiden",
@@ -5078,8 +5078,8 @@
     }
   ],
   "derived": {
-    "generatedAt": "2026-12-21T15:30:38Z",
-    "sourceHash": "e7b1bea0dc195d66",
+    "generatedAt": "2026-12-21T15:41:53Z",
+    "sourceHash": "50990bcbbe9caa13",
     "quantities": [
       {
         "ingredient": "verjus",
@@ -5127,8 +5127,8 @@
           "approx": false
         },
         "perTask": {
-          "parfait": "2 TL entkoffeiniertes Instant-Espressopulver",
-          "kaffee-crumble": "1 TL entkoffeiniertes Instant-Espressopulver"
+          "kaffee-crumble": "1 TL entkoffeiniertes Instant-Espressopulver",
+          "parfait": "2 TL entkoffeiniertes Instant-Espressopulver"
         },
         "perCourse": {
           "gang-4": {
@@ -6143,8 +6143,8 @@
         },
         "perTask": {
           "mango-gel": "1 EL Zucker",
-          "parfait": "70 g Zucker",
-          "espresso-sirup": "100 g Zucker"
+          "espresso-sirup": "100 g Zucker",
+          "parfait": "70 g Zucker"
         },
         "perCourse": {
           "gang-4": {
@@ -6285,9 +6285,9 @@
           "selleriepueree": "½ TL Salz",
           "rosenkohl-zweierlei": "12 g Salz/L",
           "ochsenbacke-und-service": "1 Prise Salz",
-          "parfait": "1 g Salz",
           "kaffee-crumble": "1 Prise Salz",
-          "espresso-sirup": "1 Prise Salz"
+          "espresso-sirup": "1 Prise Salz",
+          "parfait": "1 g Salz"
         },
         "perCourse": {
           "gang-1": {

@@ -121,9 +121,9 @@ try {
   await page.locator('.chip[data-open="gang-2-reduktion"]').click();
   await page.waitForSelector("#sheet.open");
   assert.match(await page.locator("#sheet .lbl").innerText(), /Kaisergranat.*Beurre-blanc.*Schritt 2\.9/, "Nummer mit Gang-Präfix");
-  // Wischen im Plan folgt der Zeit: nach der Reduktion (17:15) kommt Kalt abschmecken (Gang 1, 18:00), nicht der nächste Gang-2-Chip
+  // Wischen im Plan folgt der Zeit: nach der Reduktion (17:15) kommt der Martini-Sirup (Gang 4, dieselbe Phase), nicht der nächste Gang-2-Chip
   await page.click('#sheet [data-nav="1"]');
-  assert.match(await page.locator("#sheetTitle").innerText(), /Kalt abschmecken/);
+  assert.match(await page.locator("#sheetTitle").innerText(), /Martini-Sirup anrühren/);
   await page.click("#sheet .close");
   await page.click('button[data-view="kochen"]');
   assert.equal(await page.locator(".phase").count(), 18, "18 Phasen in der Kochen-Ansicht");
@@ -134,14 +134,14 @@ try {
   assert.equal(await page.locator(".row.plain").count(), 11, "11 reine Text-Einträge (Metzger, Dry-Brine, Weg B, Brot holen, Tischbutter, Puffer, Ofen, Mango-Gel, Gäste, Brot und Butter, Bräter aus dem Ofen)");
   assert.equal(await page.locator('.phase:has(h2:text("Ohne Platz"))').count(), 0, "alle Schritte im Zeitplan platziert");
   const order = await page.locator(".phase h2").allInnerTexts();
-  assert.deepEqual(order.slice(0, 4), ["Saison-Teil (erledigt 09/2026)", "T-2", "T-1", "Vorabend"], order.join(", "));
+  assert.deepEqual(order.slice(0, 4), ["Saison-Teil (Aug/Sep)", "T-2", "T-1", "Vorabend"], order.join(", "));
   const g2 = page.locator('.phase:has(h2:text("19:25 Uhr — Gang 2")) .row[data-step]').first();
   assert.match(await g2.innerText(), /^2\.13 Teller vorwärmen, Schwänze salzen\n19:25–19:27 · /, "Gang 2 beginnt mit Schritt 2.13, mit Uhrzeit");
-  assert.match(await page.locator("#serveSum").innerText(), /^Gang 1 19:00 · Gang 2 19:25 · Gang 3 20:00 · Gang 4 21:20 · Ende ca\. 21:31$/);
+  assert.match(await page.locator("#serveSum").innerText(), /^Gang 1 19:00 · Gang 2 19:25 · Gang 3 20:00 · Gang 4 21:20 · Ende ca\. 21:27$/);
   assert.match(await page.locator('.phase:has(h2:text("T-1")) .span').innerText(), /aktive Arbeit/);
   // Essenszeit verstellen: alle Uhrzeiten wandern mit, die Wahl überlebt den Reload, ↺ stellt die Vorgabe wieder her
   await page.fill("#serveTime", "18:00"); await page.locator("#serveTime").blur();
-  assert.match(await page.locator("#serveSum").innerText(), /^Gang 1 18:00 · Gang 2 18:25 .* Ende ca\. 20:31$/);
+  assert.match(await page.locator("#serveSum").innerText(), /^Gang 1 18:00 · Gang 2 18:25 .* Ende ca\. 20:27$/);
   assert.equal(await page.locator('.phase h2:text("18:25 Uhr — Gang 2")').count(), 1);
   assert.equal(await page.locator('.phase h2:text("09:00 Uhr (9h vorher)")').count(), 1);
   await page.reload(); await page.waitForSelector(".gantt");

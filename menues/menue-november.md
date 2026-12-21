@@ -883,45 +883,9 @@ Raumtemperatur — sonst schmilzt der Rand, während der Kern noch hart ist) ode
 gefroren schneidet und 3–4 Min. auf dem Teller wartet, bevor der Sirup kommt. Zu hart → **eine** Stellschraube: Dextrose 25 → 40 g
 (Schokoladeneis-Learning), nicht gleichzeitig Zucker oder Espresso ändern.
 
-**Parfait (1–2 Tage vorher, Gefrierfach):**
-
-**1. Pâte à bombe (ca. 12 Min.)**
-*jederzeit · Herd · fertig bei 75–80 °C*
-4 Eigelb, 70 g Zucker, 25 g Dextrose, 60 ml ausgekühlten, sehr starken
-Decaf-Espresso (Ristretto: 3 kurze Kapsel-Bezüge à \~20 ml), 2 TL
-entkoffeiniertes Instant-Espressopulver und 1 g Salz (1 kräftige Prise) in einer
-Schüssel über dem Wasserbad „zur Rose“ dick-cremig aufschlagen: **75–80 °C**
-(Thermometer — ab 70 °C pasteurisiert, über 84 °C gerinnt es; bei 80 °C vom
-Wasserbad nehmen, die Schüssel zieht nach). Espresso von Anfang an mit: so
-bindet er ein, statt später Volumen zu kosten. *60 statt 90 ml: weniger Wasser
-heißt weniger Eiskristalle in einer Masse ohne Alkohol, und die Bombe schlägt
-sich leichter auf — das Kaffee-Aroma tragen Ristretto und Instant.*
-
-**2. Kaltschlagen (5–8 Min.)**
-Vom Wasserbad nehmen und kaltschlagen, bis die Masse unter \~30 °C ist
-(Handrührer, 5–8 Min.) — warme Masse schmilzt gleich die Sahne.
-
-**3. Sahne schlagen (ca. 4 Min.)**
-*jederzeit*
-300 ml Sahne zu **weichen Spitzen** schlagen — ausdrücklich nicht steif (beim
-Falten kommt Scherung dazu, übersteift wird’s buttrig-körnig).
-
-**4. Unterheben (ca. 3 Min.)**
-*nach Kaltschlagen, Sahne schlagen*
-⅓ der Eigelbmasse in die Sahne rühren (Konsistenzen angleichen), dann den Rest
-mit dem Teigschaber locker unterheben — zügig, nicht rühren.
-
-**5. Einfrieren (über Nacht, passiv)**
-*ergibt Parfait · mind. 8 h*
-In die mit Folie ausgelegte 20-cm-Kastenform, glattstreichen, Folie auflegen.
-**Mind. über Nacht** bei voller Gefrierleistung. Die ungefrorene Masse darf
-ruhig einen Tick zu süß/zu kräftig schmecken: Kälte dämpft beides — beim Salz
-aber nur probieren, nicht nachlegen (1 g ist bewusst knapp, das bewährte
-Schokoladeneis liegt bei \~0,14 %).
-
 **Kaffee-Crumble (Vortag, Raumtemperatur):**
 
-**6. Kaffee-Crumble (ca. 20–25 Min.)**
+**1. Kaffee-Crumble (ca. 20–25 Min.)**
 *jederzeit · Ofen 160 °C*
 40 g Mehl, 30 g weiche Butter, 25 g brauner Zucker, 1 TL entkoffeiniertes
 Instant-Espressopulver (oder der Inhalt einer halben Decaf-Kapsel), 20 g Kakaonibs und 1 Prise Salz krümelig verreiben (Nibs von
@@ -931,7 +895,7 @@ Raumtemperatur. **Nie einfrieren oder kühlen** — zieht Feuchtigkeit.
 
 **Espresso-Sirup (Vortag, Kühlschrank, ergibt \~115 ml):**
 
-**7. Espresso-Sirup (ca. 15 Min. + Abkühlen)**
+**2. Espresso-Sirup (ca. 15 Min. + Abkühlen)**
 *jederzeit · Herd · fertig bei 150 g Sirup im Topf*
 Den leeren kleinen Topf wiegen und das Gewicht notieren. 150 ml frischen
 Decaf-Espresso (4 Kapsel-Bezüge à \~40 ml), 100 g Zucker und 1 Prise Salz darin
@@ -944,17 +908,45 @@ fest, teelöffelweise Espresso oder Wasser einrühren. *Bewusst dick gekocht (2
 Teile Zucker auf 1 Teil Flüssigkeit): Die Martini-Version wird mit Alkohol
 wieder verdünnt, und auf dem gefrorenen Parfait soll nichts weglaufen.*
 
+**Parfait (1–2 Tage vorher, Gefrierfach):**
+
+**3. Pâte à bombe (ca. 12 Min.)**
+*jederzeit · Herd · fertig bei 75–80 °C*
+4 Eigelb, 70 g Zucker, 25 g Dextrose, 60 ml ausgekühlten, sehr starken
+Decaf-Espresso (Ristretto: 3 kurze Kapsel-Bezüge à \~20 ml), 2 TL
+entkoffeiniertes Instant-Espressopulver und 1 g Salz (1 kräftige Prise) in einer
+Schüssel über dem Wasserbad „zur Rose“ dick-cremig aufschlagen: **75–80 °C**
+(Thermometer — ab 70 °C pasteurisiert, über 84 °C gerinnt es; bei 80 °C vom
+Wasserbad nehmen, die Schüssel zieht nach). Espresso von Anfang an mit: so
+bindet er ein, statt später Volumen zu kosten. *60 statt 90 ml: weniger Wasser
+heißt weniger Eiskristalle in einer Masse ohne Alkohol, und die Bombe schlägt
+sich leichter auf — das Kaffee-Aroma tragen Ristretto und Instant.*
+
+**4. Kaltschlagen (5–8 Min.)**
+Vom Wasserbad nehmen und kaltschlagen, bis die Masse unter \~30 °C ist
+(Handrührer, 5–8 Min.) — warme Masse schmilzt gleich die Sahne.
+
+**5. Sahne schlagen (ca. 4 Min.)**
+*jederzeit*
+300 ml Sahne zu **weichen Spitzen** schlagen — ausdrücklich nicht steif (beim
+Falten kommt Scherung dazu, übersteift wird’s buttrig-körnig).
+
+**6. Unterheben (ca. 3 Min.)**
+*nach Kaltschlagen, Sahne schlagen*
+⅓ der Eigelbmasse in die Sahne rühren (Konsistenzen angleichen), dann den Rest
+mit dem Teigschaber locker unterheben — zügig, nicht rühren.
+
+**7. Einfrieren (über Nacht, passiv)**
+*ergibt Parfait · mind. 8 h*
+In die mit Folie ausgelegte 20-cm-Kastenform, glattstreichen, Folie auflegen.
+**Mind. über Nacht** bei voller Gefrierleistung. Die ungefrorene Masse darf
+ruhig einen Tick zu süß/zu kräftig schmecken: Kälte dämpft beides — beim Salz
+aber nur probieren, nicht nachlegen (1 g ist bewusst knapp, das bewährte
+Schokoladeneis liegt bei \~0,14 %).
+
 **Dessert-Service (à la minute):**
 
-**8. Temperieren und Teller frosten (20–30 Min.)**
-*jederzeit · 20–30 Min. vor dem Gang*
-Parfait **20–30 Min. vor dem Dessert** vom Gefrierfach in den **Kühlschrank**
-umsetzen (temperieren — nicht auf die Arbeitsfläche).
-Dessertteller ins Gefrierfach (15 Min. reichen; **vorher testen, ob 5 tiefe
-Teller hineinpassen**) — **Teller mit leichter Vertiefung** (Coup-Teller / tiefer
-Teller mit breitem Rand) bleiben sinnvoll, auch wenn der Sirup kaum noch läuft.
-
-**9. Martini-Sirup anrühren (ca. 3 Min.)**
+**8. Martini-Sirup anrühren (ca. 3 Min.)**
 *nach Espresso-Sirup*
 Zwei Kännchen bereitstellen und **eindeutig auseinanderhalten** (verschiedene
 Gefäße; das alkoholfreie zuerst füllen). **Kännchen 1 — alkoholfrei:** 40 ml
@@ -964,7 +956,15 @@ kalten Espresso-Sirup pur (für 2 Personen à 15–20 ml; die GDM-Portion ist 1 
 Wodka + \~7 ml Kahlúa). **Kalt rühren, nicht erwärmen** — sonst ist der Kick weg.
 Beide Kännchen bis zum Servieren in den Kühlschrank. *Der Alkohol verdünnt den
 Sirup etwa auf Ahornsirup-Konsistenz; läuft er beim nächsten Mal noch zu
-schnell, den Sirup in Schritt 7 auf 140 g einkochen — nicht am Alkohol sparen.*
+schnell, den Sirup in Schritt 2 auf 140 g einkochen — nicht am Alkohol sparen.*
+
+**9. Temperieren und Teller frosten (20–30 Min.)**
+*jederzeit · 20–30 Min. vor dem Gang*
+Parfait **20–30 Min. vor dem Dessert** vom Gefrierfach in den **Kühlschrank**
+umsetzen (temperieren — nicht auf die Arbeitsfläche).
+Dessertteller ins Gefrierfach (15 Min. reichen; **vorher testen, ob 5 tiefe
+Teller hineinpassen**) — **Teller mit leichter Vertiefung** (Coup-Teller / tiefer
+Teller mit breitem Rand) bleiben sinnvoll, auch wenn der Sirup kaum noch läuft.
 
 **10. Schneiden (ca. 5 Min.)**
 *nach Temperieren und Teller frosten*
