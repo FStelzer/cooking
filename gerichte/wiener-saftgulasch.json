@@ -307,646 +307,13 @@
       "title": "Zubereitung",
       "tasks": [
         {
-          "id": "gulasch",
-          "name": "Gulasch",
-          "steps": [
-            {
-              "id": "fleisch-schneiden",
-              "label": "1",
-              "heading": "**1. Fleisch schneiden (ca. 30 Min.)**",
-              "title": "Fleisch schneiden",
-              "duration": {
-                "typical": "PT30M",
-                "source": "ca. 30 Min.",
-                "estimated": true
-              },
-              "text": "3,5 kg Rinderwade von losen Fettlappen und den dicken, weißen Sehnenplatten außen befreien — **dünne Silberhaut darf dranbleiben, die Sehnen im Fleisch bleiben drin** — und in Würfel von 4–5 cm schneiden (je 50–60 g). Die Würfel mit 35 g Salz mischen und abgedeckt in den Kühlschrank stellen, bis die Zwiebeln fertig sind; 30 Min. vor dem Einlegen herausnehmen. *Die Sehnen schmelzen beim Schmoren zu Gelatine — sie sind die Bindung des Safts. Große Würfel bleiben saftig; kleine sind nach der langen Schmorzeit trocken. Gründliches Putzen kostet nur Zeit und Fleisch: Was dünn ist, wird in 4 Std. weich.*",
-              "action": "3,5 kg Rinderwade von losen Fettlappen und den dicken, weißen Sehnenplatten außen befreien — **dünne Silberhaut darf dranbleiben, die Sehnen im Fleisch bleiben drin** — und in Würfel von 4–5 cm schneiden (je 50–60 g).",
-              "limits": [
-                "dünne Silberhaut darf dranbleiben, die Sehnen im Fleisch bleiben drin"
-              ],
-              "why": "Die Sehnen schmelzen beim Schmoren zu Gelatine — sie sind die Bindung des Safts. Große Würfel bleiben saftig; kleine sind nach der langen Schmorzeit trocken. Gründliches Putzen kostet nur Zeit und Fleisch: Was dünn ist, wird in 4 Std. weich.",
-              "cues": [
-                "bis die Zwiebeln fertig sind"
-              ],
-              "ingredients": [
-                {
-                  "ref": "rinderwade",
-                  "amount": {
-                    "text": "3,5 kg Rinderwade",
-                    "value": 3.5,
-                    "unit": "kg"
-                  }
-                },
-                {
-                  "ref": "salz",
-                  "amount": {
-                    "text": "35 g Salz",
-                    "value": 35.0,
-                    "unit": "g"
-                  }
-                }
-              ],
-              "meta": "*jederzeit*",
-              "attention": "active",
-              "after": []
-            },
-            {
-              "id": "zwiebeln-schneiden",
-              "label": "2",
-              "heading": "**2. Zwiebeln schneiden (ca. 25 Min.)**",
-              "title": "Zwiebeln schneiden",
-              "duration": {
-                "typical": "PT25M",
-                "source": "ca. 25 Min.",
-                "estimated": true
-              },
-              "text": "2,8 kg Zwiebeln schälen — das Gewicht gilt geputzt —, halbieren und mit der Schneidscheibe des Durchlaufschnitzlers in dünne Scheiben schneiden. *Gleich dicke Scheiben bräunen gleichmäßig; von Hand geschnitten sind bei dieser Menge immer dicke Stücke dabei, die noch blond sind, wenn die dünnen schon verbrennen.*",
-              "action": "2,8 kg Zwiebeln schälen — das Gewicht gilt geputzt —, halbieren und mit der Schneidscheibe des Durchlaufschnitzlers in dünne Scheiben schneiden.",
-              "why": "Gleich dicke Scheiben bräunen gleichmäßig; von Hand geschnitten sind bei dieser Menge immer dicke Stücke dabei, die noch blond sind, wenn die dünnen schon verbrennen.",
-              "ingredients": [
-                {
-                  "ref": "zwiebeln",
-                  "amount": {
-                    "text": "2,8 kg Zwiebeln",
-                    "value": 2.8,
-                    "unit": "kg"
-                  }
-                }
-              ],
-              "meta": "*jederzeit*",
-              "attention": "active",
-              "after": []
-            },
-            {
-              "id": "zwiebeln-roesten",
-              "label": "3",
-              "heading": "**3. Zwiebeln rösten (50–65 Min.)**",
-              "title": "Zwiebeln rösten",
-              "duration": {
-                "min": "PT50M",
-                "max": "PT1H5M",
-                "source": "50–65 Min."
-              },
-              "text": "230 g Schweineschmalz zerlassen, je 115 g im 14-L-Topf und im Bräter, und alle geschnittenen Zwiebeln darin, auf beide Gefäße verteilt, bei mittlerer bis mittelhoher Hitze 50–65 Min. rösten, bis sie gleichmäßig **goldbraun** sind und auf ein Drittel zusammengefallen. Die ersten 20 Min. geben sie Wasser ab und dünsten: alle 5 Min. rühren. Sobald das Wasser verkocht ist und es zu brutzeln beginnt, Hitze auf mittel zurücknehmen und alle 2–3 Min. vom Boden weg rühren. Braune Stellen am Boden mit 2 EL Wasser lösen und einrühren. *Hier entsteht der Geschmack des Gulaschs. Blonde Zwiebeln geben einen süßlich-flachen Saft, dunkle Ränder machen den ganzen Topf bitter — und Bitterkeit ist das Einzige, was sich später nicht mehr korrigieren lässt.*\n> **Zielfarbe:** Haselnuss bis heller Bernstein, durch die ganze Masse hindurch, ohne dunkle Ränder. Die tiefe Farbe des fertigen Gulaschs kommt vom Paprika, nicht von den Zwiebeln — im Zweifel eine Stufe früher aufhören.\n> **Induktion:** Nicht auf höchster Stufe — die Bodenmitte brennt zuerst. Bräter auf der Bräterzone gelegentlich um 180° drehen, er hat zwei heiße Stellen.\n> **Schneller:** Die ersten 15 Min. mit Deckel anschwitzen (zieht schneller Wasser), dann offen rösten.\n> **Zu dunkel geworden?** Einzelne schwarze Stellen sofort herausnehmen. Riecht es verbrannt, ist die Charge verloren — nicht versuchen, das mit Paprika zu überdecken.",
-              "action": "230 g Schweineschmalz zerlassen, je 115 g im 14-L-Topf und im Bräter, und alle geschnittenen Zwiebeln darin, auf beide Gefäße verteilt, bei mittlerer bis mittelhoher Hitze 50–65 Min. rösten, bis sie gleichmäßig **goldbraun** sind und auf ein Drittel zusammengefallen.",
-              "limits": [
-                "Zu dunkel geworden?"
-              ],
-              "cues": [
-                "bis sie gleichmäßig"
-              ],
-              "timers": [
-                {
-                  "label": "Zwiebeln rösten",
-                  "duration": {
-                    "min": "PT50M",
-                    "max": "PT1H5M"
-                  },
-                  "text": "50–65 Min."
-                },
-                {
-                  "label": "Zwiebeln rösten",
-                  "duration": {
-                    "typical": "PT20M"
-                  },
-                  "text": "20 Min."
-                }
-              ],
-              "ingredients": [
-                {
-                  "ref": "schweineschmalz",
-                  "amount": {
-                    "text": "230 g Schweineschmalz",
-                    "value": 230.0,
-                    "unit": "g"
-                  }
-                },
-                {
-                  "ref": "wasser",
-                  "amount": {
-                    "text": "2 EL Wasser",
-                    "value": 2.0,
-                    "unit": "EL"
-                  }
-                }
-              ],
-              "meta": "*nach Zwiebeln schneiden · Herd*",
-              "claims": [
-                {
-                  "resource": "hob",
-                  "units": 1
-                }
-              ],
-              "attention": "attended",
-              "after": [
-                "step:zwiebeln-schneiden"
-              ]
-            },
-            {
-              "id": "gulaschwuerze",
-              "label": "4",
-              "heading": "**4. Gulaschwürze (10 Min.)**",
-              "title": "Gulaschwürze",
-              "duration": {
-                "typical": "PT10M",
-                "source": "10 Min."
-              },
-              "text": "7 Knoblauchzehen schälen und mit 2½ TL Kümmel, 3½ TL Majoran und der dünn abgeschälten Schale von ½ Zitrone auf dem Brett zu einer feinen Paste hacken. *Gehackter Kümmel gibt sein Aroma ab, ohne dass man auf Körner beißt; die Zitronenschale ist die Frische, die man im fertigen Gulasch nicht benennen kann, aber vermisst.*",
-              "action": "7 Knoblauchzehen schälen und mit 2½ TL Kümmel, 3½ TL Majoran und der dünn abgeschälten Schale von ½ Zitrone auf dem Brett zu einer feinen Paste hacken.",
-              "why": "Gehackter Kümmel gibt sein Aroma ab, ohne dass man auf Körner beißt; die Zitronenschale ist die Frische, die man im fertigen Gulasch nicht benennen kann, aber vermisst.",
-              "ingredients": [
-                {
-                  "ref": "knoblauch",
-                  "amount": {
-                    "text": "7 Knoblauchzehen",
-                    "value": 7.0,
-                    "unit": "Stück"
-                  }
-                },
-                {
-                  "ref": "kuemmel",
-                  "amount": {
-                    "text": "2½ TL Kümmel",
-                    "value": 2.5,
-                    "unit": "TL"
-                  }
-                },
-                {
-                  "ref": "majoran",
-                  "amount": {
-                    "text": "3½ TL Majoran",
-                    "value": 3.5,
-                    "unit": "TL"
-                  }
-                },
-                {
-                  "ref": "zitrone",
-                  "amount": {
-                    "text": "½ Zitrone",
-                    "value": 0.5,
-                    "unit": "Stück"
-                  }
-                }
-              ],
-              "meta": "*jederzeit*",
-              "attention": "active",
-              "after": []
-            },
-            {
-              "id": "zwiebeln-vereinen",
-              "label": "5",
-              "heading": "**5. Zwiebeln vereinen (5 Min.)**",
-              "title": "Zwiebeln vereinen",
-              "duration": {
-                "typical": "PT5M",
-                "source": "5 Min."
-              },
-              "text": "Die Zwiebeln aus dem Bräter in den 14-L-Topf umfüllen, den Bräter mit 200 ml Wasser auskochen, dabei den Bratensatz lösen, und das Wasser zu den Zwiebeln gießen.",
-              "action": "Die Zwiebeln aus dem Bräter in den 14-L-Topf umfüllen, den Bräter mit 200 ml Wasser auskochen, dabei den Bratensatz lösen, und das Wasser zu den Zwiebeln gießen.",
-              "ingredients": [
-                {
-                  "ref": "wasser",
-                  "amount": {
-                    "text": "200 ml Wasser",
-                    "value": 200.0,
-                    "unit": "ml"
-                  }
-                }
-              ],
-              "meta": "*nach Zwiebeln rösten · Herd*",
-              "claims": [
-                {
-                  "resource": "hob",
-                  "units": 1
-                }
-              ],
-              "attention": "attended",
-              "timers": [
-                {
-                  "label": "Zwiebeln vereinen",
-                  "duration": {
-                    "typical": "PT5M"
-                  },
-                  "text": "5 Min."
-                }
-              ],
-              "after": [
-                "step:zwiebeln-roesten"
-              ]
-            },
-            {
-              "id": "paprizieren",
-              "label": "6",
-              "heading": "**6. Paprizieren (ca. 5 Min.)**",
-              "title": "Paprizieren",
-              "duration": {
-                "typical": "PT5M",
-                "source": "ca. 5 Min.",
-                "estimated": true
-              },
-              "text": "Den Backofen auf 150 °C Ober-/Unterhitze vorheizen, Rost auf die unterste Schiene. Hitze am Herd auf mittel. 70 g Tomatenmark in die Zwiebeln rühren und 2 Min. mitrösten, die Gulaschwürze dazugeben und 30 Sek. rühren. **Topf vom Kochfeld ziehen**, 80 g Paprikapulver einrühren und nach höchstens 30 Sek. mit 45 ml Apfelessig und 1,2 l Wasser ablöschen. Zurück aufs Feld und aufkochen. *Paprika löst sein Aroma im heißen Fett, verbrennt aber ab ca. 130 °C in Sekunden und wird dann bitter — darum vom Feld ziehen und Essig und Wasser abgemessen daneben stehen haben.*",
-              "action": "Den Backofen auf 150 °C Ober-/Unterhitze vorheizen, Rost auf die unterste Schiene.",
-              "limits": [
-                "Topf vom Kochfeld ziehen"
-              ],
-              "why": "Paprika löst sein Aroma im heißen Fett, verbrennt aber ab ca.",
-              "rescue": "130 °C in Sekunden und wird dann bitter — darum vom Feld ziehen und Essig und Wasser abgemessen daneben stehen haben.",
-              "timers": [
-                {
-                  "label": "Paprizieren",
-                  "duration": {
-                    "typical": "PT2M"
-                  },
-                  "text": "2 Min."
-                }
-              ],
-              "temps": [
-                {
-                  "kind": "ofen",
-                  "text": "150 °C",
-                  "value": 150
-                },
-                {
-                  "kind": "ziel",
-                  "text": "130 °C",
-                  "value": 130
-                }
-              ],
-              "ingredients": [
-                {
-                  "ref": "tomatenmark",
-                  "amount": {
-                    "text": "70 g Tomatenmark",
-                    "value": 70.0,
-                    "unit": "g"
-                  }
-                },
-                {
-                  "ref": "paprikapulver",
-                  "amount": {
-                    "text": "80 g Paprikapulver",
-                    "value": 80.0,
-                    "unit": "g"
-                  }
-                },
-                {
-                  "ref": "apfelessig",
-                  "amount": {
-                    "text": "45 ml Apfelessig",
-                    "value": 45.0,
-                    "unit": "ml"
-                  }
-                },
-                {
-                  "ref": "wasser",
-                  "amount": {
-                    "text": "1,2 l Wasser",
-                    "value": 1.2,
-                    "unit": "l"
-                  }
-                }
-              ],
-              "meta": "*nach Zwiebeln rösten, Zwiebeln vereinen, Gulaschwürze · Herd*",
-              "claims": [
-                {
-                  "resource": "hob",
-                  "units": 1
-                }
-              ],
-              "attention": "attended",
-              "after": [
-                "step:zwiebeln-roesten",
-                "step:zwiebeln-vereinen",
-                "step:gulaschwuerze"
-              ]
-            },
-            {
-              "id": "schmoren",
-              "label": "7",
-              "heading": "**7. Schmoren (3,5–4,5 Std., passiv)**",
-              "title": "Schmoren",
-              "duration": {
-                "min": "PT3H30M",
-                "max": "PT4H30M",
-                "source": "3,5–4,5 Std."
-              },
-              "attention": "passive",
-              "text": "Die gesalzene Rinderwade roh, **ohne Anbraten**, mit 2 Lorbeerblättern in den Topf geben, umrühren und auf dem Herd bei mittelhoher Hitze unter Rühren aufkochen, bis es überall blubbert (10–15 Min.). Einen Esslöffel quer über den Topfrand legen, den Deckel umgedreht darauf setzen, sodass ein Spalt bleibt, und den Topf auf den Rost in den 150 °C heißen Ofen schieben. Nach 45 Min. den Rost halb herausziehen, umrühren und mit dem Thermometer mitten im Saft messen: **Ziel sind 92–95 °C**, an der Oberfläche steigen nur einzelne Blasen auf. Danach alle 45–60 Min. umrühren, messen und den Füllstand prüfen. Das Fleisch soll zu etwa drei Vierteln im Saft liegen; ragt es weiter heraus, 200 ml heißes Wasser nachgießen — meist ist kein oder ein Schub nötig. Ab 3 Std. alle 20 Min. prüfen: Fertig ist es, wenn sich ein Würfel mit dem Löffelrand ohne Druck teilen lässt, aber noch nicht zerfällt. *Roh eingelegtes Fleisch bleibt zarter und der Saft schmeckt sauber nach Zwiebel und Paprika; Röstaroma bringen die Zwiebeln genug. Die Temperatur entscheidet über die Garzeit: Im Testlauf lag der Saft auf dem Herd meist bei 87 °C, zeitweise bei 80 °C, und die Wade war nach knapp 4 Std. noch nicht ganz zart. Der Ofen heizt von allen Seiten, hält die Temperatur ohne Nachregeln und lässt am Boden nichts ansetzen.*\n> **Temperatur nachführen:** Die 150 °C sind ein Startwert, das Thermometer entscheidet. Unter 90 °C im Saft: Ofen auf 160 °C. Über 96 °C oder sprudelndes Kochen: auf 140 °C. Nach jeder Änderung 30 Min. später wieder messen.\n> **Deckelspalt:** Ohne Spalt kocht der Topf im Ofen sprudelnd bei 100 °C — das Fleisch wird faserig und nichts reduziert. Mit Spalt kühlt die Verdunstung den Saft auf die Zieltemperatur. Löffel oder Metallstäbchen genügen, 1 cm Spalt reicht.\n> **Gewicht:** Topf samt Inhalt wiegt gut 10 kg. Zum Rühren und Messen nur den Rost herausziehen; herausgehoben wird der Topf erst am Ende, mit trockenen Topflappen und freier Abstellfläche auf dem Herd.\n> **Herd statt Ofen:** Gleiche Zieltemperatur von 92–95 °C, Deckel mit Spalt, alle 30 Min. vom Boden weg rühren und messen. Spürt man beim Rühren Belag am Boden, sofort 100 ml Wasser dazu und lösen — der dicke Zwiebelsaft setzt auf Induktion leichter an als eine Brühe.",
-              "action": "Die gesalzene Rinderwade roh, **ohne Anbraten**, mit 2 Lorbeerblättern in den Topf geben, umrühren und auf dem Herd bei mittelhoher Hitze unter Rühren aufkochen, bis es überall blubbert (10–15 Min.).",
-              "limits": [
-                "ohne Anbraten",
-                "Ziel sind 92–95 °C"
-              ],
-              "cues": [
-                "bis es überall blubbert (10–15 Min"
-              ],
-              "timers": [
-                {
-                  "label": "Schmoren",
-                  "duration": {
-                    "min": "PT10M",
-                    "max": "PT15M"
-                  },
-                  "text": "10–15 Min."
-                },
-                {
-                  "label": "Schmoren",
-                  "duration": {
-                    "typical": "PT3H"
-                  },
-                  "text": "3 Std."
-                }
-              ],
-              "events": [
-                {
-                  "at": {
-                    "typical": "PT45M",
-                    "source": "45 Min."
-                  },
-                  "text": "Nach 45 Min."
-                }
-              ],
-              "temps": [
-                {
-                  "kind": "ziel",
-                  "text": "150 °C",
-                  "value": 150
-                },
-                {
-                  "kind": "ziel",
-                  "text": "92–95 °C",
-                  "min": 92,
-                  "max": 95
-                },
-                {
-                  "kind": "ziel",
-                  "text": "87 °C",
-                  "value": 87
-                },
-                {
-                  "kind": "ziel",
-                  "text": "80 °C",
-                  "value": 80
-                },
-                {
-                  "kind": "ziel",
-                  "text": "150 °C",
-                  "value": 150
-                },
-                {
-                  "kind": "ziel",
-                  "text": "90 °C",
-                  "value": 90
-                },
-                {
-                  "kind": "ofen",
-                  "text": "160 °C",
-                  "value": 160
-                },
-                {
-                  "kind": "ofen",
-                  "text": "96 °C",
-                  "value": 96
-                },
-                {
-                  "kind": "ziel",
-                  "text": "140 °C",
-                  "value": 140
-                },
-                {
-                  "kind": "ofen",
-                  "text": "100 °C",
-                  "value": 100
-                },
-                {
-                  "kind": "ziel",
-                  "text": "92–95 °C",
-                  "min": 92,
-                  "max": 95
-                }
-              ],
-              "ingredients": [
-                {
-                  "ref": "lorbeerblaetter",
-                  "amount": {
-                    "text": "2 Lorbeerblättern",
-                    "value": 2.0,
-                    "unit": "Stück"
-                  }
-                },
-                {
-                  "ref": "wasser",
-                  "amount": {
-                    "text": "200 ml heißes Wasser",
-                    "value": 200.0,
-                    "unit": "ml"
-                  }
-                }
-              ],
-              "meta": "*nach Paprizieren, Fleisch schneiden · Herd · Ofen 150 °C · fertig wenn sich ein Würfel mit dem Löffel teilen lässt*",
-              "claims": [
-                {
-                  "resource": "hob",
-                  "units": 1
-                },
-                {
-                  "resource": "oven",
-                  "temp": 150
-                }
-              ],
-              "endCondition": {
-                "type": "visual",
-                "text": "wenn sich ein Würfel mit dem Löffel teilen lässt"
-              },
-              "after": [
-                "step:paprizieren",
-                "step:fleisch-schneiden"
-              ]
-            },
-            {
-              "id": "saft-einstellen",
-              "label": "8",
-              "heading": "**8. Saft einstellen (ca. 30 Min.)**",
-              "title": "Saft einstellen",
-              "duration": {
-                "typical": "PT30M",
-                "source": "ca. 30 Min.",
-                "estimated": true
-              },
-              "text": "Das Fleisch mit der Schaumkelle in eine Schüssel heben, die Lorbeerblätter entfernen und den Saft 5 Min. ruhig stehen lassen. Das rot schimmernde Fett obenauf **vor dem Mixen** fast vollständig in eine Tasse abschöpfen. Dann den Saft 15–20 Sek. mit dem Stabmixer anmixen, bis er sämig ist, aber noch Zwiebelstruktur zeigt, und bei mittlerer Hitze offen einkochen, bis er einen Löffelrücken dick überzieht und eine mit dem Finger gezogene Spur stehen bleibt; ist er schon zu dick, mit Wasser schluckweise verdünnen. Eine Spur dünner lassen, als er auf dem Teller sein soll — er dickt über Nacht deutlich nach. Abschmecken in dieser Reihenfolge: erst Salz (in Schritten von ½ TL), dann Apfelessig (in Schritten von 1 TL, meist 1–3 TL), zuletzt Pfeffer. Fleisch zurück in den Saft legen und etwa die Hälfte des abgeschöpften Fetts als „Spiegel“ wieder obenauf geben. *Der Saft soll das Fleisch überziehen wie eine Sauce, nicht umspülen wie eine Suppe. Erst entfetten, dann mixen: Der Stabmixer würde das Fett sonst in den gelatinereichen Saft emulgieren — er würde hell-orange und cremig, und abschöpfen ließe sich nichts mehr.*\n> **Salzmenge:** Das Vorsalzen deckt nur etwa zwei Drittel. Erwartbar sind noch 12–18 g (2–3 TL). Schmeckt es flach, fehlt fast immer Salz, nicht Säure.\n> **Essig:** Er soll den Saft heller und klarer machen; man soll ihn nicht als sauer wahrnehmen.",
-              "action": "Das Fleisch mit der Schaumkelle in eine Schüssel heben, die Lorbeerblätter entfernen und den Saft 5 Min. ruhig stehen lassen.",
-              "limits": [
-                "vor dem Mixen"
-              ],
-              "cues": [
-                "bis er sämig ist",
-                "bis er einen Löffelrücken dick überzieht und eine mit dem Finger gezogene Spur stehen bleibt"
-              ],
-              "timers": [
-                {
-                  "label": "Saft einstellen",
-                  "duration": {
-                    "typical": "PT5M"
-                  },
-                  "text": "5 Min."
-                }
-              ],
-              "ingredients": [],
-              "meta": "*nach Schmoren · Herd*",
-              "claims": [
-                {
-                  "resource": "hob",
-                  "units": 1
-                }
-              ],
-              "attention": "attended",
-              "after": [
-                "step:schmoren"
-              ]
-            },
-            {
-              "id": "kuehlen",
-              "label": "9",
-              "heading": "**9. Kühlen (40 Min. + über Nacht, passiv)**",
-              "title": "Kühlen",
-              "duration": {
-                "min": "PT8H",
-                "max": "PT14H",
-                "source": "über Nacht"
-              },
-              "attention": "passive",
-              "text": "Den 14-L-Topf in die mit kaltem Wasser gefüllte Spüle stellen und das Gulasch 20–30 Min. unter gelegentlichem Rühren auf ca. 35 °C herunterkühlen, das Wasser dabei 1–2× wechseln. Dann auf den Bräter und 1–2 flache Formen verteilen (höchstens 6–7 cm hoch) und abgedeckt kalt stellen: bei Außentemperatur unter 7 °C auf Balkon oder Terrasse, sonst in den Kühlschrank. **Spätestens 2 Std. nach Kochende soll es unter 10 °C sein.** *6 l heiß in den Kühlschrank gestellt heizen ihn über Stunden auf — und dort liegen Rotkohl, Salat und Rohware. Erst das Wasserbad, dann flach verteilt, geht es in einer guten Stunde.*",
-              "action": "Den 14-L-Topf in die mit kaltem Wasser gefüllte Spüle stellen und das Gulasch 20–30 Min. unter gelegentlichem Rühren auf ca.",
-              "limits": [
-                "Spätestens 2 Std. nach Kochende soll es unter 10 °C sein."
-              ],
-              "why": "6 l heiß in den Kühlschrank gestellt heizen ihn über Stunden auf — und dort liegen Rotkohl, Salat und Rohware.",
-              "rescue": "Erst das Wasserbad, dann flach verteilt, geht es in einer guten Stunde.",
-              "timers": [
-                {
-                  "label": "Kühlen",
-                  "duration": {
-                    "min": "PT20M",
-                    "max": "PT30M"
-                  },
-                  "text": "20–30 Min."
-                },
-                {
-                  "label": "Kühlen",
-                  "duration": {
-                    "typical": "PT2H"
-                  },
-                  "text": "2 Std."
-                }
-              ],
-              "temps": [
-                {
-                  "kind": "ziel",
-                  "text": "35 °C",
-                  "value": 35
-                },
-                {
-                  "kind": "ziel",
-                  "text": "7 °C",
-                  "value": 7
-                },
-                {
-                  "kind": "ziel",
-                  "text": "10 °C",
-                  "value": 10
-                }
-              ],
-              "ingredients": [],
-              "meta": "*nach Saft einstellen*",
-              "after": [
-                "step:saft-einstellen"
-              ]
-            },
-            {
-              "id": "erwaermen",
-              "label": "10",
-              "heading": "**10. Erwärmen (45–60 Min.)**",
-              "title": "Erwärmen",
-              "duration": {
-                "min": "PT45M",
-                "max": "PT1H",
-                "source": "45–60 Min."
-              },
-              "text": "Das kalte Gulasch mit 150 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst. Konsistenz mit Wasser schluckweise einstellen und noch einmal abschmecken: Salz in Schritten von ½ TL, dann 1–2 TL Apfelessig. Danach auf kleinster Stufe zugedeckt warm halten. Den leeren Bräter spülen, er wird für die Spätzle gebraucht. *Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das. Vorsichtig rühren, das Fleisch ist jetzt weich.*",
-              "action": "Das kalte Gulasch mit 150 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst.",
-              "limits": [
-                "Vorsichtig rühren, das Fleisch ist jetzt weich."
-              ],
-              "why": "Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das.",
-              "cues": [
-                "bis es überall blubbert und in der Mitte mindestens 75 °C misst"
-              ],
-              "temps": [
-                {
-                  "kind": "ziel",
-                  "text": "75 °C",
-                  "value": 75
-                }
-              ],
-              "ingredients": [
-                {
-                  "ref": "wasser",
-                  "amount": {
-                    "text": "150 ml Wasser",
-                    "value": 150.0,
-                    "unit": "ml"
-                  }
-                },
-                {
-                  "ref": "apfelessig",
-                  "amount": {
-                    "text": "1–2 TL Apfelessig",
-                    "value": 1.0,
-                    "unit": "TL",
-                    "max": 2.0
-                  }
-                }
-              ],
-              "meta": "*nach Kühlen · Herd · fertig bei ≥ 75 °C*",
-              "claims": [
-                {
-                  "resource": "hob",
-                  "units": 1
-                }
-              ],
-              "endCondition": {
-                "type": "temperature",
-                "text": "bei ≥ 75 °C",
-                "value": 75
-              },
-              "attention": "active",
-              "after": [
-                "step:kuehlen"
-              ]
-            }
-          ],
-          "heading": "**Gulasch (Vortag, hält gekühlt 3 Tage):**",
-          "phaseHint": "Vortag",
-          "produces": [
-            {
-              "id": "gulasch",
-              "name": "Gulasch"
-            }
-          ],
-          "intro": "Die Zwiebeln rösten in zwei Gefäßen parallel (14-L-Topf auf dem großen Mittelfeld,\nBräter auf der gekoppelten Bräterzone, je 1,4 kg), geschmort wird im 14-L-Topf — erst\nauf dem Herd aufgekocht, dann im Backofen. Füllstand im 14-L-Topf nach dem Einlegen des\nFleischs ca. 6,5 l; Platz ist kein Thema. Der Topf passt mit umgedrehtem Deckel auf dem\nRost der untersten Schiene in den Ofen.",
-          "consumes": [
-            "product:spaetzle"
-          ]
-        },
-        {
           "id": "rotkohl-ohne-zucker",
           "name": "Rotkohl ohne Zucker",
           "steps": [
             {
               "id": "rotkohl-marinieren",
-              "label": "11",
-              "heading": "**11. Rotkohl marinieren (30 Min. + über Nacht, passiv)**",
+              "label": "1",
+              "heading": "**1. Rotkohl marinieren (30 Min. + über Nacht, passiv)**",
               "title": "Rotkohl marinieren",
               "duration": {
                 "min": "PT8H",
@@ -1000,8 +367,8 @@
             },
             {
               "id": "rotkohl-schmoren",
-              "label": "12",
-              "heading": "**12. Rotkohl schmoren (25 Min. + 60 Min. passiv)**",
+              "label": "2",
+              "heading": "**2. Rotkohl schmoren (25 Min. + 60 Min. passiv)**",
               "title": "Rotkohl schmoren",
               "duration": {
                 "typical": "PT1H25M",
@@ -1149,8 +516,8 @@
             },
             {
               "id": "rotkohl-erwaermen",
-              "label": "13",
-              "heading": "**13. Rotkohl erwärmen (ca. 15 Min.)**",
+              "label": "3",
+              "heading": "**3. Rotkohl erwärmen (ca. 15 Min.)**",
               "title": "Rotkohl erwärmen",
               "duration": {
                 "typical": "PT15M",
@@ -1195,6 +562,639 @@
           ],
           "consumes": [
             "product:gulasch",
+            "product:spaetzle"
+          ]
+        },
+        {
+          "id": "gulasch",
+          "name": "Gulasch",
+          "steps": [
+            {
+              "id": "fleisch-schneiden",
+              "label": "4",
+              "heading": "**4. Fleisch schneiden (ca. 30 Min.)**",
+              "title": "Fleisch schneiden",
+              "duration": {
+                "typical": "PT30M",
+                "source": "ca. 30 Min.",
+                "estimated": true
+              },
+              "text": "3,5 kg Rinderwade von losen Fettlappen und den dicken, weißen Sehnenplatten außen befreien — **dünne Silberhaut darf dranbleiben, die Sehnen im Fleisch bleiben drin** — und in Würfel von 4–5 cm schneiden (je 50–60 g). Die Würfel mit 35 g Salz mischen und abgedeckt in den Kühlschrank stellen, bis die Zwiebeln fertig sind; 30 Min. vor dem Einlegen herausnehmen. *Die Sehnen schmelzen beim Schmoren zu Gelatine — sie sind die Bindung des Safts. Große Würfel bleiben saftig; kleine sind nach der langen Schmorzeit trocken. Gründliches Putzen kostet nur Zeit und Fleisch: Was dünn ist, wird in 4 Std. weich.*",
+              "action": "3,5 kg Rinderwade von losen Fettlappen und den dicken, weißen Sehnenplatten außen befreien — **dünne Silberhaut darf dranbleiben, die Sehnen im Fleisch bleiben drin** — und in Würfel von 4–5 cm schneiden (je 50–60 g).",
+              "limits": [
+                "dünne Silberhaut darf dranbleiben, die Sehnen im Fleisch bleiben drin"
+              ],
+              "why": "Die Sehnen schmelzen beim Schmoren zu Gelatine — sie sind die Bindung des Safts. Große Würfel bleiben saftig; kleine sind nach der langen Schmorzeit trocken. Gründliches Putzen kostet nur Zeit und Fleisch: Was dünn ist, wird in 4 Std. weich.",
+              "cues": [
+                "bis die Zwiebeln fertig sind"
+              ],
+              "ingredients": [
+                {
+                  "ref": "rinderwade",
+                  "amount": {
+                    "text": "3,5 kg Rinderwade",
+                    "value": 3.5,
+                    "unit": "kg"
+                  }
+                },
+                {
+                  "ref": "salz",
+                  "amount": {
+                    "text": "35 g Salz",
+                    "value": 35.0,
+                    "unit": "g"
+                  }
+                }
+              ],
+              "meta": "*jederzeit*",
+              "attention": "active",
+              "after": []
+            },
+            {
+              "id": "zwiebeln-schneiden",
+              "label": "5",
+              "heading": "**5. Zwiebeln schneiden (ca. 25 Min.)**",
+              "title": "Zwiebeln schneiden",
+              "duration": {
+                "typical": "PT25M",
+                "source": "ca. 25 Min.",
+                "estimated": true
+              },
+              "text": "2,8 kg Zwiebeln schälen — das Gewicht gilt geputzt —, halbieren und mit der Schneidscheibe des Durchlaufschnitzlers in dünne Scheiben schneiden. *Gleich dicke Scheiben bräunen gleichmäßig; von Hand geschnitten sind bei dieser Menge immer dicke Stücke dabei, die noch blond sind, wenn die dünnen schon verbrennen.*",
+              "action": "2,8 kg Zwiebeln schälen — das Gewicht gilt geputzt —, halbieren und mit der Schneidscheibe des Durchlaufschnitzlers in dünne Scheiben schneiden.",
+              "why": "Gleich dicke Scheiben bräunen gleichmäßig; von Hand geschnitten sind bei dieser Menge immer dicke Stücke dabei, die noch blond sind, wenn die dünnen schon verbrennen.",
+              "ingredients": [
+                {
+                  "ref": "zwiebeln",
+                  "amount": {
+                    "text": "2,8 kg Zwiebeln",
+                    "value": 2.8,
+                    "unit": "kg"
+                  }
+                }
+              ],
+              "meta": "*jederzeit*",
+              "attention": "active",
+              "after": []
+            },
+            {
+              "id": "zwiebeln-roesten",
+              "label": "6",
+              "heading": "**6. Zwiebeln rösten (50–65 Min.)**",
+              "title": "Zwiebeln rösten",
+              "duration": {
+                "min": "PT50M",
+                "max": "PT1H5M",
+                "source": "50–65 Min."
+              },
+              "text": "230 g Schweineschmalz zerlassen, je 115 g im 14-L-Topf und im Bräter, und alle geschnittenen Zwiebeln darin, auf beide Gefäße verteilt, bei mittlerer bis mittelhoher Hitze 50–65 Min. rösten, bis sie gleichmäßig **goldbraun** sind und auf ein Drittel zusammengefallen. Die ersten 20 Min. geben sie Wasser ab und dünsten: alle 5 Min. rühren. Sobald das Wasser verkocht ist und es zu brutzeln beginnt, Hitze auf mittel zurücknehmen und alle 2–3 Min. vom Boden weg rühren. Braune Stellen am Boden mit 2 EL Wasser lösen und einrühren. *Hier entsteht der Geschmack des Gulaschs. Blonde Zwiebeln geben einen süßlich-flachen Saft, dunkle Ränder machen den ganzen Topf bitter — und Bitterkeit ist das Einzige, was sich später nicht mehr korrigieren lässt.*\n> **Zielfarbe:** Haselnuss bis heller Bernstein, durch die ganze Masse hindurch, ohne dunkle Ränder. Die tiefe Farbe des fertigen Gulaschs kommt vom Paprika, nicht von den Zwiebeln — im Zweifel eine Stufe früher aufhören.\n> **Induktion:** Nicht auf höchster Stufe — die Bodenmitte brennt zuerst. Bräter auf der Bräterzone gelegentlich um 180° drehen, er hat zwei heiße Stellen.\n> **Schneller:** Die ersten 15 Min. mit Deckel anschwitzen (zieht schneller Wasser), dann offen rösten.\n> **Zu dunkel geworden?** Einzelne schwarze Stellen sofort herausnehmen. Riecht es verbrannt, ist die Charge verloren — nicht versuchen, das mit Paprika zu überdecken.",
+              "action": "230 g Schweineschmalz zerlassen, je 115 g im 14-L-Topf und im Bräter, und alle geschnittenen Zwiebeln darin, auf beide Gefäße verteilt, bei mittlerer bis mittelhoher Hitze 50–65 Min. rösten, bis sie gleichmäßig **goldbraun** sind und auf ein Drittel zusammengefallen.",
+              "limits": [
+                "Zu dunkel geworden?"
+              ],
+              "cues": [
+                "bis sie gleichmäßig"
+              ],
+              "timers": [
+                {
+                  "label": "Zwiebeln rösten",
+                  "duration": {
+                    "min": "PT50M",
+                    "max": "PT1H5M"
+                  },
+                  "text": "50–65 Min."
+                },
+                {
+                  "label": "Zwiebeln rösten",
+                  "duration": {
+                    "typical": "PT20M"
+                  },
+                  "text": "20 Min."
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "schweineschmalz",
+                  "amount": {
+                    "text": "230 g Schweineschmalz",
+                    "value": 230.0,
+                    "unit": "g"
+                  }
+                },
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "2 EL Wasser",
+                    "value": 2.0,
+                    "unit": "EL"
+                  }
+                }
+              ],
+              "meta": "*nach Zwiebeln schneiden · Herd*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "attention": "attended",
+              "after": [
+                "step:zwiebeln-schneiden"
+              ]
+            },
+            {
+              "id": "gulaschwuerze",
+              "label": "7",
+              "heading": "**7. Gulaschwürze (10 Min.)**",
+              "title": "Gulaschwürze",
+              "duration": {
+                "typical": "PT10M",
+                "source": "10 Min."
+              },
+              "text": "7 Knoblauchzehen schälen und mit 2½ TL Kümmel, 3½ TL Majoran und der dünn abgeschälten Schale von ½ Zitrone auf dem Brett zu einer feinen Paste hacken. *Gehackter Kümmel gibt sein Aroma ab, ohne dass man auf Körner beißt; die Zitronenschale ist die Frische, die man im fertigen Gulasch nicht benennen kann, aber vermisst.*",
+              "action": "7 Knoblauchzehen schälen und mit 2½ TL Kümmel, 3½ TL Majoran und der dünn abgeschälten Schale von ½ Zitrone auf dem Brett zu einer feinen Paste hacken.",
+              "why": "Gehackter Kümmel gibt sein Aroma ab, ohne dass man auf Körner beißt; die Zitronenschale ist die Frische, die man im fertigen Gulasch nicht benennen kann, aber vermisst.",
+              "ingredients": [
+                {
+                  "ref": "knoblauch",
+                  "amount": {
+                    "text": "7 Knoblauchzehen",
+                    "value": 7.0,
+                    "unit": "Stück"
+                  }
+                },
+                {
+                  "ref": "kuemmel",
+                  "amount": {
+                    "text": "2½ TL Kümmel",
+                    "value": 2.5,
+                    "unit": "TL"
+                  }
+                },
+                {
+                  "ref": "majoran",
+                  "amount": {
+                    "text": "3½ TL Majoran",
+                    "value": 3.5,
+                    "unit": "TL"
+                  }
+                },
+                {
+                  "ref": "zitrone",
+                  "amount": {
+                    "text": "½ Zitrone",
+                    "value": 0.5,
+                    "unit": "Stück"
+                  }
+                }
+              ],
+              "meta": "*jederzeit*",
+              "attention": "active",
+              "after": []
+            },
+            {
+              "id": "zwiebeln-vereinen",
+              "label": "8",
+              "heading": "**8. Zwiebeln vereinen (5 Min.)**",
+              "title": "Zwiebeln vereinen",
+              "duration": {
+                "typical": "PT5M",
+                "source": "5 Min."
+              },
+              "text": "Die Zwiebeln aus dem Bräter in den 14-L-Topf umfüllen, den Bräter mit 200 ml Wasser auskochen, dabei den Bratensatz lösen, und das Wasser zu den Zwiebeln gießen.",
+              "action": "Die Zwiebeln aus dem Bräter in den 14-L-Topf umfüllen, den Bräter mit 200 ml Wasser auskochen, dabei den Bratensatz lösen, und das Wasser zu den Zwiebeln gießen.",
+              "ingredients": [
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "200 ml Wasser",
+                    "value": 200.0,
+                    "unit": "ml"
+                  }
+                }
+              ],
+              "meta": "*nach Zwiebeln rösten · Herd*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "attention": "attended",
+              "timers": [
+                {
+                  "label": "Zwiebeln vereinen",
+                  "duration": {
+                    "typical": "PT5M"
+                  },
+                  "text": "5 Min."
+                }
+              ],
+              "after": [
+                "step:zwiebeln-roesten"
+              ]
+            },
+            {
+              "id": "paprizieren",
+              "label": "9",
+              "heading": "**9. Paprizieren (ca. 5 Min.)**",
+              "title": "Paprizieren",
+              "duration": {
+                "typical": "PT5M",
+                "source": "ca. 5 Min.",
+                "estimated": true
+              },
+              "text": "Den Backofen auf 150 °C Ober-/Unterhitze vorheizen, Rost auf die unterste Schiene. Hitze am Herd auf mittel. 70 g Tomatenmark in die Zwiebeln rühren und 2 Min. mitrösten, die Gulaschwürze dazugeben und 30 Sek. rühren. **Topf vom Kochfeld ziehen**, 80 g Paprikapulver einrühren und nach höchstens 30 Sek. mit 45 ml Apfelessig und 1,2 l Wasser ablöschen. Zurück aufs Feld und aufkochen. *Paprika löst sein Aroma im heißen Fett, verbrennt aber ab ca. 130 °C in Sekunden und wird dann bitter — darum vom Feld ziehen und Essig und Wasser abgemessen daneben stehen haben.*",
+              "action": "Den Backofen auf 150 °C Ober-/Unterhitze vorheizen, Rost auf die unterste Schiene.",
+              "limits": [
+                "Topf vom Kochfeld ziehen"
+              ],
+              "why": "Paprika löst sein Aroma im heißen Fett, verbrennt aber ab ca.",
+              "rescue": "130 °C in Sekunden und wird dann bitter — darum vom Feld ziehen und Essig und Wasser abgemessen daneben stehen haben.",
+              "timers": [
+                {
+                  "label": "Paprizieren",
+                  "duration": {
+                    "typical": "PT2M"
+                  },
+                  "text": "2 Min."
+                }
+              ],
+              "temps": [
+                {
+                  "kind": "ofen",
+                  "text": "150 °C",
+                  "value": 150
+                },
+                {
+                  "kind": "ziel",
+                  "text": "130 °C",
+                  "value": 130
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "tomatenmark",
+                  "amount": {
+                    "text": "70 g Tomatenmark",
+                    "value": 70.0,
+                    "unit": "g"
+                  }
+                },
+                {
+                  "ref": "paprikapulver",
+                  "amount": {
+                    "text": "80 g Paprikapulver",
+                    "value": 80.0,
+                    "unit": "g"
+                  }
+                },
+                {
+                  "ref": "apfelessig",
+                  "amount": {
+                    "text": "45 ml Apfelessig",
+                    "value": 45.0,
+                    "unit": "ml"
+                  }
+                },
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "1,2 l Wasser",
+                    "value": 1.2,
+                    "unit": "l"
+                  }
+                }
+              ],
+              "meta": "*nach Zwiebeln rösten, Zwiebeln vereinen, Gulaschwürze · Herd*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "attention": "attended",
+              "after": [
+                "step:zwiebeln-roesten",
+                "step:zwiebeln-vereinen",
+                "step:gulaschwuerze"
+              ]
+            },
+            {
+              "id": "schmoren",
+              "label": "10",
+              "heading": "**10. Schmoren (3,5–4,5 Std., passiv)**",
+              "title": "Schmoren",
+              "duration": {
+                "min": "PT3H30M",
+                "max": "PT4H30M",
+                "source": "3,5–4,5 Std."
+              },
+              "attention": "passive",
+              "text": "Die gesalzene Rinderwade roh, **ohne Anbraten**, mit 2 Lorbeerblättern in den Topf geben, umrühren und auf dem Herd bei mittelhoher Hitze unter Rühren aufkochen, bis es überall blubbert (10–15 Min.). Einen Esslöffel quer über den Topfrand legen, den Deckel umgedreht darauf setzen, sodass ein Spalt bleibt, und den Topf auf den Rost in den 150 °C heißen Ofen schieben. Nach 45 Min. den Rost halb herausziehen, umrühren und mit dem Thermometer mitten im Saft messen: **Ziel sind 92–95 °C**, an der Oberfläche steigen nur einzelne Blasen auf. Danach alle 45–60 Min. umrühren, messen und den Füllstand prüfen. Das Fleisch soll zu etwa drei Vierteln im Saft liegen; ragt es weiter heraus, 200 ml heißes Wasser nachgießen — meist ist kein oder ein Schub nötig. Ab 3 Std. alle 20 Min. prüfen: Fertig ist es, wenn sich ein Würfel mit dem Löffelrand ohne Druck teilen lässt, aber noch nicht zerfällt. *Roh eingelegtes Fleisch bleibt zarter und der Saft schmeckt sauber nach Zwiebel und Paprika; Röstaroma bringen die Zwiebeln genug. Die Temperatur entscheidet über die Garzeit: Im Testlauf lag der Saft auf dem Herd meist bei 87 °C, zeitweise bei 80 °C, und die Wade war nach knapp 4 Std. noch nicht ganz zart. Der Ofen heizt von allen Seiten, hält die Temperatur ohne Nachregeln und lässt am Boden nichts ansetzen.*\n> **Temperatur nachführen:** Die 150 °C sind ein Startwert, das Thermometer entscheidet. Unter 90 °C im Saft: Ofen auf 160 °C. Über 96 °C oder sprudelndes Kochen: auf 140 °C. Nach jeder Änderung 30 Min. später wieder messen.\n> **Deckelspalt:** Ohne Spalt kocht der Topf im Ofen sprudelnd bei 100 °C — das Fleisch wird faserig und nichts reduziert. Mit Spalt kühlt die Verdunstung den Saft auf die Zieltemperatur. Löffel oder Metallstäbchen genügen, 1 cm Spalt reicht.\n> **Gewicht:** Topf samt Inhalt wiegt gut 10 kg. Zum Rühren und Messen nur den Rost herausziehen; herausgehoben wird der Topf erst am Ende, mit trockenen Topflappen und freier Abstellfläche auf dem Herd.\n> **Herd statt Ofen:** Gleiche Zieltemperatur von 92–95 °C, Deckel mit Spalt, alle 30 Min. vom Boden weg rühren und messen. Spürt man beim Rühren Belag am Boden, sofort 100 ml Wasser dazu und lösen — der dicke Zwiebelsaft setzt auf Induktion leichter an als eine Brühe.",
+              "action": "Die gesalzene Rinderwade roh, **ohne Anbraten**, mit 2 Lorbeerblättern in den Topf geben, umrühren und auf dem Herd bei mittelhoher Hitze unter Rühren aufkochen, bis es überall blubbert (10–15 Min.).",
+              "limits": [
+                "ohne Anbraten",
+                "Ziel sind 92–95 °C"
+              ],
+              "cues": [
+                "bis es überall blubbert (10–15 Min"
+              ],
+              "timers": [
+                {
+                  "label": "Schmoren",
+                  "duration": {
+                    "min": "PT10M",
+                    "max": "PT15M"
+                  },
+                  "text": "10–15 Min."
+                },
+                {
+                  "label": "Schmoren",
+                  "duration": {
+                    "typical": "PT3H"
+                  },
+                  "text": "3 Std."
+                }
+              ],
+              "events": [
+                {
+                  "at": {
+                    "typical": "PT45M",
+                    "source": "45 Min."
+                  },
+                  "text": "Nach 45 Min."
+                }
+              ],
+              "temps": [
+                {
+                  "kind": "ziel",
+                  "text": "150 °C",
+                  "value": 150
+                },
+                {
+                  "kind": "ziel",
+                  "text": "92–95 °C",
+                  "min": 92,
+                  "max": 95
+                },
+                {
+                  "kind": "ziel",
+                  "text": "87 °C",
+                  "value": 87
+                },
+                {
+                  "kind": "ziel",
+                  "text": "80 °C",
+                  "value": 80
+                },
+                {
+                  "kind": "ziel",
+                  "text": "150 °C",
+                  "value": 150
+                },
+                {
+                  "kind": "ziel",
+                  "text": "90 °C",
+                  "value": 90
+                },
+                {
+                  "kind": "ofen",
+                  "text": "160 °C",
+                  "value": 160
+                },
+                {
+                  "kind": "ofen",
+                  "text": "96 °C",
+                  "value": 96
+                },
+                {
+                  "kind": "ziel",
+                  "text": "140 °C",
+                  "value": 140
+                },
+                {
+                  "kind": "ofen",
+                  "text": "100 °C",
+                  "value": 100
+                },
+                {
+                  "kind": "ziel",
+                  "text": "92–95 °C",
+                  "min": 92,
+                  "max": 95
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "lorbeerblaetter",
+                  "amount": {
+                    "text": "2 Lorbeerblättern",
+                    "value": 2.0,
+                    "unit": "Stück"
+                  }
+                },
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "200 ml heißes Wasser",
+                    "value": 200.0,
+                    "unit": "ml"
+                  }
+                }
+              ],
+              "meta": "*nach Paprizieren, Fleisch schneiden · Herd · Ofen 150 °C · fertig wenn sich ein Würfel mit dem Löffel teilen lässt*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                },
+                {
+                  "resource": "oven",
+                  "temp": 150
+                }
+              ],
+              "endCondition": {
+                "type": "visual",
+                "text": "wenn sich ein Würfel mit dem Löffel teilen lässt"
+              },
+              "after": [
+                "step:paprizieren",
+                "step:fleisch-schneiden"
+              ]
+            },
+            {
+              "id": "saft-einstellen",
+              "label": "11",
+              "heading": "**11. Saft einstellen (ca. 30 Min.)**",
+              "title": "Saft einstellen",
+              "duration": {
+                "typical": "PT30M",
+                "source": "ca. 30 Min.",
+                "estimated": true
+              },
+              "text": "Das Fleisch mit der Schaumkelle in eine Schüssel heben, die Lorbeerblätter entfernen und den Saft 5 Min. ruhig stehen lassen. Das rot schimmernde Fett obenauf **vor dem Mixen** fast vollständig in eine Tasse abschöpfen. Dann den Saft 15–20 Sek. mit dem Stabmixer anmixen, bis er sämig ist, aber noch Zwiebelstruktur zeigt, und bei mittlerer Hitze offen einkochen, bis er einen Löffelrücken dick überzieht und eine mit dem Finger gezogene Spur stehen bleibt; ist er schon zu dick, mit Wasser schluckweise verdünnen. Eine Spur dünner lassen, als er auf dem Teller sein soll — er dickt über Nacht deutlich nach. Abschmecken in dieser Reihenfolge: erst Salz (in Schritten von ½ TL), dann Apfelessig (in Schritten von 1 TL, meist 1–3 TL), zuletzt Pfeffer. Fleisch zurück in den Saft legen und etwa die Hälfte des abgeschöpften Fetts als „Spiegel“ wieder obenauf geben. *Der Saft soll das Fleisch überziehen wie eine Sauce, nicht umspülen wie eine Suppe. Erst entfetten, dann mixen: Der Stabmixer würde das Fett sonst in den gelatinereichen Saft emulgieren — er würde hell-orange und cremig, und abschöpfen ließe sich nichts mehr.*\n> **Salzmenge:** Das Vorsalzen deckt nur etwa zwei Drittel. Erwartbar sind noch 12–18 g (2–3 TL). Schmeckt es flach, fehlt fast immer Salz, nicht Säure.\n> **Essig:** Er soll den Saft heller und klarer machen; man soll ihn nicht als sauer wahrnehmen.",
+              "action": "Das Fleisch mit der Schaumkelle in eine Schüssel heben, die Lorbeerblätter entfernen und den Saft 5 Min. ruhig stehen lassen.",
+              "limits": [
+                "vor dem Mixen"
+              ],
+              "cues": [
+                "bis er sämig ist",
+                "bis er einen Löffelrücken dick überzieht und eine mit dem Finger gezogene Spur stehen bleibt"
+              ],
+              "timers": [
+                {
+                  "label": "Saft einstellen",
+                  "duration": {
+                    "typical": "PT5M"
+                  },
+                  "text": "5 Min."
+                }
+              ],
+              "ingredients": [],
+              "meta": "*nach Schmoren · Herd*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "attention": "attended",
+              "after": [
+                "step:schmoren"
+              ]
+            },
+            {
+              "id": "kuehlen",
+              "label": "12",
+              "heading": "**12. Kühlen (40 Min. + über Nacht, passiv)**",
+              "title": "Kühlen",
+              "duration": {
+                "min": "PT8H",
+                "max": "PT14H",
+                "source": "über Nacht"
+              },
+              "attention": "passive",
+              "text": "Den 14-L-Topf in die mit kaltem Wasser gefüllte Spüle stellen und das Gulasch 20–30 Min. unter gelegentlichem Rühren auf ca. 35 °C herunterkühlen, das Wasser dabei 1–2× wechseln. Dann auf den Bräter und 1–2 flache Formen verteilen (höchstens 6–7 cm hoch) und abgedeckt kalt stellen: bei Außentemperatur unter 7 °C auf Balkon oder Terrasse, sonst in den Kühlschrank. **Spätestens 2 Std. nach Kochende soll es unter 10 °C sein.** *6 l heiß in den Kühlschrank gestellt heizen ihn über Stunden auf — und dort liegen Rotkohl, Salat und Rohware. Erst das Wasserbad, dann flach verteilt, geht es in einer guten Stunde.*",
+              "action": "Den 14-L-Topf in die mit kaltem Wasser gefüllte Spüle stellen und das Gulasch 20–30 Min. unter gelegentlichem Rühren auf ca.",
+              "limits": [
+                "Spätestens 2 Std. nach Kochende soll es unter 10 °C sein."
+              ],
+              "why": "6 l heiß in den Kühlschrank gestellt heizen ihn über Stunden auf — und dort liegen Rotkohl, Salat und Rohware.",
+              "rescue": "Erst das Wasserbad, dann flach verteilt, geht es in einer guten Stunde.",
+              "timers": [
+                {
+                  "label": "Kühlen",
+                  "duration": {
+                    "min": "PT20M",
+                    "max": "PT30M"
+                  },
+                  "text": "20–30 Min."
+                },
+                {
+                  "label": "Kühlen",
+                  "duration": {
+                    "typical": "PT2H"
+                  },
+                  "text": "2 Std."
+                }
+              ],
+              "temps": [
+                {
+                  "kind": "ziel",
+                  "text": "35 °C",
+                  "value": 35
+                },
+                {
+                  "kind": "ziel",
+                  "text": "7 °C",
+                  "value": 7
+                },
+                {
+                  "kind": "ziel",
+                  "text": "10 °C",
+                  "value": 10
+                }
+              ],
+              "ingredients": [],
+              "meta": "*nach Saft einstellen*",
+              "after": [
+                "step:saft-einstellen"
+              ]
+            },
+            {
+              "id": "erwaermen",
+              "label": "13",
+              "heading": "**13. Erwärmen (45–60 Min.)**",
+              "title": "Erwärmen",
+              "duration": {
+                "min": "PT45M",
+                "max": "PT1H",
+                "source": "45–60 Min."
+              },
+              "text": "Das kalte Gulasch mit 150 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst. Konsistenz mit Wasser schluckweise einstellen und noch einmal abschmecken: Salz in Schritten von ½ TL, dann 1–2 TL Apfelessig. Danach auf kleinster Stufe zugedeckt warm halten. Den leeren Bräter spülen, er wird für die Spätzle gebraucht. *Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das. Vorsichtig rühren, das Fleisch ist jetzt weich.*",
+              "action": "Das kalte Gulasch mit 150 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst.",
+              "limits": [
+                "Vorsichtig rühren, das Fleisch ist jetzt weich."
+              ],
+              "why": "Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das.",
+              "cues": [
+                "bis es überall blubbert und in der Mitte mindestens 75 °C misst"
+              ],
+              "temps": [
+                {
+                  "kind": "ziel",
+                  "text": "75 °C",
+                  "value": 75
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "150 ml Wasser",
+                    "value": 150.0,
+                    "unit": "ml"
+                  }
+                },
+                {
+                  "ref": "apfelessig",
+                  "amount": {
+                    "text": "1–2 TL Apfelessig",
+                    "value": 1.0,
+                    "unit": "TL",
+                    "max": 2.0
+                  }
+                }
+              ],
+              "meta": "*nach Kühlen · Herd · fertig bei ≥ 75 °C*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "endCondition": {
+                "type": "temperature",
+                "text": "bei ≥ 75 °C",
+                "value": 75
+              },
+              "attention": "active",
+              "after": [
+                "step:kuehlen"
+              ]
+            }
+          ],
+          "heading": "**Gulasch (Vortag, hält gekühlt 3 Tage):**",
+          "phaseHint": "Vortag",
+          "produces": [
+            {
+              "id": "gulasch",
+              "name": "Gulasch"
+            }
+          ],
+          "intro": "Die Zwiebeln rösten in zwei Gefäßen parallel (14-L-Topf auf dem großen Mittelfeld,\nBräter auf der gekoppelten Bräterzone, je 1,4 kg), geschmort wird im 14-L-Topf — erst\nauf dem Herd aufgekocht, dann im Backofen. Füllstand im 14-L-Topf nach dem Einlegen des\nFleischs ca. 6,5 l; Platz ist kein Thema. Der Topf passt mit umgedrehtem Deckel auf dem\nRost der untersten Schiene in den Ofen.",
+          "consumes": [
             "product:spaetzle"
           ]
         },
@@ -1965,8 +1965,8 @@
     }
   ],
   "derived": {
-    "generatedAt": "2026-12-14T08:10:13Z",
-    "sourceHash": "e475caaea2469219",
+    "generatedAt": "2026-12-22T09:01:51Z",
+    "sourceHash": "25e3352fb117fa93",
     "quantities": [
       {
         "ingredient": "paprikapulver",
@@ -2004,8 +2004,8 @@
           "approx": false
         },
         "perTask": {
-          "gulasch": "2,8 kg Zwiebeln",
-          "rotkohl-ohne-zucker": "300 g Zwiebeln"
+          "rotkohl-ohne-zucker": "300 g Zwiebeln",
+          "gulasch": "2,8 kg Zwiebeln"
         }
       },
       {
@@ -2107,8 +2107,8 @@
           "approx": false
         },
         "perTask": {
-          "gulasch": "230 g Schweineschmalz",
-          "rotkohl-ohne-zucker": "60 g Schweineschmalz"
+          "rotkohl-ohne-zucker": "60 g Schweineschmalz",
+          "gulasch": "230 g Schweineschmalz"
         }
       },
       {
@@ -2186,8 +2186,8 @@
           "approx": false
         },
         "perTask": {
-          "gulasch": "45 ml Apfelessig + 1–2 TL Apfelessig",
           "rotkohl-ohne-zucker": "60 ml Apfelessig + 20 ml Apfelessig",
+          "gulasch": "45 ml Apfelessig + 1–2 TL Apfelessig",
           "salat-und-gdm-beilage": "4 EL Apfelessig"
         }
       },
@@ -2227,8 +2227,8 @@
           "approx": false
         },
         "perTask": {
-          "gulasch": "2 Lorbeerblättern",
-          "rotkohl-ohne-zucker": "2 Lorbeerblätter"
+          "rotkohl-ohne-zucker": "2 Lorbeerblätter",
+          "gulasch": "2 Lorbeerblättern"
         }
       },
       {
@@ -2257,8 +2257,8 @@
           ]
         },
         "perTask": {
-          "gulasch": "35 g Salz",
           "rotkohl-ohne-zucker": "20 g Salz",
+          "gulasch": "35 g Salz",
           "spaetzle": "12 g Salz + 2 EL Salz + ½ TL Salz",
           "salat-und-gdm-beilage": "1 TL Salz + 1 TL Salz"
         },
@@ -2389,8 +2389,8 @@
           "approx": false
         },
         "perTask": {
-          "gulasch": "2 EL Wasser + 200 ml Wasser + 1,2 l Wasser + 200 ml heißes Wasser + 150 ml Wasser",
           "rotkohl-ohne-zucker": "300 ml Wasser + 3 EL Wasser",
+          "gulasch": "2 EL Wasser + 200 ml Wasser + 1,2 l Wasser + 200 ml heißes Wasser + 150 ml Wasser",
           "spaetzle": "280 ml Wasser + 4 l Wasser",
           "salat-und-gdm-beilage": "4 EL Wasser + 1 l Wasser"
         }
