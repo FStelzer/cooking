@@ -375,7 +375,7 @@
                 "source": "25 Min. + 60 Min."
               },
               "attention": "passive",
-              "text": "60 g Schweineschmalz im 6-L-Topf zerlassen und 300 g Zwiebeln (2 Stück, in feinen Streifen) darin bei mittlerer Hitze 15 Min. goldbraun rösten. 600 g Äpfel (geschält und grob gerieben) 2 Min. mitdünsten. Den Rotkohl samt Marinade und 300 ml Wasser dazugeben. 2 Lorbeerblätter, 4 Nelken, 6 Wacholderbeeren (angedrückt), 4 Pimentkörner und 1 Zimtstange in ein Stück Passiertuch binden und in den Kohl drücken. Aufkochen, dann zugedeckt bei kleiner Hitze 45–60 Min. schmoren, alle 15–20 Min. umrühren; ab 45 Min. prüfen, der Kohl soll weich sein, aber noch leichten Biss haben. Die letzten 10 Min. offen einkochen, bis kaum noch Flüssigkeit am Boden steht. Gewürzsäckchen entfernen und abschmecken: erst Salz in Schritten von ½ TL, dann 20 ml Apfelessig in Schritten von 1 TL — nur so viel, bis der Kohl frisch-säuerlich schmeckt. In eine Dose umfüllen, abkühlen lassen und kalt stellen; der 6-L-Topf wird am Festtag für die Spätzle gebraucht. *Die Süße kommt nur aus Apfel und Röstzwiebel; das genügt, weil das Gulasch selbst süßlich ist und der Rotkohl hier die Säure liefern soll.*\n> **Zu sauer?** 1 weiteren geriebenen Apfel 10 Min. mitschmoren. Kein Zucker, kein Saft.\n> **Topf:** Der zusammengefallene Kohl füllt den 6-L-Topf anfangs fast ganz (ca. 5 l) und sackt in den ersten 15 Min. weiter zusammen.",
+              "text": "60 g Schweineschmalz im 6-L-Topf zerlassen und 300 g Zwiebeln (2 Stück, in feinen Streifen) darin bei mittlerer Hitze 15 Min. goldbraun rösten. 600 g Äpfel (geschält und grob gerieben) 2 Min. mitdünsten. Den Rotkohl samt Marinade und 300 ml Wasser dazugeben. 2 Lorbeerblätter, 4 Nelken, 6 Wacholderbeeren (angedrückt), 4 Pimentkörner und 1 Zimtstange in ein Stück Passiertuch binden und in den Kohl drücken. Aufkochen, dann zugedeckt bei kleiner Hitze 45–60 Min. schmoren, alle 15–20 Min. umrühren; ab 45 Min. prüfen, der Kohl soll weich sein, aber noch leichten Biss haben. Die letzten 10 Min. offen einkochen, bis kaum noch Flüssigkeit am Boden steht. Gewürzsäckchen entfernen und abschmecken: erst Salz in Schritten von ½ TL, dann 20 ml Apfelessig in Schritten von 1 TL — nur so viel, bis der Kohl frisch-säuerlich schmeckt. In eine Dose umfüllen, abkühlen lassen und kalt stellen; der 6-L-Topf wird am Festtag zum Spätzlekochen gebraucht. *Die Süße kommt nur aus Apfel und Röstzwiebel; das genügt, weil das Gulasch selbst süßlich ist und der Rotkohl hier die Säure liefern soll.*\n> **Zu sauer?** 1 weiteren geriebenen Apfel 10 Min. mitschmoren. Kein Zucker, kein Saft.\n> **Topf:** Der zusammengefallene Kohl füllt den 6-L-Topf anfangs fast ganz (ca. 5 l) und sackt in den ersten 15 Min. weiter zusammen.",
               "action": "60 g Schweineschmalz im 6-L-Topf zerlassen und 300 g Zwiebeln (2 Stück, in feinen Streifen) darin bei mittlerer Hitze 15 Min. goldbraun rösten.",
               "limits": [
                 "Zu sauer?"
@@ -513,43 +513,6 @@
               "after": [
                 "step:rotkohl-marinieren"
               ]
-            },
-            {
-              "id": "rotkohl-erwaermen",
-              "label": "3",
-              "heading": "**3. Rotkohl erwärmen (ca. 15 Min.)**",
-              "title": "Rotkohl erwärmen",
-              "duration": {
-                "typical": "PT15M",
-                "source": "ca. 15 Min.",
-                "estimated": true
-              },
-              "text": "Den Rotkohl mit 3 EL Wasser in einem mittleren Topf zugedeckt bei mittlerer Hitze erwärmen, bis er durchgehend dampft, dabei zweimal umrühren. Noch einmal abschmecken, erst Salz, dann Apfelessig, jeweils in kleinen Schritten.",
-              "action": "Den Rotkohl mit 3 EL Wasser in einem mittleren Topf zugedeckt bei mittlerer Hitze erwärmen, bis er durchgehend dampft, dabei zweimal umrühren.",
-              "cues": [
-                "bis er durchgehend dampft"
-              ],
-              "ingredients": [
-                {
-                  "ref": "wasser",
-                  "amount": {
-                    "text": "3 EL Wasser",
-                    "value": 3.0,
-                    "unit": "EL"
-                  }
-                }
-              ],
-              "meta": "*nach Rotkohl schmoren · Herd*",
-              "claims": [
-                {
-                  "resource": "hob",
-                  "units": 1
-                }
-              ],
-              "attention": "active",
-              "after": [
-                "step:rotkohl-schmoren"
-              ]
             }
           ],
           "heading": "**Rotkohl ohne Zucker (2 Tage vorher marinieren, am Vortag schmoren, hält gekühlt 4 Tage):**",
@@ -561,8 +524,7 @@
             }
           ],
           "consumes": [
-            "product:gulasch",
-            "product:spaetzle"
+            "product:gulasch"
           ]
         },
         {
@@ -571,8 +533,8 @@
           "steps": [
             {
               "id": "fleisch-schneiden",
-              "label": "4",
-              "heading": "**4. Fleisch schneiden (ca. 30 Min.)**",
+              "label": "3",
+              "heading": "**3. Fleisch schneiden (ca. 30 Min.)**",
               "title": "Fleisch schneiden",
               "duration": {
                 "typical": "PT30M",
@@ -612,8 +574,8 @@
             },
             {
               "id": "zwiebeln-schneiden",
-              "label": "5",
-              "heading": "**5. Zwiebeln schneiden (ca. 25 Min.)**",
+              "label": "4",
+              "heading": "**4. Zwiebeln schneiden (ca. 25 Min.)**",
               "title": "Zwiebeln schneiden",
               "duration": {
                 "typical": "PT25M",
@@ -639,8 +601,8 @@
             },
             {
               "id": "zwiebeln-roesten",
-              "label": "6",
-              "heading": "**6. Zwiebeln rösten (50–65 Min.)**",
+              "label": "5",
+              "heading": "**5. Zwiebeln rösten (50–65 Min.)**",
               "title": "Zwiebeln rösten",
               "duration": {
                 "min": "PT50M",
@@ -704,8 +666,8 @@
             },
             {
               "id": "gulaschwuerze",
-              "label": "7",
-              "heading": "**7. Gulaschwürze (10 Min.)**",
+              "label": "6",
+              "heading": "**6. Gulaschwürze (10 Min.)**",
               "title": "Gulaschwürze",
               "duration": {
                 "typical": "PT10M",
@@ -754,8 +716,8 @@
             },
             {
               "id": "zwiebeln-vereinen",
-              "label": "8",
-              "heading": "**8. Zwiebeln vereinen (5 Min.)**",
+              "label": "7",
+              "heading": "**7. Zwiebeln vereinen (5 Min.)**",
               "title": "Zwiebeln vereinen",
               "duration": {
                 "typical": "PT5M",
@@ -796,8 +758,8 @@
             },
             {
               "id": "paprizieren",
-              "label": "9",
-              "heading": "**9. Paprizieren (ca. 5 Min.)**",
+              "label": "8",
+              "heading": "**8. Paprizieren (ca. 5 Min.)**",
               "title": "Paprizieren",
               "duration": {
                 "typical": "PT5M",
@@ -882,8 +844,8 @@
             },
             {
               "id": "schmoren",
-              "label": "10",
-              "heading": "**10. Schmoren (3,5–4,5 Std., passiv)**",
+              "label": "9",
+              "heading": "**9. Schmoren (3,5–4,5 Std., passiv)**",
               "title": "Schmoren",
               "duration": {
                 "min": "PT3H30M",
@@ -1025,8 +987,8 @@
             },
             {
               "id": "saft-einstellen",
-              "label": "11",
-              "heading": "**11. Saft einstellen (ca. 30 Min.)**",
+              "label": "10",
+              "heading": "**10. Saft einstellen (ca. 30 Min.)**",
               "title": "Saft einstellen",
               "duration": {
                 "typical": "PT30M",
@@ -1066,8 +1028,8 @@
             },
             {
               "id": "kuehlen",
-              "label": "12",
-              "heading": "**12. Kühlen (40 Min. + über Nacht, passiv)**",
+              "label": "11",
+              "heading": "**11. Kühlen (40 Min. + über Nacht, passiv)**",
               "title": "Kühlen",
               "duration": {
                 "min": "PT8H",
@@ -1075,12 +1037,12 @@
                 "source": "über Nacht"
               },
               "attention": "passive",
-              "text": "Den 14-L-Topf in die mit kaltem Wasser gefüllte Spüle stellen und das Gulasch 20–30 Min. unter gelegentlichem Rühren auf ca. 35 °C herunterkühlen, das Wasser dabei 1–2× wechseln. Dann auf den Bräter und 1–2 flache Formen verteilen (höchstens 6–7 cm hoch) und abgedeckt kalt stellen: bei Außentemperatur unter 7 °C auf Balkon oder Terrasse, sonst in den Kühlschrank. **Spätestens 2 Std. nach Kochende soll es unter 10 °C sein.** *6 l heiß in den Kühlschrank gestellt heizen ihn über Stunden auf — und dort liegen Rotkohl, Salat und Rohware. Erst das Wasserbad, dann flach verteilt, geht es in einer guten Stunde.*",
+              "text": "Den 14-L-Topf in die mit kaltem Wasser gefüllte Spüle stellen und das Gulasch 20–30 Min. unter gelegentlichem Rühren auf ca. 35 °C herunterkühlen, das Wasser dabei 1–2× wechseln. Dann auf den Bräter und 1–2 flache Formen verteilen (höchstens 6–7 cm hoch) und abgedeckt kalt stellen: bei Außentemperatur unter 7 °C auf Balkon oder Terrasse, sonst in den Kühlschrank. **Spätestens 2 Std. nach Kochende soll es unter 10 °C sein.** *6 l heiß in den Kühlschrank gestellt heizen ihn über Stunden auf — und dort liegen Rotkohl, Blattsalat und Rohware. Erst das Wasserbad, dann flach verteilt, geht es in einer guten Stunde.*",
               "action": "Den 14-L-Topf in die mit kaltem Wasser gefüllte Spüle stellen und das Gulasch 20–30 Min. unter gelegentlichem Rühren auf ca.",
               "limits": [
                 "Spätestens 2 Std. nach Kochende soll es unter 10 °C sein."
               ],
-              "why": "6 l heiß in den Kühlschrank gestellt heizen ihn über Stunden auf — und dort liegen Rotkohl, Salat und Rohware.",
+              "why": "6 l heiß in den Kühlschrank gestellt heizen ihn über Stunden auf — und dort liegen Rotkohl, Blattsalat und Rohware.",
               "rescue": "Erst das Wasserbad, dann flach verteilt, geht es in einer guten Stunde.",
               "timers": [
                 {
@@ -1121,68 +1083,6 @@
               "after": [
                 "step:saft-einstellen"
               ]
-            },
-            {
-              "id": "erwaermen",
-              "label": "13",
-              "heading": "**13. Erwärmen (45–60 Min.)**",
-              "title": "Erwärmen",
-              "duration": {
-                "min": "PT45M",
-                "max": "PT1H",
-                "source": "45–60 Min."
-              },
-              "text": "Das kalte Gulasch mit 150 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst. Konsistenz mit Wasser schluckweise einstellen und noch einmal abschmecken: Salz in Schritten von ½ TL, dann 1–2 TL Apfelessig. Danach auf kleinster Stufe zugedeckt warm halten. Den leeren Bräter spülen, er wird für die Spätzle gebraucht. *Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das. Vorsichtig rühren, das Fleisch ist jetzt weich.*",
-              "action": "Das kalte Gulasch mit 150 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst.",
-              "limits": [
-                "Vorsichtig rühren, das Fleisch ist jetzt weich."
-              ],
-              "why": "Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das.",
-              "cues": [
-                "bis es überall blubbert und in der Mitte mindestens 75 °C misst"
-              ],
-              "temps": [
-                {
-                  "kind": "ziel",
-                  "text": "75 °C",
-                  "value": 75
-                }
-              ],
-              "ingredients": [
-                {
-                  "ref": "wasser",
-                  "amount": {
-                    "text": "150 ml Wasser",
-                    "value": 150.0,
-                    "unit": "ml"
-                  }
-                },
-                {
-                  "ref": "apfelessig",
-                  "amount": {
-                    "text": "1–2 TL Apfelessig",
-                    "value": 1.0,
-                    "unit": "TL",
-                    "max": 2.0
-                  }
-                }
-              ],
-              "meta": "*nach Kühlen · Herd · fertig bei ≥ 75 °C*",
-              "claims": [
-                {
-                  "resource": "hob",
-                  "units": 1
-                }
-              ],
-              "endCondition": {
-                "type": "temperature",
-                "text": "bei ≥ 75 °C",
-                "value": 75
-              },
-              "attention": "active",
-              "after": [
-                "step:kuehlen"
-              ]
             }
           ],
           "heading": "**Gulasch (Vortag, hält gekühlt 3 Tage):**",
@@ -1193,10 +1093,7 @@
               "name": "Gulasch"
             }
           ],
-          "intro": "Die Zwiebeln rösten in zwei Gefäßen parallel (14-L-Topf auf dem großen Mittelfeld,\nBräter auf der gekoppelten Bräterzone, je 1,4 kg), geschmort wird im 14-L-Topf — erst\nauf dem Herd aufgekocht, dann im Backofen. Füllstand im 14-L-Topf nach dem Einlegen des\nFleischs ca. 6,5 l; Platz ist kein Thema. Der Topf passt mit umgedrehtem Deckel auf dem\nRost der untersten Schiene in den Ofen.",
-          "consumes": [
-            "product:spaetzle"
-          ]
+          "intro": "Die Zwiebeln rösten in zwei Gefäßen parallel (14-L-Topf auf dem großen Mittelfeld,\nBräter auf der gekoppelten Bräterzone, je 1,4 kg), geschmort wird im 14-L-Topf — erst\nauf dem Herd aufgekocht, dann im Backofen. Füllstand im 14-L-Topf nach dem Einlegen des\nFleischs ca. 6,5 l; Platz ist kein Thema. Der Topf passt mit umgedrehtem Deckel auf dem\nRost der untersten Schiene in den Ofen."
         },
         {
           "id": "spaetzle",
@@ -1204,8 +1101,8 @@
           "steps": [
             {
               "id": "spaetzleteig",
-              "label": "14",
-              "heading": "**14. Spätzleteig (10 Min. + 20 Min. passiv)**",
+              "label": "12",
+              "heading": "**12. Spätzleteig (10 Min. + 20 Min. passiv)**",
               "title": "Spätzleteig",
               "duration": {
                 "typical": "PT30M",
@@ -1276,8 +1173,8 @@
             },
             {
               "id": "spaetzle-hobeln",
-              "label": "15",
-              "heading": "**15. Spätzle hobeln (ca. 35 Min.)**",
+              "label": "13",
+              "heading": "**13. Spätzle hobeln (ca. 35 Min.)**",
               "title": "Spätzle hobeln",
               "duration": {
                 "typical": "PT35M",
@@ -1333,91 +1230,6 @@
               "after": [
                 "step:spaetzleteig"
               ]
-            },
-            {
-              "id": "spaetzle-schwenken",
-              "label": "16",
-              "heading": "**16. Spätzle schwenken (ca. 15 Min.)**",
-              "title": "Spätzle schwenken",
-              "duration": {
-                "typical": "PT15M",
-                "source": "ca. 15 Min.",
-                "estimated": true
-              },
-              "text": "Die Spätzle 1 Std. vorher aus dem Kühlschrank nehmen. In zwei Chargen arbeiten, dafür 2 × 40 g Butter bereitstellen: pro Charge eine Portion im Bräter auf der Bräterzone aufschäumen lassen, die Hälfte der Spätzle dazugeben und bei mittelhoher Hitze 5–6 Min. schwenken, bis sie durch und durch heiß sind und stellenweise leicht Farbe nehmen. Die erste Charge in einer Schüssel im Ofen bei 80 °C warm halten. Am Ende alles mischen und mit ½ TL Salz und 2 Prisen Muskatnuss würzen. *Knapp 2 kg kalte Spätzle auf einmal liegen im Bräter zentimeterhoch und dämpfen nur.*",
-              "action": "Die Spätzle 1 Std. vorher aus dem Kühlschrank nehmen.",
-              "why": "Knapp 2 kg kalte Spätzle auf einmal liegen im Bräter zentimeterhoch und dämpfen nur.",
-              "cues": [
-                "bis sie durch und durch heiß sind und stellenweise leicht Farbe nehmen"
-              ],
-              "timers": [
-                {
-                  "label": "Spätzle schwenken",
-                  "duration": {
-                    "min": "PT5M",
-                    "max": "PT6M"
-                  },
-                  "text": "5–6 Min."
-                }
-              ],
-              "temps": [
-                {
-                  "kind": "ofen",
-                  "text": "80 °C",
-                  "value": 80
-                }
-              ],
-              "ingredients": [
-                {
-                  "ref": "butter",
-                  "amount": {
-                    "text": "40 g Butter",
-                    "value": 40.0,
-                    "unit": "g",
-                    "times": 2
-                  }
-                },
-                {
-                  "ref": "salz",
-                  "amount": {
-                    "text": "½ TL Salz",
-                    "value": 0.5,
-                    "unit": "TL"
-                  }
-                },
-                {
-                  "ref": "muskatnuss",
-                  "amount": {
-                    "text": "2 Prisen Muskatnuss",
-                    "value": 2.0,
-                    "unit": "Prise"
-                  }
-                }
-              ],
-              "meta": "*nach Spätzle hobeln, Erwärmen · Herd · Ofen 80 °C · ≤ 20 Min. vor dem Anrichten*",
-              "claims": [
-                {
-                  "resource": "hob",
-                  "units": 1
-                },
-                {
-                  "resource": "oven",
-                  "temp": 80
-                }
-              ],
-              "attention": "active",
-              "after": [
-                "step:spaetzle-hobeln",
-                "step:erwaermen"
-              ],
-              "start": {
-                "ref": "step:anrichten:start",
-                "offset": {
-                  "min": "-PT20M",
-                  "max": "PT0M",
-                  "source": "≤ 20 Min. vor dem Anrichten"
-                }
-              }
             }
           ],
           "heading": "**Spätzle (am Festtag vormittags, bis zum Schwenken abgedeckt im Kühlschrank):**",
@@ -1432,13 +1244,13 @@
           ]
         },
         {
-          "id": "salat-und-gdm-beilage",
-          "name": "Salat und GDM-Beilage",
+          "id": "salat",
+          "name": "Salat",
           "steps": [
             {
               "id": "salat-waschen",
-              "label": "17",
-              "heading": "**17. Salat waschen (ca. 25 Min.)**",
+              "label": "14",
+              "heading": "**14. Salat waschen (ca. 25 Min.)**",
               "title": "Salat waschen",
               "duration": {
                 "typical": "PT25M",
@@ -1475,8 +1287,8 @@
             },
             {
               "id": "salatmarinade",
-              "label": "18",
-              "heading": "**18. Salatmarinade (5 Min.)**",
+              "label": "15",
+              "heading": "**15. Salatmarinade (5 Min.)**",
               "title": "Salatmarinade",
               "duration": {
                 "typical": "PT5M",
@@ -1539,11 +1351,123 @@
               "meta": "*jederzeit*",
               "attention": "active",
               "after": []
+            }
+          ],
+          "heading": "**Salat (jederzeit vorab, angemacht wird erst beim Anrichten):**",
+          "produces": [
+            {
+              "id": "salat",
+              "name": "Salat"
+            }
+          ]
+        },
+        {
+          "id": "fertigstellen",
+          "name": "Fertigstellen",
+          "steps": [
+            {
+              "id": "gulasch-erwaermen",
+              "label": "16",
+              "heading": "**16. Gulasch erwärmen (45–60 Min.)**",
+              "title": "Gulasch erwärmen",
+              "duration": {
+                "min": "PT45M",
+                "max": "PT1H",
+                "source": "45–60 Min."
+              },
+              "text": "Das kalte Gulasch mit 150 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst. Konsistenz mit Wasser schluckweise einstellen und noch einmal abschmecken: Salz in Schritten von ½ TL, dann 1–2 TL Apfelessig. Danach auf kleinster Stufe zugedeckt warm halten. Den leeren Bräter spülen, er wird für die Spätzle gebraucht. *Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das. Vorsichtig rühren, das Fleisch ist jetzt weich.*",
+              "action": "Das kalte Gulasch mit 150 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst.",
+              "limits": [
+                "Vorsichtig rühren, das Fleisch ist jetzt weich."
+              ],
+              "why": "Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das.",
+              "cues": [
+                "bis es überall blubbert und in der Mitte mindestens 75 °C misst"
+              ],
+              "temps": [
+                {
+                  "kind": "ziel",
+                  "text": "75 °C",
+                  "value": 75
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "150 ml Wasser",
+                    "value": 150.0,
+                    "unit": "ml"
+                  }
+                },
+                {
+                  "ref": "apfelessig",
+                  "amount": {
+                    "text": "1–2 TL Apfelessig",
+                    "value": 1.0,
+                    "unit": "TL",
+                    "max": 2.0
+                  }
+                }
+              ],
+              "meta": "*nach Kühlen · Herd · fertig bei ≥ 75 °C*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "endCondition": {
+                "type": "temperature",
+                "text": "bei ≥ 75 °C",
+                "value": 75
+              },
+              "attention": "active",
+              "after": [
+                "step:kuehlen"
+              ]
+            },
+            {
+              "id": "rotkohl-erwaermen",
+              "label": "17",
+              "heading": "**17. Rotkohl erwärmen (ca. 15 Min.)**",
+              "title": "Rotkohl erwärmen",
+              "duration": {
+                "typical": "PT15M",
+                "source": "ca. 15 Min.",
+                "estimated": true
+              },
+              "text": "Den Rotkohl mit 3 EL Wasser in einem mittleren Topf zugedeckt bei mittlerer Hitze erwärmen, bis er durchgehend dampft, dabei zweimal umrühren. Noch einmal abschmecken, erst Salz, dann Apfelessig, jeweils in kleinen Schritten.",
+              "action": "Den Rotkohl mit 3 EL Wasser in einem mittleren Topf zugedeckt bei mittlerer Hitze erwärmen, bis er durchgehend dampft, dabei zweimal umrühren.",
+              "cues": [
+                "bis er durchgehend dampft"
+              ],
+              "ingredients": [
+                {
+                  "ref": "wasser",
+                  "amount": {
+                    "text": "3 EL Wasser",
+                    "value": 3.0,
+                    "unit": "EL"
+                  }
+                }
+              ],
+              "meta": "*nach Rotkohl schmoren · Herd*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                }
+              ],
+              "attention": "active",
+              "after": [
+                "step:rotkohl-schmoren"
+              ]
             },
             {
               "id": "vollkornnudeln-kochen",
-              "label": "19",
-              "heading": "**19. Vollkornnudeln kochen (ca. 20 Min.)**",
+              "label": "18",
+              "heading": "**18. Vollkornnudeln kochen (ca. 20 Min.)**",
               "title": "Vollkornnudeln kochen",
               "duration": {
                 "typical": "PT20M",
@@ -1611,6 +1535,91 @@
               }
             },
             {
+              "id": "spaetzle-schwenken",
+              "label": "19",
+              "heading": "**19. Spätzle schwenken (ca. 15 Min.)**",
+              "title": "Spätzle schwenken",
+              "duration": {
+                "typical": "PT15M",
+                "source": "ca. 15 Min.",
+                "estimated": true
+              },
+              "text": "Die Spätzle 1 Std. vorher aus dem Kühlschrank nehmen. In zwei Chargen arbeiten, dafür 2 × 40 g Butter bereitstellen: pro Charge eine Portion im Bräter auf der Bräterzone aufschäumen lassen, die Hälfte der Spätzle dazugeben und bei mittelhoher Hitze 5–6 Min. schwenken, bis sie durch und durch heiß sind und stellenweise leicht Farbe nehmen. Die erste Charge in einer Schüssel im Ofen bei 80 °C warm halten. Am Ende alles mischen und mit ½ TL Salz und 2 Prisen Muskatnuss würzen. *Knapp 2 kg kalte Spätzle auf einmal liegen im Bräter zentimeterhoch und dämpfen nur.*",
+              "action": "Die Spätzle 1 Std. vorher aus dem Kühlschrank nehmen.",
+              "why": "Knapp 2 kg kalte Spätzle auf einmal liegen im Bräter zentimeterhoch und dämpfen nur.",
+              "cues": [
+                "bis sie durch und durch heiß sind und stellenweise leicht Farbe nehmen"
+              ],
+              "timers": [
+                {
+                  "label": "Spätzle schwenken",
+                  "duration": {
+                    "min": "PT5M",
+                    "max": "PT6M"
+                  },
+                  "text": "5–6 Min."
+                }
+              ],
+              "temps": [
+                {
+                  "kind": "ofen",
+                  "text": "80 °C",
+                  "value": 80
+                }
+              ],
+              "ingredients": [
+                {
+                  "ref": "butter",
+                  "amount": {
+                    "text": "40 g Butter",
+                    "value": 40.0,
+                    "unit": "g",
+                    "times": 2
+                  }
+                },
+                {
+                  "ref": "salz",
+                  "amount": {
+                    "text": "½ TL Salz",
+                    "value": 0.5,
+                    "unit": "TL"
+                  }
+                },
+                {
+                  "ref": "muskatnuss",
+                  "amount": {
+                    "text": "2 Prisen Muskatnuss",
+                    "value": 2.0,
+                    "unit": "Prise"
+                  }
+                }
+              ],
+              "meta": "*nach Spätzle hobeln, Gulasch erwärmen · Herd · Ofen 80 °C · ≤ 20 Min. vor dem Anrichten*",
+              "claims": [
+                {
+                  "resource": "hob",
+                  "units": 1
+                },
+                {
+                  "resource": "oven",
+                  "temp": 80
+                }
+              ],
+              "attention": "active",
+              "after": [
+                "step:spaetzle-hobeln",
+                "step:gulasch-erwaermen"
+              ],
+              "start": {
+                "ref": "step:anrichten:start",
+                "offset": {
+                  "min": "-PT20M",
+                  "max": "PT0M",
+                  "source": "≤ 20 Min. vor dem Anrichten"
+                }
+              }
+            },
+            {
               "id": "anrichten",
               "label": "20",
               "heading": "**20. Anrichten (ca. 10 Min.)**",
@@ -1649,10 +1658,10 @@
                   }
                 }
               ],
-              "meta": "*nach Erwärmen, Spätzle schwenken, Rotkohl erwärmen, Vollkornnudeln kochen, Salat waschen, Salatmarinade*",
+              "meta": "*nach Gulasch erwärmen, Spätzle schwenken, Rotkohl erwärmen, Vollkornnudeln kochen, Salat waschen, Salatmarinade*",
               "attention": "active",
               "after": [
-                "step:erwaermen",
+                "step:gulasch-erwaermen",
                 "step:spaetzle-schwenken",
                 "step:rotkohl-erwaermen",
                 "step:vollkornnudeln-kochen",
@@ -1661,14 +1670,16 @@
               ]
             }
           ],
-          "heading": "**Salat und GDM-Beilage (Salat und Marinade jederzeit vorab, Nudeln kurz vor dem Essen):**",
+          "heading": "**Fertigstellen (am Festtag ab 16:40 Uhr):**",
           "produces": [
             {
-              "id": "salat-und-gdm-beilage",
-              "name": "Salat und GDM-Beilage"
+              "id": "fertigstellen",
+              "name": "Fertigstellen"
             }
           ],
           "consumes": [
+            "product:gulasch",
+            "product:salat",
             "product:spaetzle"
           ]
         }
@@ -1687,7 +1698,7 @@
       "type": "markdown",
       "title": "Schwangerschaft & GDM",
       "level": 2,
-      "markdown": "Nach [Leitfaden](/schwangerschaft/leitfaden.md) direkt geeignet:\n\n- **Kein Alkohol im ganzen Menü.** Wiener Saftgulasch braucht traditionell keinen Wein;\n  der Rotkohl schmort mit Wasser und Essig statt Rotwein.\n- **Alles durchgegart:** Rind rund 4 Std. geschmort, Eier in den Spätzle gekocht.\n- **Vorkochen:** Die zwei kritischen Stellen sind das Abkühlen und das Erwärmen — im\n  Wasserbad vorkühlen, flach verteilt kalt stellen (Schritt „Kühlen“) und am Festtag\n  durchgehend auf ≥ 75 °C bringen (Schritt „Erwärmen“), nicht nur lauwarm ziehen\n  lassen. Das gesalzene rohe Fleisch wartet im Kühlschrank.\n- **Salat:** selbst gewaschen, kein Tütensalat, erst beim Anrichten angemacht.\n- **Kohlenhydrate im Gulasch:** Der Saft ist ohne Mehl gebunden. Zwiebeln, Paprikapulver\n  und Tomatenmark bringen grob 12–18 g KH pro Portion mit — langsam, weil in Fett und\n  Protein verpackt, aber sie zählen.\n- **GDM-Teller:** 50 g Vollkornnudeln trocken (ca. 30–33 g KH), dazu Gulasch mit eher\n  viel Fleisch und etwas weniger Saft, eine große Portion Salat und Rotkohl\n  (150 g ≈ 10 g KH). Zusammen grob 50–60 g KH. 60 g Nudeln sind die Obergrenze;\n  maßgeblich sind der eigene Plan und das Messgerät.\n- **Rotkohl:** ohne Zucker, Saft oder Gelee. 600 g Apfel auf 2 kg Kohl sind pro\n  150-g-Portion ca. 4–5 g Zucker aus dem Apfel, dazu ca. 5 g KH aus dem Kohl selbst.\n- **Salz:** Das Gulasch ist kräftig gesalzen (knapp 1 % der fertigen Menge) — im Rahmen\n  eines Festessens unkritisch.\n- Ein Spaziergang nach dem Essen passt zu Weihnachten und senkt die Spitze.",
+      "markdown": "Nach [Leitfaden](/schwangerschaft/leitfaden.md) direkt geeignet:\n\n- **Kein Alkohol im ganzen Menü.** Wiener Saftgulasch braucht traditionell keinen Wein;\n  der Rotkohl schmort mit Wasser und Essig statt Rotwein.\n- **Alles durchgegart:** Rind rund 4 Std. geschmort, Eier in den Spätzle gekocht.\n- **Vorkochen:** Die zwei kritischen Stellen sind das Abkühlen und das Erwärmen — im\n  Wasserbad vorkühlen, flach verteilt kalt stellen (Schritt „Kühlen“) und am Festtag\n  durchgehend auf ≥ 75 °C bringen (Schritt „Gulasch erwärmen“), nicht nur lauwarm ziehen\n  lassen. Das gesalzene rohe Fleisch wartet im Kühlschrank.\n- **Salat:** selbst gewaschen, kein Tütensalat, erst beim Anrichten angemacht.\n- **Kohlenhydrate im Gulasch:** Der Saft ist ohne Mehl gebunden. Zwiebeln, Paprikapulver\n  und Tomatenmark bringen grob 12–18 g KH pro Portion mit — langsam, weil in Fett und\n  Protein verpackt, aber sie zählen.\n- **GDM-Teller:** 50 g Vollkornnudeln trocken (ca. 30–33 g KH), dazu Gulasch mit eher\n  viel Fleisch und etwas weniger Saft, eine große Portion Salat und Rotkohl\n  (150 g ≈ 10 g KH). Zusammen grob 50–60 g KH. 60 g Nudeln sind die Obergrenze;\n  maßgeblich sind der eigene Plan und das Messgerät.\n- **Rotkohl:** ohne Zucker, Saft oder Gelee. 600 g Apfel auf 2 kg Kohl sind pro\n  150-g-Portion ca. 4–5 g Zucker aus dem Apfel, dazu ca. 5 g KH aus dem Kohl selbst.\n- **Salz:** Das Gulasch ist kräftig gesalzen (knapp 1 % der fertigen Menge) — im Rahmen\n  eines Festessens unkritisch.\n- Ein Spaziergang nach dem Essen passt zu Weihnachten und senkt die Spitze.",
       "tags": [
         "schwangerschaft"
       ]
@@ -1895,9 +1906,9 @@
           },
           {
             "phase": "uhr-16-40",
-            "text": "Erwärmen",
+            "text": "Gulasch erwärmen",
             "steps": [
-              "erwaermen"
+              "gulasch-erwaermen"
             ]
           },
           {
@@ -1965,8 +1976,8 @@
     }
   ],
   "derived": {
-    "generatedAt": "2026-12-22T09:01:51Z",
-    "sourceHash": "25e3352fb117fa93",
+    "generatedAt": "2026-12-22T15:44:17Z",
+    "sourceHash": "806578340bbd465a",
     "quantities": [
       {
         "ingredient": "paprikapulver",
@@ -2054,7 +2065,7 @@
         },
         "perTask": {
           "rotkohl-ohne-zucker": "2 Rotkohl",
-          "salat-und-gdm-beilage": "150 g Rotkohl"
+          "fertigstellen": "150 g Rotkohl"
         },
         "unitMixed": true
       },
@@ -2081,7 +2092,7 @@
           "approx": false
         },
         "perTask": {
-          "salat-und-gdm-beilage": "300 g Feldsalat"
+          "salat": "300 g Feldsalat"
         }
       },
       {
@@ -2094,7 +2105,7 @@
           "approx": false
         },
         "perTask": {
-          "salat-und-gdm-beilage": "2 Kopfsalat"
+          "salat": "2 Kopfsalat"
         }
       },
       {
@@ -2134,7 +2145,7 @@
           "approx": false
         },
         "perTask": {
-          "spaetzle": "40 g Butter ×2"
+          "fertigstellen": "40 g Butter ×2"
         }
       },
       {
@@ -2160,7 +2171,7 @@
           "approx": false
         },
         "perTask": {
-          "salat-und-gdm-beilage": "50 g Vollkornnudeln"
+          "fertigstellen": "50 g Vollkornnudeln"
         }
       },
       {
@@ -2187,8 +2198,9 @@
         },
         "perTask": {
           "rotkohl-ohne-zucker": "60 ml Apfelessig + 20 ml Apfelessig",
-          "gulasch": "45 ml Apfelessig + 1–2 TL Apfelessig",
-          "salat-und-gdm-beilage": "4 EL Apfelessig"
+          "gulasch": "45 ml Apfelessig",
+          "salat": "4 EL Apfelessig",
+          "fertigstellen": "1–2 TL Apfelessig"
         }
       },
       {
@@ -2259,8 +2271,9 @@
         "perTask": {
           "rotkohl-ohne-zucker": "20 g Salz",
           "gulasch": "35 g Salz",
-          "spaetzle": "12 g Salz + 2 EL Salz + ½ TL Salz",
-          "salat-und-gdm-beilage": "1 TL Salz + 1 TL Salz"
+          "spaetzle": "12 g Salz + 2 EL Salz",
+          "salat": "1 TL Salz",
+          "fertigstellen": "1 TL Salz + ½ TL Salz"
         },
         "unitMixed": true
       },
@@ -2284,7 +2297,7 @@
           "approx": false
         },
         "perTask": {
-          "salat-und-gdm-beilage": "2 TL Senf"
+          "salat": "2 TL Senf"
         }
       },
       {
@@ -2298,7 +2311,7 @@
         },
         "perTask": {
           "spaetzle": "1 EL Rapsöl",
-          "salat-und-gdm-beilage": "6 EL Rapsöl"
+          "salat": "6 EL Rapsöl"
         }
       },
       {
@@ -2363,7 +2376,7 @@
           "approx": false
         },
         "perTask": {
-          "spaetzle": "2 Prisen Muskatnuss"
+          "fertigstellen": "2 Prisen Muskatnuss"
         }
       },
       {
@@ -2376,7 +2389,7 @@
           "approx": false
         },
         "perTask": {
-          "salat-und-gdm-beilage": "1 Prise Chiliflocken"
+          "fertigstellen": "1 Prise Chiliflocken"
         }
       },
       {
@@ -2389,10 +2402,11 @@
           "approx": false
         },
         "perTask": {
-          "rotkohl-ohne-zucker": "300 ml Wasser + 3 EL Wasser",
-          "gulasch": "2 EL Wasser + 200 ml Wasser + 1,2 l Wasser + 200 ml heißes Wasser + 150 ml Wasser",
+          "rotkohl-ohne-zucker": "300 ml Wasser",
+          "gulasch": "2 EL Wasser + 200 ml Wasser + 1,2 l Wasser + 200 ml heißes Wasser",
           "spaetzle": "280 ml Wasser + 4 l Wasser",
-          "salat-und-gdm-beilage": "4 EL Wasser + 1 l Wasser"
+          "salat": "4 EL Wasser",
+          "fertigstellen": "150 ml Wasser + 3 EL Wasser + 1 l Wasser"
         }
       }
     ],

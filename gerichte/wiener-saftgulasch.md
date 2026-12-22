@@ -112,13 +112,9 @@ ein Dreijähriger) plus 4 Teller Nachschlag — Puffer, aber kein Vorrat.
 
 **2. Rotkohl schmoren (25 Min. + 60 Min. passiv)**
 *nach Rotkohl marinieren · Herd*
-60 g Schweineschmalz im 6-L-Topf zerlassen und 300 g Zwiebeln (2 Stück, in feinen Streifen) darin bei mittlerer Hitze 15 Min. goldbraun rösten. 600 g Äpfel (geschält und grob gerieben) 2 Min. mitdünsten. Den Rotkohl samt Marinade und 300 ml Wasser dazugeben. 2 Lorbeerblätter, 4 Nelken, 6 Wacholderbeeren (angedrückt), 4 Pimentkörner und 1 Zimtstange in ein Stück Passiertuch binden und in den Kohl drücken. Aufkochen, dann zugedeckt bei kleiner Hitze 45–60 Min. schmoren, alle 15–20 Min. umrühren; ab 45 Min. prüfen, der Kohl soll weich sein, aber noch leichten Biss haben. Die letzten 10 Min. offen einkochen, bis kaum noch Flüssigkeit am Boden steht. Gewürzsäckchen entfernen und abschmecken: erst Salz in Schritten von ½ TL, dann 20 ml Apfelessig in Schritten von 1 TL — nur so viel, bis der Kohl frisch-säuerlich schmeckt. In eine Dose umfüllen, abkühlen lassen und kalt stellen; der 6-L-Topf wird am Festtag für die Spätzle gebraucht. *Die Süße kommt nur aus Apfel und Röstzwiebel; das genügt, weil das Gulasch selbst süßlich ist und der Rotkohl hier die Säure liefern soll.*
+60 g Schweineschmalz im 6-L-Topf zerlassen und 300 g Zwiebeln (2 Stück, in feinen Streifen) darin bei mittlerer Hitze 15 Min. goldbraun rösten. 600 g Äpfel (geschält und grob gerieben) 2 Min. mitdünsten. Den Rotkohl samt Marinade und 300 ml Wasser dazugeben. 2 Lorbeerblätter, 4 Nelken, 6 Wacholderbeeren (angedrückt), 4 Pimentkörner und 1 Zimtstange in ein Stück Passiertuch binden und in den Kohl drücken. Aufkochen, dann zugedeckt bei kleiner Hitze 45–60 Min. schmoren, alle 15–20 Min. umrühren; ab 45 Min. prüfen, der Kohl soll weich sein, aber noch leichten Biss haben. Die letzten 10 Min. offen einkochen, bis kaum noch Flüssigkeit am Boden steht. Gewürzsäckchen entfernen und abschmecken: erst Salz in Schritten von ½ TL, dann 20 ml Apfelessig in Schritten von 1 TL — nur so viel, bis der Kohl frisch-säuerlich schmeckt. In eine Dose umfüllen, abkühlen lassen und kalt stellen; der 6-L-Topf wird am Festtag zum Spätzlekochen gebraucht. *Die Süße kommt nur aus Apfel und Röstzwiebel; das genügt, weil das Gulasch selbst süßlich ist und der Rotkohl hier die Säure liefern soll.*
 > **Zu sauer?** 1 weiteren geriebenen Apfel 10 Min. mitschmoren. Kein Zucker, kein Saft.
 > **Topf:** Der zusammengefallene Kohl füllt den 6-L-Topf anfangs fast ganz (ca. 5 l) und sackt in den ersten 15 Min. weiter zusammen.
-
-**3. Rotkohl erwärmen (ca. 15 Min.)**
-*nach Rotkohl schmoren · Herd*
-Den Rotkohl mit 3 EL Wasser in einem mittleren Topf zugedeckt bei mittlerer Hitze erwärmen, bis er durchgehend dampft, dabei zweimal umrühren. Noch einmal abschmecken, erst Salz, dann Apfelessig, jeweils in kleinen Schritten.
 
 **Gulasch (Vortag, hält gekühlt 3 Tage):**
 
@@ -128,15 +124,15 @@ auf dem Herd aufgekocht, dann im Backofen. Füllstand im 14-L-Topf nach dem Einl
 Fleischs ca. 6,5 l; Platz ist kein Thema. Der Topf passt mit umgedrehtem Deckel auf dem
 Rost der untersten Schiene in den Ofen.
 
-**4. Fleisch schneiden (ca. 30 Min.)**
+**3. Fleisch schneiden (ca. 30 Min.)**
 *jederzeit*
 3,5 kg Rinderwade von losen Fettlappen und den dicken, weißen Sehnenplatten außen befreien — **dünne Silberhaut darf dranbleiben, die Sehnen im Fleisch bleiben drin** — und in Würfel von 4–5 cm schneiden (je 50–60 g). Die Würfel mit 35 g Salz mischen und abgedeckt in den Kühlschrank stellen, bis die Zwiebeln fertig sind; 30 Min. vor dem Einlegen herausnehmen. *Die Sehnen schmelzen beim Schmoren zu Gelatine — sie sind die Bindung des Safts. Große Würfel bleiben saftig; kleine sind nach der langen Schmorzeit trocken. Gründliches Putzen kostet nur Zeit und Fleisch: Was dünn ist, wird in 4 Std. weich.*
 
-**5. Zwiebeln schneiden (ca. 25 Min.)**
+**4. Zwiebeln schneiden (ca. 25 Min.)**
 *jederzeit*
 2,8 kg Zwiebeln schälen — das Gewicht gilt geputzt —, halbieren und mit der Schneidscheibe des Durchlaufschnitzlers in dünne Scheiben schneiden. *Gleich dicke Scheiben bräunen gleichmäßig; von Hand geschnitten sind bei dieser Menge immer dicke Stücke dabei, die noch blond sind, wenn die dünnen schon verbrennen.*
 
-**6. Zwiebeln rösten (50–65 Min.)**
+**5. Zwiebeln rösten (50–65 Min.)**
 *nach Zwiebeln schneiden · Herd*
 230 g Schweineschmalz zerlassen, je 115 g im 14-L-Topf und im Bräter, und alle geschnittenen Zwiebeln darin, auf beide Gefäße verteilt, bei mittlerer bis mittelhoher Hitze 50–65 Min. rösten, bis sie gleichmäßig **goldbraun** sind und auf ein Drittel zusammengefallen. Die ersten 20 Min. geben sie Wasser ab und dünsten: alle 5 Min. rühren. Sobald das Wasser verkocht ist und es zu brutzeln beginnt, Hitze auf mittel zurücknehmen und alle 2–3 Min. vom Boden weg rühren. Braune Stellen am Boden mit 2 EL Wasser lösen und einrühren. *Hier entsteht der Geschmack des Gulaschs. Blonde Zwiebeln geben einen süßlich-flachen Saft, dunkle Ränder machen den ganzen Topf bitter — und Bitterkeit ist das Einzige, was sich später nicht mehr korrigieren lässt.*
 > **Zielfarbe:** Haselnuss bis heller Bernstein, durch die ganze Masse hindurch, ohne dunkle Ränder. Die tiefe Farbe des fertigen Gulaschs kommt vom Paprika, nicht von den Zwiebeln — im Zweifel eine Stufe früher aufhören.
@@ -144,19 +140,19 @@ Rost der untersten Schiene in den Ofen.
 > **Schneller:** Die ersten 15 Min. mit Deckel anschwitzen (zieht schneller Wasser), dann offen rösten.
 > **Zu dunkel geworden?** Einzelne schwarze Stellen sofort herausnehmen. Riecht es verbrannt, ist die Charge verloren — nicht versuchen, das mit Paprika zu überdecken.
 
-**7. Gulaschwürze (10 Min.)**
+**6. Gulaschwürze (10 Min.)**
 *jederzeit*
 7 Knoblauchzehen schälen und mit 2½ TL Kümmel, 3½ TL Majoran und der dünn abgeschälten Schale von ½ Zitrone auf dem Brett zu einer feinen Paste hacken. *Gehackter Kümmel gibt sein Aroma ab, ohne dass man auf Körner beißt; die Zitronenschale ist die Frische, die man im fertigen Gulasch nicht benennen kann, aber vermisst.*
 
-**8. Zwiebeln vereinen (5 Min.)**
+**7. Zwiebeln vereinen (5 Min.)**
 *nach Zwiebeln rösten · Herd*
 Die Zwiebeln aus dem Bräter in den 14-L-Topf umfüllen, den Bräter mit 200 ml Wasser auskochen, dabei den Bratensatz lösen, und das Wasser zu den Zwiebeln gießen.
 
-**9. Paprizieren (ca. 5 Min.)**
+**8. Paprizieren (ca. 5 Min.)**
 *nach Zwiebeln rösten, Zwiebeln vereinen, Gulaschwürze · Herd*
 Den Backofen auf 150 °C Ober-/Unterhitze vorheizen, Rost auf die unterste Schiene. Hitze am Herd auf mittel. 70 g Tomatenmark in die Zwiebeln rühren und 2 Min. mitrösten, die Gulaschwürze dazugeben und 30 Sek. rühren. **Topf vom Kochfeld ziehen**, 80 g Paprikapulver einrühren und nach höchstens 30 Sek. mit 45 ml Apfelessig und 1,2 l Wasser ablöschen. Zurück aufs Feld und aufkochen. *Paprika löst sein Aroma im heißen Fett, verbrennt aber ab ca. 130 °C in Sekunden und wird dann bitter — darum vom Feld ziehen und Essig und Wasser abgemessen daneben stehen haben.*
 
-**10. Schmoren (3,5–4,5 Std., passiv)**
+**9. Schmoren (3,5–4,5 Std., passiv)**
 *nach Paprizieren, Fleisch schneiden · Herd · Ofen 150 °C · fertig wenn sich ein Würfel mit dem Löffel teilen lässt*
 Die gesalzene Rinderwade roh, **ohne Anbraten**, mit 2 Lorbeerblättern in den Topf geben, umrühren und auf dem Herd bei mittelhoher Hitze unter Rühren aufkochen, bis es überall blubbert (10–15 Min.). Einen Esslöffel quer über den Topfrand legen, den Deckel umgedreht darauf setzen, sodass ein Spalt bleibt, und den Topf auf den Rost in den 150 °C heißen Ofen schieben. Nach 45 Min. den Rost halb herausziehen, umrühren und mit dem Thermometer mitten im Saft messen: **Ziel sind 92–95 °C**, an der Oberfläche steigen nur einzelne Blasen auf. Danach alle 45–60 Min. umrühren, messen und den Füllstand prüfen. Das Fleisch soll zu etwa drei Vierteln im Saft liegen; ragt es weiter heraus, 200 ml heißes Wasser nachgießen — meist ist kein oder ein Schub nötig. Ab 3 Std. alle 20 Min. prüfen: Fertig ist es, wenn sich ein Würfel mit dem Löffelrand ohne Druck teilen lässt, aber noch nicht zerfällt. *Roh eingelegtes Fleisch bleibt zarter und der Saft schmeckt sauber nach Zwiebel und Paprika; Röstaroma bringen die Zwiebeln genug. Die Temperatur entscheidet über die Garzeit: Im Testlauf lag der Saft auf dem Herd meist bei 87 °C, zeitweise bei 80 °C, und die Wade war nach knapp 4 Std. noch nicht ganz zart. Der Ofen heizt von allen Seiten, hält die Temperatur ohne Nachregeln und lässt am Boden nichts ansetzen.*
 > **Temperatur nachführen:** Die 150 °C sind ein Startwert, das Thermometer entscheidet. Unter 90 °C im Saft: Ofen auf 160 °C. Über 96 °C oder sprudelndes Kochen: auf 140 °C. Nach jeder Änderung 30 Min. später wieder messen.
@@ -164,53 +160,59 @@ Die gesalzene Rinderwade roh, **ohne Anbraten**, mit 2 Lorbeerblättern in den T
 > **Gewicht:** Topf samt Inhalt wiegt gut 10 kg. Zum Rühren und Messen nur den Rost herausziehen; herausgehoben wird der Topf erst am Ende, mit trockenen Topflappen und freier Abstellfläche auf dem Herd.
 > **Herd statt Ofen:** Gleiche Zieltemperatur von 92–95 °C, Deckel mit Spalt, alle 30 Min. vom Boden weg rühren und messen. Spürt man beim Rühren Belag am Boden, sofort 100 ml Wasser dazu und lösen — der dicke Zwiebelsaft setzt auf Induktion leichter an als eine Brühe.
 
-**11. Saft einstellen (ca. 30 Min.)**
+**10. Saft einstellen (ca. 30 Min.)**
 *nach Schmoren · Herd*
 Das Fleisch mit der Schaumkelle in eine Schüssel heben, die Lorbeerblätter entfernen und den Saft 5 Min. ruhig stehen lassen. Das rot schimmernde Fett obenauf **vor dem Mixen** fast vollständig in eine Tasse abschöpfen. Dann den Saft 15–20 Sek. mit dem Stabmixer anmixen, bis er sämig ist, aber noch Zwiebelstruktur zeigt, und bei mittlerer Hitze offen einkochen, bis er einen Löffelrücken dick überzieht und eine mit dem Finger gezogene Spur stehen bleibt; ist er schon zu dick, mit Wasser schluckweise verdünnen. Eine Spur dünner lassen, als er auf dem Teller sein soll — er dickt über Nacht deutlich nach. Abschmecken in dieser Reihenfolge: erst Salz (in Schritten von ½ TL), dann Apfelessig (in Schritten von 1 TL, meist 1–3 TL), zuletzt Pfeffer. Fleisch zurück in den Saft legen und etwa die Hälfte des abgeschöpften Fetts als „Spiegel“ wieder obenauf geben. *Der Saft soll das Fleisch überziehen wie eine Sauce, nicht umspülen wie eine Suppe. Erst entfetten, dann mixen: Der Stabmixer würde das Fett sonst in den gelatinereichen Saft emulgieren — er würde hell-orange und cremig, und abschöpfen ließe sich nichts mehr.*
 > **Salzmenge:** Das Vorsalzen deckt nur etwa zwei Drittel. Erwartbar sind noch 12–18 g (2–3 TL). Schmeckt es flach, fehlt fast immer Salz, nicht Säure.
 > **Essig:** Er soll den Saft heller und klarer machen; man soll ihn nicht als sauer wahrnehmen.
 
-**12. Kühlen (40 Min. + über Nacht, passiv)**
+**11. Kühlen (40 Min. + über Nacht, passiv)**
 *nach Saft einstellen*
-Den 14-L-Topf in die mit kaltem Wasser gefüllte Spüle stellen und das Gulasch 20–30 Min. unter gelegentlichem Rühren auf ca. 35 °C herunterkühlen, das Wasser dabei 1–2× wechseln. Dann auf den Bräter und 1–2 flache Formen verteilen (höchstens 6–7 cm hoch) und abgedeckt kalt stellen: bei Außentemperatur unter 7 °C auf Balkon oder Terrasse, sonst in den Kühlschrank. **Spätestens 2 Std. nach Kochende soll es unter 10 °C sein.** *6 l heiß in den Kühlschrank gestellt heizen ihn über Stunden auf — und dort liegen Rotkohl, Salat und Rohware. Erst das Wasserbad, dann flach verteilt, geht es in einer guten Stunde.*
-
-**13. Erwärmen (45–60 Min.)**
-*nach Kühlen · Herd · fertig bei ≥ 75 °C*
-Das kalte Gulasch mit 150 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst. Konsistenz mit Wasser schluckweise einstellen und noch einmal abschmecken: Salz in Schritten von ½ TL, dann 1–2 TL Apfelessig. Danach auf kleinster Stufe zugedeckt warm halten. Den leeren Bräter spülen, er wird für die Spätzle gebraucht. *Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das. Vorsichtig rühren, das Fleisch ist jetzt weich.*
+Den 14-L-Topf in die mit kaltem Wasser gefüllte Spüle stellen und das Gulasch 20–30 Min. unter gelegentlichem Rühren auf ca. 35 °C herunterkühlen, das Wasser dabei 1–2× wechseln. Dann auf den Bräter und 1–2 flache Formen verteilen (höchstens 6–7 cm hoch) und abgedeckt kalt stellen: bei Außentemperatur unter 7 °C auf Balkon oder Terrasse, sonst in den Kühlschrank. **Spätestens 2 Std. nach Kochende soll es unter 10 °C sein.** *6 l heiß in den Kühlschrank gestellt heizen ihn über Stunden auf — und dort liegen Rotkohl, Blattsalat und Rohware. Erst das Wasserbad, dann flach verteilt, geht es in einer guten Stunde.*
 
 **Spätzle (am Festtag vormittags, bis zum Schwenken abgedeckt im Kühlschrank):**
 
-**14. Spätzleteig (10 Min. + 20 Min. passiv)**
+**12. Spätzleteig (10 Min. + 20 Min. passiv)**
 *jederzeit*
 800 g Mehl, 8 Eier, 12 g Salz und 280 ml Wasser in der Schüssel der Küchenmaschine mit dem Knethaken 1 Min. auf Stufe 1 mischen, dann 4–5 Min. auf Stufe 3 schlagen, bis der Teig glatt ist, zäh vom Haken reißt und **Blasen wirft**. 20 Min. abgedeckt quellen lassen. *Das Schlagen baut Kleber auf — er macht die Spätzle bissfest statt mehlig.*
 > **Konsistenz:** Der Teig soll langsam und in einem zähen Band vom Löffel fließen. Zu fest (bleibt am Löffel stehen): esslöffelweise bis zu 50 ml Wasser einschlagen. Zu dünn (läuft wie Pfannkuchenteig): 1–2 EL Mehl.
 
-**15. Spätzle hobeln (ca. 35 Min.)**
+**13. Spätzle hobeln (ca. 35 Min.)**
 *nach Spätzleteig · Herd*
 Im 6-L-Topf 4 l Wasser mit 2 EL Salz zum Kochen bringen. Den Teig in 5 Portionen durch die Spätzlereibe ins sprudelnde Wasser hobeln, einmal aufwallen lassen und 1 Min. nach dem Aufsteigen mit der Schaumkelle in eine große Schüssel mit kaltem Wasser heben. Wenn alle Chargen fertig sind, abgießen, gut abtropfen lassen, mit 1 EL Rapsöl mischen und abgedeckt kalt stellen. *Kleine Chargen halten das Wasser am Kochen; in überfülltem Wasser kleben die Spätzle zu Klumpen.*
 > **Reibe:** Zwischen den Chargen kurz in kaltes Wasser tauchen — am heißen Dampf stockt der Teig in den Löchern.
 > **Probe:** Die erste Charge probieren und das Kochwasser nachsalzen, wenn die Spätzle fad sind.
 
-**16. Spätzle schwenken (ca. 15 Min.)**
-*nach Spätzle hobeln, Erwärmen · Herd · Ofen 80 °C · ≤ 20 Min. vor dem Anrichten*
-Die Spätzle 1 Std. vorher aus dem Kühlschrank nehmen. In zwei Chargen arbeiten, dafür 2 × 40 g Butter bereitstellen: pro Charge eine Portion im Bräter auf der Bräterzone aufschäumen lassen, die Hälfte der Spätzle dazugeben und bei mittelhoher Hitze 5–6 Min. schwenken, bis sie durch und durch heiß sind und stellenweise leicht Farbe nehmen. Die erste Charge in einer Schüssel im Ofen bei 80 °C warm halten. Am Ende alles mischen und mit ½ TL Salz und 2 Prisen Muskatnuss würzen. *Knapp 2 kg kalte Spätzle auf einmal liegen im Bräter zentimeterhoch und dämpfen nur.*
+**Salat (jederzeit vorab, angemacht wird erst beim Anrichten):**
 
-**Salat und GDM-Beilage (Salat und Marinade jederzeit vorab, Nudeln kurz vor dem Essen):**
-
-**17. Salat waschen (ca. 25 Min.)**
+**14. Salat waschen (ca. 25 Min.)**
 *jederzeit*
 300 g Feldsalat putzen und in stehendem kaltem Wasser dreimal gründlich waschen, 2 Kopfsalat zerpflücken und ebenso waschen. Beides **sehr trocken** schleudern und in einer großen Schüssel mit einem feuchten Tuch abgedeckt kalt stellen. *Feldsalat hat Sand in den Wurzelansätzen, und Rohkost muss in der Schwangerschaft ohnehin sehr gründlich gewaschen sein. An nassen Blättern haftet die dünne Marinade nicht.*
 
-**18. Salatmarinade (5 Min.)**
+**15. Salatmarinade (5 Min.)**
 *jederzeit*
 4 EL Apfelessig mit 4 EL Wasser, 2 TL Senf, 1 TL Salz und reichlich Pfeffer verrühren, bis das Salz gelöst ist, dann 6 EL Rapsöl unterschlagen. *Wiener Salatmarinade ist dünn und deutlich sauer; mit Wasser gestreckt trägt sie die Säure, ohne zu beißen — sie ist der frische Gegenpol zum Saft.*
 
-**19. Vollkornnudeln kochen (ca. 20 Min.)**
+**Fertigstellen (am Festtag ab 16:40 Uhr):**
+
+**16. Gulasch erwärmen (45–60 Min.)**
+*nach Kühlen · Herd · fertig bei ≥ 75 °C*
+Das kalte Gulasch mit 150 ml Wasser im 14-L-Topf bei kleiner bis mittlerer Hitze unter häufigem, vorsichtigem Rühren erwärmen, bis es überall blubbert und in der Mitte mindestens 75 °C misst. Konsistenz mit Wasser schluckweise einstellen und noch einmal abschmecken: Salz in Schritten von ½ TL, dann 1–2 TL Apfelessig. Danach auf kleinster Stufe zugedeckt warm halten. Den leeren Bräter spülen, er wird für die Spätzle gebraucht. *Der gelierte Saft ist kalt fest und setzt beim Erwärmen sofort an — das Wasser am Boden und geduldige Hitze verhindern das. Vorsichtig rühren, das Fleisch ist jetzt weich.*
+
+**17. Rotkohl erwärmen (ca. 15 Min.)**
+*nach Rotkohl schmoren · Herd*
+Den Rotkohl mit 3 EL Wasser in einem mittleren Topf zugedeckt bei mittlerer Hitze erwärmen, bis er durchgehend dampft, dabei zweimal umrühren. Noch einmal abschmecken, erst Salz, dann Apfelessig, jeweils in kleinen Schritten.
+
+**18. Vollkornnudeln kochen (ca. 20 Min.)**
 *jederzeit · Herd · ≤ 20 Min. vor dem Anrichten*
 1 l Wasser mit 1 TL Salz zum Kochen bringen — das dauert 5–10 Min. — und 50 g Vollkornnudeln darin nach Packungsangabe **al dente** garen, abgießen. *Bissfest gegarte Vollkornnudeln lassen den Blutzucker langsamer steigen als weich gekochte.*
 
+**19. Spätzle schwenken (ca. 15 Min.)**
+*nach Spätzle hobeln, Gulasch erwärmen · Herd · Ofen 80 °C · ≤ 20 Min. vor dem Anrichten*
+Die Spätzle 1 Std. vorher aus dem Kühlschrank nehmen. In zwei Chargen arbeiten, dafür 2 × 40 g Butter bereitstellen: pro Charge eine Portion im Bräter auf der Bräterzone aufschäumen lassen, die Hälfte der Spätzle dazugeben und bei mittelhoher Hitze 5–6 Min. schwenken, bis sie durch und durch heiß sind und stellenweise leicht Farbe nehmen. Die erste Charge in einer Schüssel im Ofen bei 80 °C warm halten. Am Ende alles mischen und mit ½ TL Salz und 2 Prisen Muskatnuss würzen. *Knapp 2 kg kalte Spätzle auf einmal liegen im Bräter zentimeterhoch und dämpfen nur.*
+
 **20. Anrichten (ca. 10 Min.)**
-*nach Erwärmen, Spätzle schwenken, Rotkohl erwärmen, Vollkornnudeln kochen, Salat waschen, Salatmarinade*
+*nach Gulasch erwärmen, Spätzle schwenken, Rotkohl erwärmen, Vollkornnudeln kochen, Salat waschen, Salatmarinade*
 Den Salat erst jetzt mit der Salatmarinade mischen und als Schüssel auf den Tisch stellen. Pro Teller 4–5 Würfel Fleisch mit 4–5 EL Saft und etwas Fett-Spiegel aus dem Topf darüber, daneben ca. 180 g Spätzle und 150 g Rotkohl; für den GDM-Teller die 50 g Vollkornnudeln statt Spätzle. Optional 1 Prise Chiliflocken pro Erwachsenem am Tisch.
 
 ## Kinder-Anpassung
@@ -233,7 +235,7 @@ Nach [Leitfaden](/schwangerschaft/leitfaden.md) direkt geeignet:
 - **Alles durchgegart:** Rind rund 4 Std. geschmort, Eier in den Spätzle gekocht.
 - **Vorkochen:** Die zwei kritischen Stellen sind das Abkühlen und das Erwärmen — im
   Wasserbad vorkühlen, flach verteilt kalt stellen (Schritt „Kühlen“) und am Festtag
-  durchgehend auf ≥ 75 °C bringen (Schritt „Erwärmen“), nicht nur lauwarm ziehen
+  durchgehend auf ≥ 75 °C bringen (Schritt „Gulasch erwärmen“), nicht nur lauwarm ziehen
   lassen. Das gesalzene rohe Fleisch wartet im Kühlschrank.
 - **Salat:** selbst gewaschen, kein Tütensalat, erst beim Anrichten angemacht.
 - **Kohlenhydrate im Gulasch:** Der Saft ist ohne Mehl gebunden. Zwiebeln, Paprikapulver
@@ -259,7 +261,7 @@ Nach [Leitfaden](/schwangerschaft/leitfaden.md) direkt geeignet:
 - Vortag: Rotkohl schmoren (vormittags, läuft nebenher) · Fleisch schneiden · Zwiebeln schneiden · Zwiebeln rösten · Gulaschwürze · Zwiebeln vereinen · Paprizieren · Schmoren · Saft einstellen · Kühlen
 - 11:00 Uhr: Spätzleteig · Spätzle hobeln
 - 12:15 Uhr: Salat waschen · Salatmarinade
-- 16:40 Uhr: Erwärmen
+- 16:40 Uhr: Gulasch erwärmen
 - 17:15 Uhr: Rotkohl erwärmen
 - 17:25 Uhr: Vollkornnudeln kochen
 - 17:30 Uhr: Spätzle schwenken
@@ -383,6 +385,6 @@ Feldern links — alle fünf Felder sind belegt.
 | Senf | — | — | — | 2 TL | **2 TL** |
 | Feldsalat / Kopfsalat | — | — | — | 300 g / 2 Köpfe | **300 g / 2 Köpfe** |
 | Vollkornnudeln | — | — | — | 50 g | **50 g** |
-| Wasser | 1,2 l + 0,2 l + 0–1 × 200 ml + 0,15 l (Erwärmen) | 300 ml | 280 ml | 60 ml | — |
+| Wasser | 1,2 l + 0,2 l + 0–1 × 200 ml + 0,15 l (Gulasch erwärmen) | 300 ml | 280 ml | 60 ml | — |
 
 </details>
